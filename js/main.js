@@ -141,6 +141,7 @@ function initTilt() {
 
 // ===== Command Palette =====
 const CMD_ITEMS = [
+    { title: 'Why Agentic Workloads Break Prefill-Decode Disaggregation', sub: 'Blog - Nov 2026', icon: '📄', url: 'blog/agentic-kv-cache-dualpath.html' },
     { title: 'AI Agent Building Blocks', sub: 'Blog - Feb 2026', icon: '📄', url: 'blog/ai-agent-building-blocks.html' },
     { title: 'When CI/CD Breaks First', sub: 'Blog - Feb 2026', icon: '📄', url: 'blog/cicd-breaks-first.html' },
     { title: 'Building Production-Ready AI Agents', sub: 'Blog - Feb 2026', icon: '📄', url: 'blog/building-production-ai-agents.html' },

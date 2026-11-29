@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <meta name="description"
+        content="Multi-turn coding and tool-use agents flip prefill from compute-bound to storage I/O-bound. Here is how storage NIC asymmetry caps disaggregated serving, and how DualPath fixes it.">
+    <title>Why Agentic Workloads Break Prefill-Decode Disaggregation - Sushant Sikare</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <link rel="stylesheet" href="../css/style.css?v=3">
+    <style>
+        .callout {
+            border-left: 4px solid var(--accent);
+            background: rgba(100, 100, 255, 0.06);
+            padding: 1rem 1.25rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1.5rem 0;
+            font-size: 0.92rem;
+        }
+
+        .callout-tip {
+            border-left-color: #4caf50;
+            background: rgba(76, 175, 80, 0.06);
+        }
+
+        .callout strong {
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="container">
+            <a href="../index.html" class="nav-brand">Sushant Sikare</a>
+            <ul class="nav-links">
+                <li><a href="../index.html" class="active">Blog</a></li>
+                <li><a href="../news.html">Daily AI News</a></li>
+                <li><a href="../about.html">About Me</a></li>
+                <li><button id="theme-toggle" class="theme-toggle" onclick="toggleTheme()"
+                        aria-label="Toggle theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <header class="post-header">
+                <h1>Why Agentic Workloads Break Prefill-Decode Disaggregation</h1>
+                <div class="post-meta">
+                    November 29, 2026
+                    <span class="post-tags">
+                        <span class="tag">Inference</span>
+                        <span class="tag">AI Agents</span>
+                        <span class="tag">Systems</span>
+                    </span>
+                </div>
+            </header>
+
+            <article class="post-content">
+
+                <p>
+                    Prefill-decode (PD) disaggregation became the default topology for production LLM serving because
+                    separating compute-heavy prefill from latency-sensitive decode stops head-of-line interference. Each
+                    side gets its own parallelism strategy, batching rules, and GPU pool.
+                </p>
+
+                <p>
+                    Then multi-turn coding and tool-use agents broke the core assumption behind that split: prefill is no
+                    longer compute-bound. Under agentic workloads, prefill is storage I/O-bound.
+                </p>
+
+                <h2>1. The math of an agent loop</h2>
+
+                <p>
+                    Traditional chat has a few turns with medium prompts and long generations. An agent loop looks
+                    completely different. In the production coding-agent traces analyzed in the
+                    <a href="https://arxiv.org/html/2602.21548v1" target="_blank">DualPath paper</a>
+                    (DeepSeek-AI / PKU / Tsinghua), a single trajectory averages:
+                </p>
+
+                <ul>
+                    <li><strong>157 turns</strong> per task</li>
+                    <li><strong>32.7k tokens</strong> of accumulated context</li>
+                    <li><strong>429 newly appended tokens</strong> per turn (tool outputs, file diffs, shell logs)</li>
+                </ul>
+
+                <p>
+                    That gives a <strong>98.7% KV-cache hit rate</strong> (most agentic loops sit above 95%). On every
+                    turn, the engine only needs to run prefill compute on 429 new tokens, while loading KV-cache for
+                    32.7k prior tokens from storage.
+                </p>
+
+                <p>
+                    On DeepSeek-V3.2, which already shrinks KV footprint with Multi-head Latent Attention (MLA) and
+                    sparse attention, that translates to roughly <strong>22 GB of KV-cache loaded per PFLOP of prefill
+                        compute</strong>. On dense GQA models like Qwen2.5-32B, the byte-to-FLOP ratio is even steeper.
+                </p>
+
+                <p>
+                    Hardware trends moved in the exact opposite direction. From NVIDIA Ampere to Blackwell, the hardware
+                    I/O-to-compute ratio dropped <strong>14.4x</strong>. Tensor Core FLOPS scaled rapidly while NIC
+                    bandwidth and HBM capacity lagged behind.
+                </p>
+
+                <h2>2. Why DRAM pools do not absorb agent state</h2>
+
+                <p>
+                    Systems like Mooncake Store and SGLang HiCache keep KV blocks in a distributed host DRAM pool to
+                    avoid disk reads. That works well for shared system prompts and moderate concurrency, but multi-turn
+                    agents break pure-DRAM caching in two places:
+                </p>
+
+                <ol>
+                    <li>
+                        <strong>Working sets scale quadratically with tool wait.</strong> During an agent turn, GPUs are
+                        idle while waiting on compilers, test suites, or browser actions. If tool waits stretch
+                        end-to-end job completion time by a factor of <code>r</code>, a serving cluster can accept
+                        <code>r</code> times more concurrent agent sessions without burning extra GPU FLOPS. That pushes
+                        the live KV-cache working set up by <code>r²</code>. Even in DualPath's zero-wait benchmark on
+                        DeepSeek-V3.2 660B, the working set climbed from 69 GB at 0.1 agents/sec to 681 GB at 0.45
+                        agents/sec. Real tool latency multiplies that quickly.
+                    </li>
+                    <li>
+                        <strong>RL rollouts starve host RAM.</strong> In agentic RL training, host DRAM is already packed
+                        with offloaded optimizer states and reward model parameters during rollout. You cannot dedicate
+                        terabytes of DRAM to KV caching.
+                    </li>
+                </ol>
+
+                <p>
+                    Once working sets spill out of DRAM, external NVMe/SSD storage (like 3FS) becomes the backing tier.
+                </p>
+
+                <h2>3. Storage NIC asymmetry in PD clusters</h2>
+
+                <p>
+                    Look at how a modern 8-GPU node (such as a DGX SuperPOD) is wired:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>East-west compute fabric:</strong> 8 GPUs connected over NVLink intra-node, each paired
+                        with a dedicated 400 Gbps RDMA Compute NIC (CNIC) for collective communication (EP AllToAll,
+                        TP/CP).
+                    </li>
+                    <li>
+                        <strong>South-north storage fabric:</strong> 1 physically isolated Storage NIC (SNIC) per node,
+                        up to 400 Gbps, shared across all 8 GPUs for checkpoints and external KV-cache reads.
+                    </li>
+                </ul>
+
+                <p>
+                    In standard PD disaggregation, only Prefill Engines (PEs) read hit KV-cache from storage. Decode
+                    Engines (DEs) receive KV blocks from PEs over RDMA, generate tokens, and periodically flush new
+                    64-token blocks out to storage.
+                </p>
+
+                <div class="callout">
+                    <strong>The structural bottleneck</strong>
+                    PE SNICs pin at 100% saturation while DE SNICs sit mostly idle on the read path. Adding more GPUs to
+                    prefill without adding storage NICs does not move throughput, and provisioning oversized storage
+                    NICs on every node just for prefill spikes is expensive.
+                </div>
+
+                <div class="mermaid">
+                    flowchart LR
+                    subgraph Standard ["Standard PD Disaggregation"]
+                        direction LR
+                        S1[("Distributed NVMe / 3FS")] -->|"100% Read Load"| PES1["PE SNIC (Saturated)"]
+                        PES1 --> PE1["Prefill GPU (Starved)"]
+                        PE1 -->|"RDMA KV Transfer"| DE1["Decode GPU"]
+                        DES1["DE SNIC (Read Idle)"]
+                    end
+                    subgraph DualPath ["DualPath Architecture"]
+                        direction LR
+                        S2[("Distributed NVMe / 3FS")] -->|"Balanced Read"| PES2["PE SNIC"]
+                        S2 -->|"Offloaded Read"| DES2["DE SNIC -> DE Buffer"]
+                        PES2 --> PE2["Prefill GPU (Layerwise HBM)"]
+                        DES2 -->|"Low-Priority VL over CNIC"| PE2
+                        PE2 -->|"Miss Tokens Only"| DE2["Decode GPU"]
+                    end
+                </div>
+
+                <h2>4. DualPath's fix: route reads through idle decode NICs</h2>
+
+                <p>
+                    DualPath's core idea is straightforward: KV-cache loading does not have to be prefill-centric.
+                    Instead of funneling every storage read through prefill nodes, the system opens a second
+                    <strong>storage-to-decode</strong> path:
+                </p>
+
+                <ol>
+                    <li>
+                        A DE reads hit KV-cache blocks from external storage over its underutilized SNIC into a small
+                        host DRAM buffer (DE buffer).
+                    </li>
+                    <li>
+                        As the PE executes prefill layer by layer, it pulls each layer's cached blocks directly from the
+                        DE buffer over the high-bandwidth east-west compute fabric (CNIC RDMA).
+                    </li>
+                    <li>
+                        After computing only the miss tokens (the ~429 new tokens), the PE writes just those miss blocks
+                        back to the DE buffer to merge the full prompt state.
+                    </li>
+                </ol>
+
+                <p>
+                    Because model inference collectives (like Expert Parallel AllToAll) happen in sub-millisecond bursts,
+                    the much wider east-west compute network has plenty of idle gaps between bursts to carry KV traffic.
+                </p>
+
+                <h3>Why PCIe QoS forced a CNIC detour</h3>
+
+                <p>
+                    The subtle systems finding in the paper is how local Host-to-Device (H2D) and Device-to-Host (D2H)
+                    copies are handled.
+                </p>
+
+                <p>
+                    Normally, engines load KV-cache from host DRAM to GPU HBM using <code>cudaMemcpyAsync</code> or
+                    directly from storage using GPUDirect Storage. DualPath tested those and found a hard hardware
+                    limitation: <strong>current GPUs do not support PCIe QoS.</strong> And because EP AllToAll bursts
+                    occur at sub-millisecond timescales, a software traffic shaper cannot pause background KV copies in
+                    time to avoid colliding with collective communication on the PCIe root complex.
+                </p>
+
+                <p>
+                    DualPath's fix is counterintuitive: <strong>never copy KV-cache directly over PCIe via the CUDA
+                        copy engine.</strong> Every byte entering or leaving GPU HBM (even local H2D/D2H) goes through
+                    the GPU's paired CNIC via GPUDirect RDMA Write.
+                </p>
+
+                <p>
+                    Centralizing all PCIe traffic onto the CNIC lets the network hardware enforce QoS:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>InfiniBand Virtual Lanes (VLs):</strong> Latency-critical model collectives get a
+                        dedicated high-priority VL with ~99% weighted round-robin bandwidth reservation. KV-cache
+                        transfers run on a low-priority VL that opportunistically consumes spare cycles without
+                        touching collective tail latency. (The same maps cleanly to RoCE via TC/DSCP packet queues.)
+                    </li>
+                    <li>
+                        <strong>Lower launch overhead on small blocks:</strong> Layerwise prefill breaks KV-cache into
+                        many small layer blocks. Submitting a <code>cudaMemcpyAsync</code> call costs ~5-7 us of CUDA
+                        driver overhead. Submitting an RDMA Write work request takes ~1 us via user-space MMIO writes
+                        and amortizes further with doorbell batching.
+                    </li>
+                </ul>
+
+                <h3>Balancing GPUs and NICs together</h3>
+
+                <p>
+                    Dual-path loading only works if the scheduler prevents both NIC pileups and attention sync bubbles:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Inter-engine scheduling:</strong> Engines report active sequence count, unfinished token
+                        count (<code>tok_e</code>), and node disk read queue depth (<code>read_q</code>). The scheduler
+                        routes requests away from overloaded nodes and sends each KV-cache read to whichever side (PE or
+                        DE) currently has the shorter storage queue. For a typical 8-GPU node (<code>500 GB/s</code>
+                        DRAM bandwidth, <code>50 GB/s</code> SNIC), the paper proves this stays bottleneck-free across
+                        any P/D ratio from <code>1:7</code> up to <code>3.5:1</code>.
+                    </li>
+                    <li>
+                        <strong>Intra-engine scheduling:</strong> Under data-parallel attention with MoE/FFN sync
+                        barriers, one slow rank stalls the whole group. The PE packs requests using a profiled
+                        attention-time estimator and binary-searches chunked prefill sizes (<code>bsz</code>) to stay
+                        inside a per-step compute quota.
+                    </li>
+                </ul>
+
+                <h2>5. What the numbers look like</h2>
+
+                <p>
+                    Evaluated on DeepSeek-V3.2 (660B), an internal 27B MoE model, and Qwen2.5-32B backed by 3FS
+                    distributed NVMe storage:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Ablation (64K max agent length):</strong> Layerwise prefill alone cuts offline job
+                        completion time (JCT) by <strong>17.21%</strong>. Adding dual-path loading brings the reduction
+                        to <strong>38.19%</strong>. Adding load-balanced scheduling reaches <strong>45.62%</strong>.
+                    </li>
+                    <li>
+                        <strong>Offline rollout throughput:</strong> Up to <strong>1.87x</strong> speedup on DS 660B
+                        (matching an idealized zero-I/O oracle) and up to <strong>2.46x</strong> across P/D ratio sweeps
+                        on DS 27B.
+                    </li>
+                    <li>
+                        <strong>Online serving capacity:</strong> <strong>1.96x</strong> average throughput gain
+                        (<strong>2.25x</strong> on DS 660B) while holding <code>TTFT &lt;= 4s</code> and
+                        <code>TPOT &lt;= 50ms</code>.
+                    </li>
+                    <li>
+                        <strong>Large-scale scaling:</strong> Scaling from 2P4D to 44P88D (1,152 GPUs) yields
+                        <strong>22x</strong> online serving throughput (<code>0.4 -&gt; 8.8</code> agents/sec) with
+                        near-identical latency and under 10 CPU cores spent on the central scheduler.
+                    </li>
+                </ul>
+
+                <h2>Where this hits real serving stacks</h2>
+
+                <p>
+                    If you are running vLLM with NIXL, SGLang with HiCache/Mooncake, or Kubernetes-level cache-affinity
+                    routers like <code>llm-d</code>, the lesson is clear. Prefix-cache routing and DRAM pools buy you
+                    room while your working set fits in memory. The moment multi-turn agent sessions spill to NVMe or
+                    shared storage, single-sided prefill reads cap your cluster utilization regardless of how fast your
+                    GPUs are.
+                </p>
+
+                <p>
+                    Pooling decode-side storage NICs and putting KV transfers behind hardware NIC QoS turns stranded
+                    south-north bandwidth back into prefill throughput. The next bottleneck waiting behind it is dynamic
+                    P/D resizing mid-run, since agent workloads start prefill-heavy and shift as sessions mature or drop.
+                </p>
+
+            </article>
+
+            <div style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border);">
+                <a href="../index.html">← Back to Blog</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="mailto:sushantshikare24@gmail.com">Mail</a>
+                    <a href="https://x.com/SikareSushant" target="_blank">X</a>
+                    <a href="https://www.linkedin.com/in/sushant-s-31b799224/" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/sushant24-ai" target="_blank">GitHub</a>
+                </div>
+                <p class="footer-copy">Sushant Sikare © 2026</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js?v=3"></script>
+</body>
+
+</html>
