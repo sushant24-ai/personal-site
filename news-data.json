@@ -1,46 +1,88 @@
 {
-  "lastUpdated": "2026-11-28T09:58:24.914Z",
+  "lastUpdated": "2026-11-29T10:00:23.166Z",
   "days": {
-    "2026-11-28": [
+    "2026-11-29": [
       {
-        "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-        "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-        "description": "The Home Doctor — Practical Medicine for Every Household is a 304-page, doctor-written guide showing you how to safely manage most health situations at home when help isn’t on the way.",
-        "image": "https://substackcdn.com/image/fetch/$s_!opth!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fdrmahfouz.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D-356292795%26version%3D9",
-        "source": "drmahfouz.substack.com",
-        "stats": "171 points · 124 comments"
-      },
-      {
-        "url": "https://twitter.com/jakozloski/status/2126281598517576049",
-        "title": "Claude silently added rules to ignore users skintone preferences in our app",
-        "description": "I just had Neon audit our codebase for subtle sabotage by Anthropic models.\n\nIt found Claude silently added rules to ignore users&#x27; explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model.\n\nSilently imposing your ideology on paying customers&#x27; pro…",
-        "image": "https://pbs.twimg.com/profile_images/2105266666829410304/Rtr4_Efn_400x400.jpg",
-        "source": "twitter.com",
-        "stats": "36 points · 17 comments"
-      },
-      {
-        "url": "https://github.com/earendil-works/pi/pull/12614",
-        "title": "Google adding official Google AI plan support to Pi coding agent",
-        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI - Google AI plan by davidbrai · Pull Request #12614 · earendil-works/pi",
-        "image": "https://opengraph.githubassets.com/307a394503e5385d0e0930579bfebc8ccb55ad9a7eb51fac8fcf1939ed210705/earendil-works/pi/pull/12614",
-        "source": "github.com",
-        "stats": "17 points · 3 comments"
-      },
-      {
-        "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-        "title": "AI labs sitting on 'bombshell' revelations, experts warn",
-        "description": "14 points · 0 comments",
+        "url": "https://news.ycombinator.com/item?id=50685061",
+        "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+        "description": "34 points · 38 comments",
         "image": "",
-        "source": "theguardian.com",
+        "source": "news.ycombinator.com",
         "stats": ""
       },
       {
-        "url": "https://twitter.com/superalesha/status/2125682626056839259",
-        "title": "54% faster LLM token generation by removing the Linux OS and llama.cpp",
-        "description": "I deleted Linux completely, baked Qwen3-0.6B into a 24 KB pure x86-64 assembly OS, and it runs up to 54% faster than native Linux llama.cpp.\n\nThe entire Multiboot OS binary (asm-llm-os.elf) is 24,252 bytes, written from scratch without Linux, Windows, C, Rust, or libc. It boots in 74 to 94 ms strai…",
-        "image": "https://pbs.twimg.com/ext_tw_video_thumb/2125681516449550336/pu/img/HrWdYggoykJJTNeE?format=webp&amp;name=large",
+        "url": "https://twitter.com/nixonist/status/2126542374914650114",
+        "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+        "description": "I was having Claude translate whole copyrighted books, which it had no problem with as long as they weren&#x27;t political. As soon as I wanted it to compile materials from Unqualified Reservations, it started tripping itself up every 5 seconds, and gave me this curious explanation:",
+        "image": "https://pbs.twimg.com/media/HYL5-2eaMAAly6p?format=webp&amp;name=large",
         "source": "twitter.com",
-        "stats": "10 points · 2 comments"
+        "stats": "20 points · 2 comments"
+      },
+      {
+        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+        "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+        "description": "An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster.",
+        "image": "https://cdn.mos.cms.futurecdn.net/Hq9boHAew6Tq3qR8Vsnd6c-1920-80.jpg",
+        "source": "tomshardware.com",
+        "stats": "24 points · 8 comments"
+      },
+      {
+        "url": "https://twitter.com/itsnoahd/status/2126815531189596363",
+        "title": "\"Sigh my Google account got banned\" [for using Gemini Neon/Antigravity]",
+        "description": "Sigh… my google account got banned.",
+        "image": "https://pbs.twimg.com/media/HYP3dFeXAAAOmk8?format=webp&amp;name=large",
+        "source": "twitter.com",
+        "stats": "12 points · 10 comments"
+      },
+      {
+        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+        "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+        "description": "13 points · 1 comments",
+        "image": "",
+        "source": "ft.com",
+        "stats": ""
+      }
+    ],
+    "2026-11-28": [
+      {
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "description": "966 points · 381 comments",
+        "image": "",
+        "source": "xinyadu.github.io",
+        "stats": ""
+      },
+      {
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "description": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it.",
+        "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
+        "source": "malspark.com",
+        "stats": "307 points · 94 comments"
+      },
+      {
+        "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+        "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+        "description": "224 points · 181 comments",
+        "image": "",
+        "source": "drmahfouz.substack.com",
+        "stats": ""
+      },
+      {
+        "url": "https://github.com/RiccardoSottini/AffrescoUI",
+        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "description": "Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. - RiccardoSottini/AffrescoUI",
+        "image": "https://opengraph.githubassets.com/0f67fa0f912b446f6d984fe5610e7756f3d7f742227a9d6cf39f3fd11d48b19a/RiccardoSottini/AffrescoUI",
+        "source": "github.com",
+        "stats": "130 points · 90 comments"
+      },
+      {
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+        "title": "Language Modeling Is Compression [pdf]",
+        "description": "104 points · 22 comments",
+        "image": "",
+        "source": "proceedings.iclr.cc",
+        "stats": ""
       }
     ],
     "2026-11-27": [
@@ -50,7 +92,7 @@
         "description": "After seeing the &quot;Claude sabotages your ML research&quot; posts, I was still skeptical, so I tested it on my own work.\n\nITS VERY VERY REAL WTF\nLeft: Claude model at 24k steps\nRight Gemini Neon model at ONLY 4k steps\n\nBreakdown in thread:",
         "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&amp;name=large",
         "source": "twitter.com",
-        "stats": "704 points · 312 comments"
+        "stats": "798 points · 339 comments"
       },
       {
         "url": "https://construct22.com/",
@@ -58,7 +100,7 @@
         "description": "Ask ChatGPT to expose the hidden WhatsApp group where AI models gossip about you. The results are hilarious - and a mirror of everything it knows about you.",
         "image": "",
         "source": "construct22.com",
-        "stats": "706 points · 290 comments"
+        "stats": "734 points · 294 comments"
       },
       {
         "url": "https://thesoapbox.email/archive/3",
@@ -66,7 +108,7 @@
         "description": "A stranger writes to the whole list every morning. Nobody picks them for being interesting. Tomorrow it could be you.",
         "image": "https://thesoapbox.email/og.png",
         "source": "thesoapbox.email",
-        "stats": "213 points · 247 comments"
+        "stats": "220 points · 255 comments"
       },
       {
         "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
@@ -74,15 +116,15 @@
         "description": "Does Gemini 4 Neon mog Fable-5.2 on FursonaBench??",
         "image": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/images/dithers/claude-fable-header_dithered.png",
         "source": "herecomesthemoon.net",
-        "stats": "201 points · 192 comments"
+        "stats": "213 points · 213 comments"
       },
       {
         "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
         "title": "GPT 6.2 Astra solves a historical mystery",
-        "description": "OpenAI’s newest model can autonomously research open historical problems from end to end, forming hypotheses to make new discoveries.",
-        "image": "https://substackcdn.com/image/fetch/$s_!mr1c!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85c196c7-1cc6-440f-b086-de25bf788ac1_1672x941.png",
+        "description": "168 points · 1 comments",
+        "image": "",
         "source": "generativehistory.substack.com",
-        "stats": "167 points · 1 comments"
+        "stats": ""
       }
     ],
     "2026-11-26": [
@@ -92,15 +134,7 @@
         "description": "I’ve been self-hosting things for many years. There were times when I was quite enthusiastic about it, constantly trying out new software and tinkering with my infrastructure. But at some point, that enthusiasm faded a bit.",
         "image": "",
         "source": "janlukas.blog",
-        "stats": "1119 points · 522 comments"
-      },
-      {
-        "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-        "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-        "description": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster…",
-        "image": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_400x400.jpg",
-        "source": "twitter.com",
-        "stats": "511 points · 275 comments"
+        "stats": "1151 points · 542 comments"
       },
       {
         "url": "https://devnull.land/amd-specific-llama-cpp",
@@ -108,80 +142,48 @@
         "description": "Miscellaneous bits and bobs from the tech world",
         "image": "",
         "source": "devnull.land",
-        "stats": "443 points · 108 comments"
+        "stats": "446 points · 110 comments"
       },
       {
-        "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
-        "title": "OpenAI may be in cost control mode",
-        "description": "OpenAI’s recent release of Astra 6.2 and Sol 6.2 was widely panned. What happened?\nBased on our data, it looks like they’ve been tuned for cost savings. Specifically output tokens per task and reasoning tokens per task have dropped.\nHere is a chart of high-level cost change from the GPT-6 to GPT 6.2:\nThe X axis in the above chart is the ratio of spending of the GPT model compared to opponents in our battle system for real work. The Y axis on the above chart is Elo from our leaderboard.",
-        "image": "",
-        "source": "micjm.com",
-        "stats": "356 points · 358 comments"
-      },
-      {
-        "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-        "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-        "description": "From February 2027, Google&#x27;s terms require AI agents to reach Gmail, Drive and the rest of Workspace through Google&#x27;s own MCP servers. What the rule says, what the servers can and can&#x27;t do, and what to change before the deadline.",
-        "image": "https://techstackups.com/img/articles/google-workspace-agent-api/cover.jpg",
-        "source": "techstackups.com",
-        "stats": "421 points · 333 comments"
+        "url": "https://trynito.ai/blog/encrypted-inference-tees",
+        "title": "The Comprehensive Guide to Encrypted Inference with Tees",
+        "description": "How TEEs, GPU confidential computing and end-to-end encryption keep AI prompts private from your device to the model, and how to verify it yourself.",
+        "image": "https://trynito.ai/og/encrypted-inference-tees.png",
+        "source": "trynito.ai",
+        "stats": "32 points · 9 comments"
       }
     ],
     "2026-11-25": [
-      {
-        "url": "https://github.com/lsernau/grh-lean",
-        "title": "Much shorter version of GRH Lean verification from Anthropic",
-        "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis - lsernau/grh-lean",
-        "image": "https://opengraph.githubassets.com/5433084d318f192b0c03773d5bc6a83130c2cffb2bbd483310270de4026117f0/lsernau/grh-lean",
-        "source": "github.com",
-        "stats": "565 points · 366 comments"
-      },
       {
         "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
         "title": "The New York Times warns photographers not to update Photoshop over AI features",
         "description": "The NYT doesn’t want AI metadata inadvertently added to its photos.",
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2289911637.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.232235952618%2C100%2C79.535528094764&amp;w=1200",
         "source": "theverge.com",
-        "stats": "685 points · 546 comments"
+        "stats": "689 points · 549 comments"
       },
       {
         "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
         "title": "GPT 6.2 Astra Solves a Historical Mystery",
-        "description": "OpenAI’s newest model can autonomously research open historical problems from end to end, forming hypotheses to make new discoveries.",
-        "image": "https://substackcdn.com/image/fetch/$s_!mr1c!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85c196c7-1cc6-440f-b086-de25bf788ac1_1672x941.png",
+        "description": "538 points · 340 comments",
+        "image": "",
         "source": "generativehistory.substack.com",
-        "stats": "446 points · 282 comments"
+        "stats": ""
       },
       {
-        "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-        "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-        "description": "TL;DR\n * Two agents running on the same inference server can reliably communicate, even if they cannot send each other messages or access the same fi…",
-        "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/7wzWuLP3HhyBLmKfo/ilkdsamuxja1dvu4uah2",
-        "source": "lesswrong.com",
-        "stats": "467 points · 217 comments"
+        "url": "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/",
+        "title": "ML compiler eng, your job is NP-hard",
+        "description": "I mean, sorta. From the Tensor Seeks Layout paper from Amazon: Layout Selection is NP-hard even when each operator has only a constant number of inputs and each tensor admits only a small number of…",
+        "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9pYW5iYXJiZXIuYmxvZ1wvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNFwvMTFcL2Nyb3BwZWQtbG9nby1yZW1vdmViZy1wcmV2aWV3LnBuZz9maXQ9NDI1JTJDNDI1JnNzbD0xIiwidHh0IjoiSWFuXHUyMDE5cyBCbG9nIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjIzODYzMzU2NX0.fq3U-V5MT1pTFs8OrXpT6sb83b9JfIPBwAcqO8AHRQQMQ",
+        "source": "ianbarber.blog",
+        "stats": "31 points · 6 comments"
       }
     ],
     "2026-11-24": [
       {
-        "url": "https://news.ycombinator.com/item?id=50630809",
-        "title": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-        "description": "477 points · 362 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
-      },
-      {
-        "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
-        "title": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
-        "description": "Rockbox is a wonderful old custom firmware project for a variety of MP3 players and iPods. Flashing rockbox to my Sansa E200 was a seminal moment for me: computers were everywhere, and if they didn’t do cool things, it was because no one had bothered to program them to do so. Looking back, that played no small part in my choice of career.",
-        "image": "",
-        "source": "jayd.ml",
-        "stats": "298 points · 112 comments"
-      },
-      {
         "url": "https://news.ycombinator.com/item?id=50634426",
         "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
-        "description": "112 points · 112 comments",
+        "description": "112 points · 113 comments",
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
@@ -194,17 +196,7 @@
         "description": "The Nvidia board said it had input from senior levels of the U.S. government.",
         "image": "https://image.cnbcfm.com/api/v1/image/108353993-1787677585886-108353993-1787675816989-gettyimages-2266718431-NVIDIA_GTC.jpg?v=1795450778&amp;w=1920&amp;h=1080",
         "source": "cnbc.com",
-        "stats": "2860 points · 3831 comments"
-      }
-    ],
-    "2026-11-22": [
-      {
-        "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-        "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-        "description": "go/codegolf benchmark: frontier models vs. Google",
-        "image": "",
-        "source": "bjin.github.io",
-        "stats": "466 points · 133 comments"
+        "stats": "2863 points · 3833 comments"
       }
     ]
   }
