@@ -1,53 +1,95 @@
 {
-  "lastUpdated": "2026-11-29T10:00:23.166Z",
+  "lastUpdated": "2026-11-30T11:17:42.171Z",
   "days": {
-    "2026-11-29": [
+    "2026-11-30": [
       {
-        "url": "https://news.ycombinator.com/item?id=50685061",
-        "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-        "description": "34 points · 38 comments",
+        "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+        "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+        "description": "210 points · 157 comments",
+        "image": "",
+        "source": "videocardz.com",
+        "stats": ""
+      },
+      {
+        "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
+        "title": "Google CEO promises to review Gemini-related Google account bans",
+        "description": "Thank you for raising this. Confirming it was automated account security signals, not Antigravity usage, that caused this temporary account lockdown. Glad it’s resolved.\n\nBut we are already looking at the whole area to see how we can improve and handle this type of issue.  We know how important it…",
+        "image": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_400x400.jpg",
+        "source": "twitter.com",
+        "stats": "33 points · 11 comments"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50695664",
+        "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+        "description": "25 points · 7 comments",
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
       },
       {
-        "url": "https://twitter.com/nixonist/status/2126542374914650114",
-        "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
-        "description": "I was having Claude translate whole copyrighted books, which it had no problem with as long as they weren&#x27;t political. As soon as I wanted it to compile materials from Unqualified Reservations, it started tripping itself up every 5 seconds, and gave me this curious explanation:",
-        "image": "https://pbs.twimg.com/media/HYL5-2eaMAAly6p?format=webp&amp;name=large",
-        "source": "twitter.com",
-        "stats": "20 points · 2 comments"
-      },
-      {
-        "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
-        "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
-        "description": "An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster.",
-        "image": "https://cdn.mos.cms.futurecdn.net/Hq9boHAew6Tq3qR8Vsnd6c-1920-80.jpg",
-        "source": "tomshardware.com",
-        "stats": "24 points · 8 comments"
-      },
-      {
-        "url": "https://twitter.com/itsnoahd/status/2126815531189596363",
-        "title": "\"Sigh my Google account got banned\" [for using Gemini Neon/Antigravity]",
-        "description": "Sigh… my google account got banned.",
-        "image": "https://pbs.twimg.com/media/HYP3dFeXAAAOmk8?format=webp&amp;name=large",
-        "source": "twitter.com",
-        "stats": "12 points · 10 comments"
-      },
-      {
-        "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
-        "title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
-        "description": "13 points · 1 comments",
-        "image": "",
-        "source": "ft.com",
+        "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
+        "title": "Tim Bray: Can AI Be Made Ethical?",
+        "description": "20 points · 4 comments",
+        "image": "https://www.tbray.org/ongoing/misc/podcast-default.jpg",
+        "source": "tbray.org",
         "stats": ""
+      },
+      {
+        "url": "https://www.forbes.com/sites/jimosman/2026/11/29/the-fed-has-exposed-a-3-trillion-risk-in-ai-stocks/",
+        "title": "The Fed Has Exposed a $3T Risk in AI Stocks",
+        "description": "4 points · 0 comments",
+        "image": "",
+        "source": "forbes.com",
+        "stats": ""
+      }
+    ],
+    "2026-11-29": [
+      {
+        "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "title": "Google account banned due to Gemini usage?",
+        "description": "I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Getting that banned would be a cataclysmic event to my daily life, my ability to earn an income, pay my…",
+        "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
+        "source": "twitter.com",
+        "stats": "582 points · 369 comments"
+      },
+      {
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "description": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialist…",
+        "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&amp;name=large",
+        "source": "twitter.com",
+        "stats": "469 points · 405 comments"
+      },
+      {
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "title": "Claude and I found a dwarf planet candidate",
+        "description": "It&#x27;s the ~50th largest known object in our entire solar system.",
+        "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&amp;w=1200&amp;q=75",
+        "source": "joshuawolk.com",
+        "stats": "388 points · 151 comments"
+      },
+      {
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "description": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
+        "image": "https://opengraph.githubassets.com/f7515a94287dee5a3987a2a83a6d3645a6eb13a0175d665bfc8691f04f080197/google-antigravity/antigravity-cli/issues/1890",
+        "source": "github.com",
+        "stats": "633 points · 309 comments"
+      },
+      {
+        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+        "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "description": "Contribute to zkpstandard/latticefrontier development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/b46a07705b26996b08e4cacc84882c83e5c14aaec1d1392dc6f8c293fb583460/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+        "source": "github.com",
+        "stats": "289 points · 191 comments"
       }
     ],
     "2026-11-28": [
       {
         "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
         "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-        "description": "966 points · 381 comments",
+        "description": "991 points · 393 comments",
         "image": "",
         "source": "xinyadu.github.io",
         "stats": ""
@@ -58,31 +100,31 @@
         "description": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it.",
         "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
         "source": "malspark.com",
-        "stats": "307 points · 94 comments"
-      },
-      {
-        "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-        "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-        "description": "224 points · 181 comments",
-        "image": "",
-        "source": "drmahfouz.substack.com",
-        "stats": ""
+        "stats": "321 points · 98 comments"
       },
       {
         "url": "https://github.com/RiccardoSottini/AffrescoUI",
         "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
         "description": "Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. - RiccardoSottini/AffrescoUI",
-        "image": "https://opengraph.githubassets.com/0f67fa0f912b446f6d984fe5610e7756f3d7f742227a9d6cf39f3fd11d48b19a/RiccardoSottini/AffrescoUI",
+        "image": "https://opengraph.githubassets.com/605bec7d9fa1aea9b533e1af66a76bac2f20fc69da2a44f4fb664caecdef2ff9/RiccardoSottini/AffrescoUI",
         "source": "github.com",
-        "stats": "130 points · 90 comments"
+        "stats": "146 points · 104 comments"
       },
       {
         "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
         "title": "Language Modeling Is Compression [pdf]",
-        "description": "104 points · 22 comments",
+        "description": "121 points · 25 comments",
         "image": "",
         "source": "proceedings.iclr.cc",
         "stats": ""
+      },
+      {
+        "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+        "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+        "description": "Character.AI Bankruptcy Auctions 21M Users Private Conversations South Korean AI chatbots face privacy risks during sales, experts warn",
+        "image": "https://www.chosun.com/resizer/v2/EAGNNTCN4NG5XPIGBL5DPRPAOM.png?auth=3cb1a4deedde378d28be73f73910ab2c3864f59640828b3cb8873a569019c8a4&amp;width=1200&amp;height=630&amp;smart=true",
+        "source": "chosun.com",
+        "stats": "75 points · 18 comments"
       }
     ],
     "2026-11-27": [
@@ -92,23 +134,7 @@
         "description": "After seeing the &quot;Claude sabotages your ML research&quot; posts, I was still skeptical, so I tested it on my own work.\n\nITS VERY VERY REAL WTF\nLeft: Claude model at 24k steps\nRight Gemini Neon model at ONLY 4k steps\n\nBreakdown in thread:",
         "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&amp;name=large",
         "source": "twitter.com",
-        "stats": "798 points · 339 comments"
-      },
-      {
-        "url": "https://construct22.com/",
-        "title": "Group chat where your AI talks behind your back",
-        "description": "Ask ChatGPT to expose the hidden WhatsApp group where AI models gossip about you. The results are hilarious - and a mirror of everything it knows about you.",
-        "image": "",
-        "source": "construct22.com",
-        "stats": "734 points · 294 comments"
-      },
-      {
-        "url": "https://thesoapbox.email/archive/3",
-        "title": "I'm Scared of AI",
-        "description": "A stranger writes to the whole list every morning. Nobody picks them for being interesting. Tomorrow it could be you.",
-        "image": "https://thesoapbox.email/og.png",
-        "source": "thesoapbox.email",
-        "stats": "220 points · 255 comments"
+        "stats": "820 points · 343 comments"
       },
       {
         "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
@@ -116,15 +142,7 @@
         "description": "Does Gemini 4 Neon mog Fable-5.2 on FursonaBench??",
         "image": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/images/dithers/claude-fable-header_dithered.png",
         "source": "herecomesthemoon.net",
-        "stats": "213 points · 213 comments"
-      },
-      {
-        "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-        "title": "GPT 6.2 Astra solves a historical mystery",
-        "description": "168 points · 1 comments",
-        "image": "",
-        "source": "generativehistory.substack.com",
-        "stats": ""
+        "stats": "214 points · 218 comments"
       }
     ],
     "2026-11-26": [
@@ -134,69 +152,27 @@
         "description": "I’ve been self-hosting things for many years. There were times when I was quite enthusiastic about it, constantly trying out new software and tinkering with my infrastructure. But at some point, that enthusiasm faded a bit.",
         "image": "",
         "source": "janlukas.blog",
-        "stats": "1151 points · 542 comments"
-      },
-      {
-        "url": "https://devnull.land/amd-specific-llama-cpp",
-        "title": "AMD-specific fork of llama.cpp",
-        "description": "Miscellaneous bits and bobs from the tech world",
-        "image": "",
-        "source": "devnull.land",
-        "stats": "446 points · 110 comments"
-      },
-      {
-        "url": "https://trynito.ai/blog/encrypted-inference-tees",
-        "title": "The Comprehensive Guide to Encrypted Inference with Tees",
-        "description": "How TEEs, GPU confidential computing and end-to-end encryption keep AI prompts private from your device to the model, and how to verify it yourself.",
-        "image": "https://trynito.ai/og/encrypted-inference-tees.png",
-        "source": "trynito.ai",
-        "stats": "32 points · 9 comments"
+        "stats": "1164 points · 552 comments"
       }
     ],
     "2026-11-25": [
       {
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-        "title": "The New York Times warns photographers not to update Photoshop over AI features",
-        "description": "The NYT doesn’t want AI metadata inadvertently added to its photos.",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2289911637.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.232235952618%2C100%2C79.535528094764&amp;w=1200",
-        "source": "theverge.com",
-        "stats": "689 points · 549 comments"
-      },
-      {
         "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
         "title": "GPT 6.2 Astra Solves a Historical Mystery",
-        "description": "538 points · 340 comments",
+        "description": "547 points · 346 comments",
         "image": "",
         "source": "generativehistory.substack.com",
         "stats": ""
-      },
-      {
-        "url": "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/",
-        "title": "ML compiler eng, your job is NP-hard",
-        "description": "I mean, sorta. From the Tensor Seeks Layout paper from Amazon: Layout Selection is NP-hard even when each operator has only a constant number of inputs and each tensor admits only a small number of…",
-        "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9pYW5iYXJiZXIuYmxvZ1wvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNFwvMTFcL2Nyb3BwZWQtbG9nby1yZW1vdmViZy1wcmV2aWV3LnBuZz9maXQ9NDI1JTJDNDI1JnNzbD0xIiwidHh0IjoiSWFuXHUyMDE5cyBCbG9nIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjIzODYzMzU2NX0.fq3U-V5MT1pTFs8OrXpT6sb83b9JfIPBwAcqO8AHRQQMQ",
-        "source": "ianbarber.blog",
-        "stats": "31 points · 6 comments"
       }
     ],
     "2026-11-24": [
       {
-        "url": "https://news.ycombinator.com/item?id=50634426",
-        "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
-        "description": "112 points · 113 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
-      }
-    ],
-    "2026-11-23": [
-      {
-        "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-        "title": "Nvidia Reinstates Jensen Huang as CEO",
-        "description": "The Nvidia board said it had input from senior levels of the U.S. government.",
-        "image": "https://image.cnbcfm.com/api/v1/image/108353993-1787677585886-108353993-1787675816989-gettyimages-2266718431-NVIDIA_GTC.jpg?v=1795450778&amp;w=1920&amp;h=1080",
-        "source": "cnbc.com",
-        "stats": "2863 points · 3833 comments"
+        "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+        "title": "New York Ban AI Chatbot Toys for 5 Years",
+        "description": "Governor Hochul signed a bill establishing a five-year pause on AI chatbot toys.",
+        "image": "https://www.governor.ny.gov/sites/default/files/styles/cover_image_660x400_/public/2026-11/AI_Toys_Bill_1280.jpg?h=73e529be&amp;itok=9iXJUbaS",
+        "source": "governor.ny.gov",
+        "stats": "173 points · 129 comments"
       }
     ]
   }
