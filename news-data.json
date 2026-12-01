@@ -1,64 +1,98 @@
 {
-  "lastUpdated": "2026-11-30T11:17:42.171Z",
+  "lastUpdated": "2026-12-01T18:53:59.688Z",
   "days": {
+    "2026-12-01": [
+      {
+        "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+        "title": "Anthropic suspended us in the most critical time of the year",
+        "description": "253 points · 189 comments",
+        "image": "",
+        "source": "weli.dev",
+        "stats": ""
+      },
+      {
+        "url": "https://www.hetzner.com/ai/inference-api/",
+        "title": "Hetzner Inference API",
+        "description": "Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token.",
+        "image": "",
+        "source": "hetzner.com",
+        "stats": "484 points · 161 comments"
+      },
+      {
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+        "title": "Claude's 5-minute timer is 23% of your coding bill",
+        "description": "Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.",
+        "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+        "source": "requesty.ai",
+        "stats": "130 points · 45 comments"
+      },
+      {
+        "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+        "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+        "description": "Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues",
+        "image": "",
+        "source": "lkml.iu.edu",
+        "stats": "209 points · 168 comments"
+      },
+      {
+        "url": "https://draftmux.raine.dev/",
+        "title": "Show HN: A GUI for polishing the text your coding agent writes",
+        "description": "An editor for iterating on a message with your coding agent. Hand a PR description, issue or Slack update off from Claude Code or pi, polish it beside a live preview, and hand it back.",
+        "image": "https://draftmux.raine.dev/img/social.png",
+        "source": "draftmux.raine.dev",
+        "stats": "169 points · 76 comments"
+      }
+    ],
     "2026-11-30": [
       {
-        "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-        "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
-        "description": "210 points · 157 comments",
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+        "title": "People report Claude sabotages any ML-related projects/tasks",
+        "description": "1088 points · 371 comments",
         "image": "",
-        "source": "videocardz.com",
+        "source": "reddit.com",
         "stats": ""
       },
       {
-        "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
-        "title": "Google CEO promises to review Gemini-related Google account bans",
-        "description": "Thank you for raising this. Confirming it was automated account security signals, not Antigravity usage, that caused this temporary account lockdown. Glad it’s resolved.\n\nBut we are already looking at the whole area to see how we can improve and handle this type of issue.  We know how important it…",
-        "image": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_400x400.jpg",
+        "url": "https://cirg.org/statements/1/",
+        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "description": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.",
+        "image": "",
+        "source": "cirg.org",
+        "stats": "779 points · 423 comments"
+      },
+      {
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+        "description": "Contribute to QuixiAI/nvdriver development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/5aae49db6279a2198e238d2f465aa5099a5ea87a6ce8bcb8913c6e9854f6ed4e/QuixiAI/nvdriver",
+        "source": "github.com",
+        "stats": "912 points · 453 comments"
+      },
+      {
+        "url": "https://www.crowdgpt.net/",
+        "title": "CrowdGPT – A Collaboratively Trained AI",
+        "description": "575 points · 230 comments",
+        "image": "",
+        "source": "crowdgpt.net",
+        "stats": ""
+      },
+      {
+        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+        "title": "Cryptanalytic result from Anthropic: paper title leaked",
+        "description": "&quot;Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings&quot;",
+        "image": "https://pbs.twimg.com/media/HYYI_KBXMAAvcAq?format=webp&amp;name=large",
         "source": "twitter.com",
-        "stats": "33 points · 11 comments"
-      },
-      {
-        "url": "https://news.ycombinator.com/item?id=50695664",
-        "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
-        "description": "25 points · 7 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
-      },
-      {
-        "url": "https://www.tbray.org/ongoing/When/202x/2026/11/24/Can-AI-Be-Ethical",
-        "title": "Tim Bray: Can AI Be Made Ethical?",
-        "description": "20 points · 4 comments",
-        "image": "https://www.tbray.org/ongoing/misc/podcast-default.jpg",
-        "source": "tbray.org",
-        "stats": ""
-      },
-      {
-        "url": "https://www.forbes.com/sites/jimosman/2026/11/29/the-fed-has-exposed-a-3-trillion-risk-in-ai-stocks/",
-        "title": "The Fed Has Exposed a $3T Risk in AI Stocks",
-        "description": "4 points · 0 comments",
-        "image": "",
-        "source": "forbes.com",
-        "stats": ""
+        "stats": "555 points · 766 comments"
       }
     ],
     "2026-11-29": [
-      {
-        "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-        "title": "Google account banned due to Gemini usage?",
-        "description": "I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Getting that banned would be a cataclysmic event to my daily life, my ability to earn an income, pay my…",
-        "image": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
-        "source": "twitter.com",
-        "stats": "582 points · 369 comments"
-      },
       {
         "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
         "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
         "description": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialist…",
         "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&amp;name=large",
         "source": "twitter.com",
-        "stats": "469 points · 405 comments"
+        "stats": "645 points · 617 comments"
       },
       {
         "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
@@ -66,15 +100,15 @@
         "description": "It&#x27;s the ~50th largest known object in our entire solar system.",
         "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&amp;w=1200&amp;q=75",
         "source": "joshuawolk.com",
-        "stats": "388 points · 151 comments"
+        "stats": "529 points · 199 comments"
       },
       {
         "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
         "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
         "description": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
-        "image": "https://opengraph.githubassets.com/f7515a94287dee5a3987a2a83a6d3645a6eb13a0175d665bfc8691f04f080197/google-antigravity/antigravity-cli/issues/1890",
+        "image": "https://opengraph.githubassets.com/9563f387df16c2b6e8a64a18a1da1aa401b7b940bd4802040da4ea5d072654cc/google-antigravity/antigravity-cli/issues/1890",
         "source": "github.com",
-        "stats": "633 points · 309 comments"
+        "stats": "664 points · 321 comments"
       },
       {
         "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
@@ -82,7 +116,15 @@
         "description": "Contribute to zkpstandard/latticefrontier development by creating an account on GitHub.",
         "image": "https://opengraph.githubassets.com/b46a07705b26996b08e4cacc84882c83e5c14aaec1d1392dc6f8c293fb583460/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
         "source": "github.com",
-        "stats": "289 points · 191 comments"
+        "stats": "291 points · 202 comments"
+      },
+      {
+        "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+        "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+        "description": "Four federal cases this year trace shell companies and false paperwork moving hundreds of millions in Nvidia chips to China.",
+        "image": "https://ailately.com/articles/chip-smuggling-route-to-china/opengraph-image?29d01c70ad841a73",
+        "source": "ailately.com",
+        "stats": "335 points · 159 comments"
       }
     ],
     "2026-11-28": [
@@ -163,16 +205,6 @@
         "image": "",
         "source": "generativehistory.substack.com",
         "stats": ""
-      }
-    ],
-    "2026-11-24": [
-      {
-        "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-        "title": "New York Ban AI Chatbot Toys for 5 Years",
-        "description": "Governor Hochul signed a bill establishing a five-year pause on AI chatbot toys.",
-        "image": "https://www.governor.ny.gov/sites/default/files/styles/cover_image_660x400_/public/2026-11/AI_Toys_Bill_1280.jpg?h=73e529be&amp;itok=9iXJUbaS",
-        "source": "governor.ny.gov",
-        "stats": "173 points · 129 comments"
       }
     ]
   }
