@@ -1,11 +1,79 @@
 {
-  "lastUpdated": "2026-12-01T18:53:59.688Z",
+  "lastUpdated": "2026-12-03T00:05:17.423Z",
   "days": {
+    "2026-12-03": [
+      {
+        "url": "https://papirhus.com",
+        "title": "Show HN: Papirhus – A whiteboard for teams working with AI",
+        "description": "Plans now start in scattered chats and docs. Good ideas get lost before anyone writes them down.",
+        "image": "https://papirhus.com/og-image.png",
+        "source": "papirhus.com",
+        "stats": "1 points · 0 comments"
+      },
+      {
+        "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
+        "title": "Flock to cut 30% of workforce as AI 'surveillance state' backlash takes toll",
+        "description": "1 points · 0 comments",
+        "image": "",
+        "source": "ft.com",
+        "stats": ""
+      }
+    ],
+    "2026-12-02": [
+      {
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+        "title": "Anthropic and OpenAI should release their secret internal models",
+        "description": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
+        "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
+        "source": "dwarkesh.com",
+        "stats": "440 points · 270 comments"
+      },
+      {
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "description": "330 points · 72 comments",
+        "image": "",
+        "source": "lists.zx2c4.com",
+        "stats": ""
+      },
+      {
+        "url": "https://eugenrochko.com/robots",
+        "title": "Objections to \"AI\"",
+        "description": "A document to save me time arguing about this.",
+        "image": "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg",
+        "source": "eugenrochko.com",
+        "stats": "465 points · 678 comments"
+      },
+      {
+        "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+        "title": "Nvidia partners with SpaceX to launch datacenters into space",
+        "description": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
+        "image": "https://image.nextplatform.com/5313884.jpg?imageId=5313884&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+        "source": "nextplatform.com",
+        "stats": "269 points · 770 comments"
+      },
+      {
+        "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+        "title": "The bitter lesson ate your AI factory",
+        "description": "For every AI workflow we define, the next model makes it useless.",
+        "image": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
+        "source": "zmievsa.org",
+        "stats": "334 points · 264 comments"
+      }
+    ],
     "2026-12-01": [
       {
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+        "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+        "description": "Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.",
+        "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+        "source": "requesty.ai",
+        "stats": "454 points · 202 comments"
+      },
+      {
         "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-        "title": "Anthropic suspended us in the most critical time of the year",
-        "description": "253 points · 189 comments",
+        "title": "Anthropic suspended us in the busiest week of the year",
+        "description": "497 points · 364 comments",
         "image": "",
         "source": "weli.dev",
         "stats": ""
@@ -16,15 +84,7 @@
         "description": "Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token.",
         "image": "",
         "source": "hetzner.com",
-        "stats": "484 points · 161 comments"
-      },
-      {
-        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-        "title": "Claude's 5-minute timer is 23% of your coding bill",
-        "description": "Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.",
-        "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
-        "source": "requesty.ai",
-        "stats": "130 points · 45 comments"
+        "stats": "557 points · 190 comments"
       },
       {
         "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
@@ -32,7 +92,7 @@
         "description": "Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues",
         "image": "",
         "source": "lkml.iu.edu",
-        "stats": "209 points · 168 comments"
+        "stats": "232 points · 191 comments"
       },
       {
         "url": "https://draftmux.raine.dev/",
@@ -40,49 +100,33 @@
         "description": "An editor for iterating on a message with your coding agent. Hand a PR description, issue or Slack update off from Claude Code or pi, polish it beside a live preview, and hand it back.",
         "image": "https://draftmux.raine.dev/img/social.png",
         "source": "draftmux.raine.dev",
-        "stats": "169 points · 76 comments"
+        "stats": "226 points · 100 comments"
       }
     ],
     "2026-11-30": [
-      {
-        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-        "title": "People report Claude sabotages any ML-related projects/tasks",
-        "description": "1088 points · 371 comments",
-        "image": "",
-        "source": "reddit.com",
-        "stats": ""
-      },
       {
         "url": "https://cirg.org/statements/1/",
         "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
         "description": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.",
         "image": "",
         "source": "cirg.org",
-        "stats": "779 points · 423 comments"
+        "stats": "807 points · 439 comments"
       },
       {
         "url": "https://github.com/QuixiAI/nvdriver",
         "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
         "description": "Contribute to QuixiAI/nvdriver development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/5aae49db6279a2198e238d2f465aa5099a5ea87a6ce8bcb8913c6e9854f6ed4e/QuixiAI/nvdriver",
+        "image": "https://opengraph.githubassets.com/41dce1bfedd311f871db31982dc593becb8cdfa1c3c7c36273c64ed64be5628f/QuixiAI/nvdriver",
         "source": "github.com",
-        "stats": "912 points · 453 comments"
+        "stats": "945 points · 468 comments"
       },
       {
         "url": "https://www.crowdgpt.net/",
         "title": "CrowdGPT – A Collaboratively Trained AI",
-        "description": "575 points · 230 comments",
+        "description": "595 points · 241 comments",
         "image": "",
         "source": "crowdgpt.net",
         "stats": ""
-      },
-      {
-        "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-        "title": "Cryptanalytic result from Anthropic: paper title leaked",
-        "description": "&quot;Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings&quot;",
-        "image": "https://pbs.twimg.com/media/HYYI_KBXMAAvcAq?format=webp&amp;name=large",
-        "source": "twitter.com",
-        "stats": "555 points · 766 comments"
       }
     ],
     "2026-11-29": [
@@ -185,26 +229,6 @@
         "image": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/images/dithers/claude-fable-header_dithered.png",
         "source": "herecomesthemoon.net",
         "stats": "214 points · 218 comments"
-      }
-    ],
-    "2026-11-26": [
-      {
-        "url": "https://janlukas.blog/posts/ai-self-hosting",
-        "title": "AI made self-hosting fun again",
-        "description": "I’ve been self-hosting things for many years. There were times when I was quite enthusiastic about it, constantly trying out new software and tinkering with my infrastructure. But at some point, that enthusiasm faded a bit.",
-        "image": "",
-        "source": "janlukas.blog",
-        "stats": "1164 points · 552 comments"
-      }
-    ],
-    "2026-11-25": [
-      {
-        "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-        "title": "GPT 6.2 Astra Solves a Historical Mystery",
-        "description": "547 points · 346 comments",
-        "image": "",
-        "source": "generativehistory.substack.com",
-        "stats": ""
       }
     ]
   }
