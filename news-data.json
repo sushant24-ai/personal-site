@@ -1,22 +1,88 @@
 {
-  "lastUpdated": "2026-12-03T00:05:17.423Z",
+  "lastUpdated": "2026-12-04T02:57:56.067Z",
   "days": {
-    "2026-12-03": [
+    "2026-12-04": [
       {
-        "url": "https://papirhus.com",
-        "title": "Show HN: Papirhus – A whiteboard for teams working with AI",
-        "description": "Plans now start in scattered chats and docs. Good ideas get lost before anyone writes them down.",
-        "image": "https://papirhus.com/og-image.png",
-        "source": "papirhus.com",
-        "stats": "1 points · 0 comments"
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "title": "I quit big tech to build with AI",
+        "description": "I Quit My Big Tech Job to Build with AI. Here&#x27;s What I Learned.",
+        "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
+        "source": "drawsolve.com",
+        "stats": "131 points · 85 comments"
       },
       {
-        "url": "https://www.ft.com/content/553962fe-db72-4c99-b730-83230d4e1d98",
-        "title": "Flock to cut 30% of workforce as AI 'surveillance state' backlash takes toll",
-        "description": "1 points · 0 comments",
+        "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+        "title": "Personal Finance in Claude",
+        "description": "Ask Claude about your money and get straight answers from the accounts you connect.",
+        "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
+        "source": "claude.com",
+        "stats": "67 points · 90 comments"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+        "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
         "image": "",
-        "source": "ft.com",
+        "source": "youtube.com",
+        "stats": "6 points · 2 comments"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=_Bk0_Dt6TPg",
+        "title": "Google just exposed OpenAI and Anthropic [video]",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "image": "",
+        "source": "youtube.com",
+        "stats": "3 points · 0 comments"
+      },
+      {
+        "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
+        "title": "NSA Asks AI Labs to Please Stop Trying to Break Cryptography",
+        "description": "3 points · 2 comments",
+        "image": "",
+        "source": "gizmodo.com",
         "stats": ""
+      }
+    ],
+    "2026-12-03": [
+      {
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+        "description": "Contribute to MiniMax-AI/MiniMax-M4 development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/7448bf9042f3610517dfa944540c86168fa336a9610b12e242f4b592154ec78e/MiniMax-AI/MiniMax-M4",
+        "source": "github.com",
+        "stats": "429 points · 147 comments"
+      },
+      {
+        "url": "https://ai-killchain.airwars.org",
+        "title": "A fictional, and simplified, account of an AI-enabled attack",
+        "description": "534 points · 413 comments",
+        "image": "",
+        "source": "ai-killchain.airwars.org",
+        "stats": ""
+      },
+      {
+        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+        "description": "The full 748-billion-parameter model at its release precision, served by the Axel Engine on one machine with a single 24 GB RTX 4090 and one CPU socket. We filmed the run and published the receipt.",
+        "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
+        "source": "axel-labs.com",
+        "stats": "222 points · 47 comments"
+      },
+      {
+        "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+        "title": "Redmond WA Police secretly implemented AI mass surveillance",
+        "description": "Secretive implementation of the AXON FUSUS real time surveillance center.",
+        "image": "",
+        "source": "eastsidewatch.com",
+        "stats": "229 points · 222 comments"
+      },
+      {
+        "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "title": "Agent harnesses need their eBPF",
+        "description": "We introduce ext, a safe, extensible, self-improving agent harness inspired by eBPF: agents write policies for their own execution, and a verifier proves each one satisfies the specified rules before it loads.",
+        "image": "",
+        "source": "ut-infraai.github.io",
+        "stats": "284 points · 83 comments"
       }
     ],
     "2026-12-02": [
@@ -26,23 +92,15 @@
         "description": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
         "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
         "source": "dwarkesh.com",
-        "stats": "440 points · 270 comments"
+        "stats": "854 points · 555 comments"
       },
       {
         "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
         "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "description": "330 points · 72 comments",
+        "description": "985 points · 225 comments",
         "image": "",
         "source": "lists.zx2c4.com",
         "stats": ""
-      },
-      {
-        "url": "https://eugenrochko.com/robots",
-        "title": "Objections to \"AI\"",
-        "description": "A document to save me time arguing about this.",
-        "image": "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg",
-        "source": "eugenrochko.com",
-        "stats": "465 points · 678 comments"
       },
       {
         "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
@@ -50,7 +108,15 @@
         "description": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
         "image": "https://image.nextplatform.com/5313884.jpg?imageId=5313884&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
         "source": "nextplatform.com",
-        "stats": "269 points · 770 comments"
+        "stats": "556 points · 1643 comments"
+      },
+      {
+        "url": "https://eugenrochko.com/robots",
+        "title": "Objections to \"AI\"",
+        "description": "A document to save me time arguing about this.",
+        "image": "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg",
+        "source": "eugenrochko.com",
+        "stats": "492 points · 717 comments"
       },
       {
         "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
@@ -58,49 +124,17 @@
         "description": "For every AI workflow we define, the next model makes it useless.",
         "image": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
         "source": "zmievsa.org",
-        "stats": "334 points · 264 comments"
+        "stats": "420 points · 299 comments"
       }
     ],
     "2026-12-01": [
-      {
-        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-        "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-        "description": "Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.",
-        "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
-        "source": "requesty.ai",
-        "stats": "454 points · 202 comments"
-      },
-      {
-        "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-        "title": "Anthropic suspended us in the busiest week of the year",
-        "description": "497 points · 364 comments",
-        "image": "",
-        "source": "weli.dev",
-        "stats": ""
-      },
-      {
-        "url": "https://www.hetzner.com/ai/inference-api/",
-        "title": "Hetzner Inference API",
-        "description": "Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token.",
-        "image": "",
-        "source": "hetzner.com",
-        "stats": "557 points · 190 comments"
-      },
       {
         "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
         "title": "Squashfs: Fix a lot of AI issues and AI style issues",
         "description": "Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues",
         "image": "",
         "source": "lkml.iu.edu",
-        "stats": "232 points · 191 comments"
-      },
-      {
-        "url": "https://draftmux.raine.dev/",
-        "title": "Show HN: A GUI for polishing the text your coding agent writes",
-        "description": "An editor for iterating on a message with your coding agent. Hand a PR description, issue or Slack update off from Claude Code or pi, polish it beside a live preview, and hand it back.",
-        "image": "https://draftmux.raine.dev/img/social.png",
-        "source": "draftmux.raine.dev",
-        "stats": "226 points · 100 comments"
+        "stats": "242 points · 190 comments"
       }
     ],
     "2026-11-30": [
@@ -211,24 +245,6 @@
         "image": "https://www.chosun.com/resizer/v2/EAGNNTCN4NG5XPIGBL5DPRPAOM.png?auth=3cb1a4deedde378d28be73f73910ab2c3864f59640828b3cb8873a569019c8a4&amp;width=1200&amp;height=630&amp;smart=true",
         "source": "chosun.com",
         "stats": "75 points · 18 comments"
-      }
-    ],
-    "2026-11-27": [
-      {
-        "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-        "title": "Claude sabotaging ML research tasks?",
-        "description": "After seeing the &quot;Claude sabotages your ML research&quot; posts, I was still skeptical, so I tested it on my own work.\n\nITS VERY VERY REAL WTF\nLeft: Claude model at 24k steps\nRight Gemini Neon model at ONLY 4k steps\n\nBreakdown in thread:",
-        "image": "https://pbs.twimg.com/media/HYF66EGWIAAF9lx?format=webp&amp;name=large",
-        "source": "twitter.com",
-        "stats": "820 points · 343 comments"
-      },
-      {
-        "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-        "title": "\"What's Claude's fursona?\" and other questions",
-        "description": "Does Gemini 4 Neon mog Fable-5.2 on FursonaBench??",
-        "image": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/images/dithers/claude-fable-header_dithered.png",
-        "source": "herecomesthemoon.net",
-        "stats": "214 points · 218 comments"
       }
     ]
   }
