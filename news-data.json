@@ -1,46 +1,88 @@
 {
-  "lastUpdated": "2026-12-04T02:57:56.067Z",
+  "lastUpdated": "2026-12-05T10:23:14.712Z",
   "days": {
+    "2026-12-05": [
+      {
+        "url": "https://echo.ls/dots-cwc/",
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "description": "598 points · 281 comments",
+        "image": "",
+        "source": "echo.ls",
+        "stats": ""
+      },
+      {
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+        "description": "Contribute to openai/math development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/85b2e6a53925288e63b6d240a02cd8d083d14c38103af488f4edd31bcf6ea473/openai/math",
+        "source": "github.com",
+        "stats": "198 points · 121 comments"
+      },
+      {
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+        "description": "Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world.",
+        "image": "https://andonlabs.com/mmm_bench_og.webp",
+        "source": "andonlabs.com",
+        "stats": "124 points · 86 comments"
+      },
+      {
+        "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+        "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+        "description": "Contribute to openai/math development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/85b2e6a53925288e63b6d240a02cd8d083d14c38103af488f4edd31bcf6ea473/openai/math",
+        "source": "github.com",
+        "stats": "97 points · 1 comments"
+      },
+      {
+        "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+        "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+        "description": "35 points · 2 comments",
+        "image": "",
+        "source": "jessesingal.substack.com",
+        "stats": ""
+      }
+    ],
     "2026-12-04": [
+      {
+        "url": "https://an.dywa.ng/ecc.html",
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "description": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ &#8617; https://words.filippo.io/nsa-advisory/ &#8617; https://blog.google/security/keeping-https-connections-safe-in-chrome/ &#8617; https://cirg.org/statements/1/ &#8617; https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 &#8617;",
+        "image": "",
+        "source": "an.dywa.ng",
+        "stats": "898 points · 614 comments"
+      },
       {
         "url": "https://drawsolve.com/blog/building-with-ai",
         "title": "I quit big tech to build with AI",
         "description": "I Quit My Big Tech Job to Build with AI. Here&#x27;s What I Learned.",
         "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
         "source": "drawsolve.com",
-        "stats": "131 points · 85 comments"
+        "stats": "850 points · 468 comments"
       },
       {
-        "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-        "title": "Personal Finance in Claude",
-        "description": "Ask Claude about your money and get straight answers from the accounts you connect.",
-        "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
-        "source": "claude.com",
-        "stats": "67 points · 90 comments"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+        "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+        "description": "602 points · 336 comments",
         "image": "",
-        "source": "youtube.com",
-        "stats": "6 points · 2 comments"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=_Bk0_Dt6TPg",
-        "title": "Google just exposed OpenAI and Anthropic [video]",
-        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-        "image": "",
-        "source": "youtube.com",
-        "stats": "3 points · 0 comments"
-      },
-      {
-        "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
-        "title": "NSA Asks AI Labs to Please Stop Trying to Break Cryptography",
-        "description": "3 points · 2 comments",
-        "image": "",
-        "source": "gizmodo.com",
+        "source": "reddit.com",
         "stats": ""
+      },
+      {
+        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "title": "Claude still falls for old jailbreak exploits",
+        "description": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot",
+        "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
+        "source": "spectrum.ieee.org",
+        "stats": "368 points · 215 comments"
+      },
+      {
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "title": "Intellectual Debt After Generative AI",
+        "description": "Who bears the cost when people and institutions stop cultivating real expertise?",
+        "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+        "source": "noemamag.com",
+        "stats": "585 points · 396 comments"
       }
     ],
     "2026-12-03": [
@@ -48,17 +90,9 @@
         "url": "https://github.com/MiniMax-AI/MiniMax-M4",
         "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
         "description": "Contribute to MiniMax-AI/MiniMax-M4 development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/7448bf9042f3610517dfa944540c86168fa336a9610b12e242f4b592154ec78e/MiniMax-AI/MiniMax-M4",
+        "image": "https://opengraph.githubassets.com/ddf19a767bbed3d13bb37a97a7c4ff86fb3edad2104d49dc0c52ef6a97b56919/MiniMax-AI/MiniMax-M4",
         "source": "github.com",
-        "stats": "429 points · 147 comments"
-      },
-      {
-        "url": "https://ai-killchain.airwars.org",
-        "title": "A fictional, and simplified, account of an AI-enabled attack",
-        "description": "534 points · 413 comments",
-        "image": "",
-        "source": "ai-killchain.airwars.org",
-        "stats": ""
+        "stats": "564 points · 203 comments"
       },
       {
         "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
@@ -66,7 +100,7 @@
         "description": "The full 748-billion-parameter model at its release precision, served by the Axel Engine on one machine with a single 24 GB RTX 4090 and one CPU socket. We filmed the run and published the receipt.",
         "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
         "source": "axel-labs.com",
-        "stats": "222 points · 47 comments"
+        "stats": "404 points · 105 comments"
       },
       {
         "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
@@ -74,7 +108,7 @@
         "description": "Secretive implementation of the AXON FUSUS real time surveillance center.",
         "image": "",
         "source": "eastsidewatch.com",
-        "stats": "229 points · 222 comments"
+        "stats": "263 points · 241 comments"
       },
       {
         "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
@@ -82,7 +116,15 @@
         "description": "We introduce ext, a safe, extensible, self-improving agent harness inspired by eBPF: agents write policies for their own execution, and a verifier proves each one satisfies the specified rules before it loads.",
         "image": "",
         "source": "ut-infraai.github.io",
-        "stats": "284 points · 83 comments"
+        "stats": "297 points · 94 comments"
+      },
+      {
+        "url": "https://github.com/NebuSec/ArtexPot",
+        "title": "Honeypots that hack the hacking agent back",
+        "description": "Honeypots that hack the hacking agent back. Contribute to NebuSec/ArtexPot development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/aaa6cf8ef7dea7b5e9cec23e28cb28497fc4048f50a07bc2abb1ed54fc31c294/NebuSec/ArtexPot",
+        "source": "github.com",
+        "stats": "149 points · 50 comments"
       }
     ],
     "2026-12-02": [
@@ -92,12 +134,12 @@
         "description": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
         "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
         "source": "dwarkesh.com",
-        "stats": "854 points · 555 comments"
+        "stats": "878 points · 565 comments"
       },
       {
         "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
         "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "description": "985 points · 225 comments",
+        "description": "999 points · 236 comments",
         "image": "",
         "source": "lists.zx2c4.com",
         "stats": ""
@@ -108,15 +150,7 @@
         "description": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
         "image": "https://image.nextplatform.com/5313884.jpg?imageId=5313884&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
         "source": "nextplatform.com",
-        "stats": "556 points · 1643 comments"
-      },
-      {
-        "url": "https://eugenrochko.com/robots",
-        "title": "Objections to \"AI\"",
-        "description": "A document to save me time arguing about this.",
-        "image": "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg",
-        "source": "eugenrochko.com",
-        "stats": "492 points · 717 comments"
+        "stats": "566 points · 1756 comments"
       },
       {
         "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
@@ -124,7 +158,15 @@
         "description": "For every AI workflow we define, the next model makes it useless.",
         "image": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
         "source": "zmievsa.org",
-        "stats": "420 points · 299 comments"
+        "stats": "447 points · 304 comments"
+      },
+      {
+        "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+        "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+        "description": "&quot;Hey ChatGPT, I&#039;m going for a drive. Can you start the Jeep, check my gas, wash the windshield, turn on the headlights, and roll down the windows?&quot;",
+        "image": "https://www.thedrive.com/wp-content/uploads/2026/12/jeep-chatgpt.jpg?w=1200",
+        "source": "thedrive.com",
+        "stats": "278 points · 164 comments"
       }
     ],
     "2026-12-01": [
@@ -203,48 +245,6 @@
         "image": "https://ailately.com/articles/chip-smuggling-route-to-china/opengraph-image?29d01c70ad841a73",
         "source": "ailately.com",
         "stats": "335 points · 159 comments"
-      }
-    ],
-    "2026-11-28": [
-      {
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-        "description": "991 points · 393 comments",
-        "image": "",
-        "source": "xinyadu.github.io",
-        "stats": ""
-      },
-      {
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "description": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it.",
-        "image": "https://malspark.com/blog/malicious-gguf-models-hugging-face/cover.png",
-        "source": "malspark.com",
-        "stats": "321 points · 98 comments"
-      },
-      {
-        "url": "https://github.com/RiccardoSottini/AffrescoUI",
-        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-        "description": "Any application, written in one format and rendered natively. Its users reshape it live, just by asking an AI. - RiccardoSottini/AffrescoUI",
-        "image": "https://opengraph.githubassets.com/605bec7d9fa1aea9b533e1af66a76bac2f20fc69da2a44f4fb664caecdef2ff9/RiccardoSottini/AffrescoUI",
-        "source": "github.com",
-        "stats": "146 points · 104 comments"
-      },
-      {
-        "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-        "title": "Language Modeling Is Compression [pdf]",
-        "description": "121 points · 25 comments",
-        "image": "",
-        "source": "proceedings.iclr.cc",
-        "stats": ""
-      },
-      {
-        "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
-        "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-        "description": "Character.AI Bankruptcy Auctions 21M Users Private Conversations South Korean AI chatbots face privacy risks during sales, experts warn",
-        "image": "https://www.chosun.com/resizer/v2/EAGNNTCN4NG5XPIGBL5DPRPAOM.png?auth=3cb1a4deedde378d28be73f73910ab2c3864f59640828b3cb8873a569019c8a4&amp;width=1200&amp;height=630&amp;smart=true",
-        "source": "chosun.com",
-        "stats": "75 points · 18 comments"
       }
     ]
   }
