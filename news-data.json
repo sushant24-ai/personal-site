@@ -1,46 +1,88 @@
 {
-  "lastUpdated": "2026-12-05T10:23:14.712Z",
+  "lastUpdated": "2026-12-06T10:04:10.919Z",
   "days": {
+    "2026-12-06": [
+      {
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "title": "The bitter lesson for agent memory",
+        "description": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
+        "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
+        "source": "hatchery.build",
+        "stats": "327 points · 110 comments"
+      },
+      {
+        "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "description": "signatures based on draft-ietf-sshm-composite-sigs-01 as &amp;quot;ssh-mldsa87-p384&amp;quot;\nwith the corresponding &amp;quot;ssh-mldsa87-p384-cert&amp;quot; certificate type\n\nNot yet enabled by default.\n\nok mark...",
+        "image": "https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "source": "github.com",
+        "stats": "155 points · 29 comments"
+      },
+      {
+        "url": "https://ghollbeck.github.io/claude-coke-blog/",
+        "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "description": "What happens when an AI agent told to make money starts losing it? Three experiments follow the risk from a supply chain to a simulated checkout.",
+        "image": "https://ghollbeck.github.io/claude-coke-blog/assets/social-preview.jpg?v=2",
+        "source": "ghollbeck.github.io",
+        "stats": "77 points · 47 comments"
+      },
+      {
+        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "description": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.",
+        "image": "https://hazyresearch.stanford.edu/hazy-logo.png",
+        "source": "hazyresearch.stanford.edu",
+        "stats": "68 points · 14 comments"
+      },
+      {
+        "url": "https://openexecutive.ai",
+        "title": "Time to Replace the Managers with AI?",
+        "description": "An executive, not an assistant",
+        "image": "https://openexecutive.ai/opengraph-image?020d92965a0feb48",
+        "source": "openexecutive.ai",
+        "stats": "35 points · 50 comments"
+      }
+    ],
     "2026-12-05": [
+      {
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "description": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+        "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+        "source": "anthropic.com",
+        "stats": "1105 points · 739 comments"
+      },
       {
         "url": "https://echo.ls/dots-cwc/",
         "title": "My OpenAI Dot made a discovery without me asking",
-        "description": "598 points · 281 comments",
+        "description": "805 points · 416 comments",
         "image": "",
         "source": "echo.ls",
         "stats": ""
       },
       {
-        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-        "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-        "description": "Contribute to openai/math development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/85b2e6a53925288e63b6d240a02cd8d083d14c38103af488f4edd31bcf6ea473/openai/math",
-        "source": "github.com",
-        "stats": "198 points · 121 comments"
+        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+        "title": "Anthropic is not living up to its ideals",
+        "description": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
+        "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+        "source": "lesswrong.com",
+        "stats": "356 points · 237 comments"
       },
       {
-        "url": "https://andonlabs.com/evals/mmm-bench",
-        "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-        "description": "Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world.",
-        "image": "https://andonlabs.com/mmm_bench_og.webp",
-        "source": "andonlabs.com",
-        "stats": "124 points · 86 comments"
+        "url": "https://mistral.ai/products/vibe/",
+        "title": "Mistral Vibe: The coding agent for chonky codebases",
+        "description": "Vibe (formerly Le Chat) is Mistral",
+        "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+        "source": "mistral.ai",
+        "stats": "419 points · 143 comments"
       },
       {
-        "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-        "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-        "description": "Contribute to openai/math development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/85b2e6a53925288e63b6d240a02cd8d083d14c38103af488f4edd31bcf6ea473/openai/math",
-        "source": "github.com",
-        "stats": "97 points · 1 comments"
-      },
-      {
-        "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
-        "title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
-        "description": "35 points · 2 comments",
+        "url": "https://oleksgorpynich.com/blog/claude-drone",
+        "title": "I gave Claude a $100 drone and some instructions",
+        "description": "Can Claude develop an &quot;Aerial Intelligence&quot; with the right harness?",
         "image": "",
-        "source": "jessesingal.substack.com",
-        "stats": ""
+        "source": "oleksgorpynich.com",
+        "stats": "197 points · 66 comments"
       }
     ],
     "2026-12-04": [
@@ -50,20 +92,20 @@
         "description": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ &#8617; https://words.filippo.io/nsa-advisory/ &#8617; https://blog.google/security/keeping-https-connections-safe-in-chrome/ &#8617; https://cirg.org/statements/1/ &#8617; https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 &#8617;",
         "image": "",
         "source": "an.dywa.ng",
-        "stats": "898 points · 614 comments"
+        "stats": "986 points · 672 comments"
       },
       {
-        "url": "https://drawsolve.com/blog/building-with-ai",
-        "title": "I quit big tech to build with AI",
-        "description": "I Quit My Big Tech Job to Build with AI. Here&#x27;s What I Learned.",
-        "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
-        "source": "drawsolve.com",
-        "stats": "850 points · 468 comments"
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "title": "Intellectual Debt After Generative AI",
+        "description": "Who bears the cost when people and institutions stop cultivating real expertise?",
+        "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+        "source": "noemamag.com",
+        "stats": "702 points · 479 comments"
       },
       {
         "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
         "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-        "description": "602 points · 336 comments",
+        "description": "615 points · 349 comments",
         "image": "",
         "source": "reddit.com",
         "stats": ""
@@ -74,15 +116,15 @@
         "description": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot",
         "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
         "source": "spectrum.ieee.org",
-        "stats": "368 points · 215 comments"
+        "stats": "404 points · 239 comments"
       },
       {
-        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-        "title": "Intellectual Debt After Generative AI",
-        "description": "Who bears the cost when people and institutions stop cultivating real expertise?",
-        "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-        "source": "noemamag.com",
-        "stats": "585 points · 396 comments"
+        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+        "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+        "description": "244 points · 52 comments",
+        "image": "",
+        "source": "newscientist.com",
+        "stats": ""
       }
     ],
     "2026-12-03": [
@@ -129,44 +171,20 @@
     ],
     "2026-12-02": [
       {
-        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-        "title": "Anthropic and OpenAI should release their secret internal models",
-        "description": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
-        "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
-        "source": "dwarkesh.com",
-        "stats": "878 points · 565 comments"
+        "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+        "title": "For random numbers on the GPU, encrypt a counter",
+        "description": "Save on memory traffic. Save save save!",
+        "image": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter.jpg",
+        "source": "klauria.tech",
+        "stats": "42 points · 27 comments"
       },
       {
-        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "description": "999 points · 236 comments",
-        "image": "",
-        "source": "lists.zx2c4.com",
-        "stats": ""
-      },
-      {
-        "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-        "title": "Nvidia partners with SpaceX to launch datacenters into space",
-        "description": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
-        "image": "https://image.nextplatform.com/5313884.jpg?imageId=5313884&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-        "source": "nextplatform.com",
-        "stats": "566 points · 1756 comments"
-      },
-      {
-        "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-        "title": "The bitter lesson ate your AI factory",
-        "description": "For every AI workflow we define, the next model makes it useless.",
-        "image": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
-        "source": "zmievsa.org",
-        "stats": "447 points · 304 comments"
-      },
-      {
-        "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-        "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-        "description": "&quot;Hey ChatGPT, I&#039;m going for a drive. Can you start the Jeep, check my gas, wash the windshield, turn on the headlights, and roll down the windows?&quot;",
-        "image": "https://www.thedrive.com/wp-content/uploads/2026/12/jeep-chatgpt.jpg?w=1200",
-        "source": "thedrive.com",
-        "stats": "278 points · 164 comments"
+        "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
+        "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
+        "description": "NASA deployed Prithvi, a geospatial AI foundation model, to the International Space Station.",
+        "image": "https://quantumzeitgeist.com/wp-content/uploads/years-data-fuels-nasas-prithvi-ai-1200x630.jpg",
+        "source": "quantumzeitgeist.com",
+        "stats": "26 points · 2 comments"
       }
     ],
     "2026-12-01": [
@@ -203,48 +221,6 @@
         "image": "",
         "source": "crowdgpt.net",
         "stats": ""
-      }
-    ],
-    "2026-11-29": [
-      {
-        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-        "description": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialist…",
-        "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&amp;name=large",
-        "source": "twitter.com",
-        "stats": "645 points · 617 comments"
-      },
-      {
-        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "title": "Claude and I found a dwarf planet candidate",
-        "description": "It&#x27;s the ~50th largest known object in our entire solar system.",
-        "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&amp;w=1200&amp;q=75",
-        "source": "joshuawolk.com",
-        "stats": "529 points · 199 comments"
-      },
-      {
-        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-        "description": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
-        "image": "https://opengraph.githubassets.com/9563f387df16c2b6e8a64a18a1da1aa401b7b940bd4802040da4ea5d072654cc/google-antigravity/antigravity-cli/issues/1890",
-        "source": "github.com",
-        "stats": "664 points · 321 comments"
-      },
-      {
-        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-        "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-        "description": "Contribute to zkpstandard/latticefrontier development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/b46a07705b26996b08e4cacc84882c83e5c14aaec1d1392dc6f8c293fb583460/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-        "source": "github.com",
-        "stats": "291 points · 202 comments"
-      },
-      {
-        "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-        "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-        "description": "Four federal cases this year trace shell companies and false paperwork moving hundreds of millions in Nvidia chips to China.",
-        "image": "https://ailately.com/articles/chip-smuggling-route-to-china/opengraph-image?29d01c70ad841a73",
-        "source": "ailately.com",
-        "stats": "335 points · 159 comments"
       }
     ]
   }
