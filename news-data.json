@@ -1,30 +1,80 @@
 {
-  "lastUpdated": "2026-12-07T11:11:30.270Z",
+  "lastUpdated": "2026-12-08T12:57:26.619Z",
   "days": {
+    "2026-12-08": [
+      {
+        "url": "https://carol-lyh.github.io/Jeveration/",
+        "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+        "description": "A frozen vision-language model returns a whole image as one decision in a single forward pass, 122x faster than Janus-Pro-7B.",
+        "image": "https://carol-lyh.github.io/Jeveration/assets/social-card.jpg",
+        "source": "carol-lyh.github.io",
+        "stats": "77 points · 12 comments"
+      },
+      {
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+        "title": "Local LLM Development is here?",
+        "description": "Benchmarking and reasoning about the release of Qwen4 and running local AI instead of frontier.",
+        "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
+        "source": "blog.klabbet.com",
+        "stats": "46 points · 48 comments"
+      },
+      {
+        "url": "https://ai-circular-economy.com/",
+        "title": "AI circular financing, mapped: is there an AI bubble?",
+        "description": "The world",
+        "image": "https://ai-circular-economy.com/og.png",
+        "source": "ai-circular-economy.com",
+        "stats": "55 points · 78 comments"
+      },
+      {
+        "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+        "title": "Asked coding agents to record the problems while working, they recorded nothing",
+        "description": "Learn how AI testing differs from software testing and how golden sets, RAG and agent evaluation, and monitoring help build reliable production AI systems.",
+        "image": "https://deepsense.ai/wp-content/smush-webp/2026/10/Harness-cover.png.webp",
+        "source": "deepsense.ai",
+        "stats": "22 points · 6 comments"
+      },
+      {
+        "url": "https://aistudio.google.com/docs/pricing",
+        "title": "Google doubles API prices for Gemini coding models",
+        "description": "The fastest path from prompt to production with Gemini",
+        "image": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
+        "source": "aistudio.google.com",
+        "stats": "12 points · 0 comments"
+      }
+    ],
     "2026-12-07": [
+      {
+        "url": "https://news.ycombinator.com/item?id=50796504",
+        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+        "description": "397 points · 360 comments",
+        "image": "",
+        "source": "news.ycombinator.com",
+        "stats": ""
+      },
+      {
+        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+        "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+        "description": "253 points · 100 comments",
+        "image": "http://vitalik.ca/images/icon.png",
+        "source": "vitalik.eth.limo",
+        "stats": ""
+      },
+      {
+        "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+        "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+        "description": "Chancellor Kamar Samuels says the nation&#039;s largest district is seeking alternative search engines after Google refuses to remove AI features from school devices.",
+        "image": "https://www.thecityreporter.nyc/wp-content/uploads/2026/01/012326_snow_prep_presser-3.jpg",
+        "source": "thecityreporter.nyc",
+        "stats": "117 points · 77 comments"
+      },
       {
         "url": "https://www.cnas.org/publications/reports/sovereign-agents",
         "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
         "description": "The Pathway to Irreversible Loss of Control",
         "image": "https://s3.us-east-1.amazonaws.com/files.cnas.org/_1200x630_crop_center-center_82_none/GettyImages-2244624767_web.jpg?mtime=1793388452",
         "source": "cnas.org",
-        "stats": "106 points · 89 comments"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
-        "title": "The Nvidia Trainwreck",
-        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-        "image": "",
-        "source": "youtube.com",
-        "stats": "20 points · 4 comments"
-      },
-      {
-        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-        "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-        "description": "18 points · 3 comments",
-        "image": "http://vitalik.ca/images/icon.png",
-        "source": "vitalik.eth.limo",
-        "stats": ""
+        "stats": "154 points · 129 comments"
       },
       {
         "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
@@ -32,15 +82,7 @@
         "description": "Maxwell optimised DeepSeek-V4.1-Flash serving for NVIDIA B200s. On AgentX it is the fastest known B200 serving, ahead of every comparable published GB300 setup.",
         "image": "https://www.doubleai.com/api/media/file/gb300-on-b200-share.jpg",
         "source": "doubleai.com",
-        "stats": "9 points · 0 comments"
-      },
-      {
-        "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
-        "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
-        "description": "15 points · 9 comments",
-        "image": "",
-        "source": "reuters.com",
-        "stats": ""
+        "stats": "109 points · 38 comments"
       }
     ],
     "2026-12-06": [
@@ -50,7 +92,7 @@
         "description": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets.",
         "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
         "source": "gist.github.com",
-        "stats": "982 points · 316 comments"
+        "stats": "1119 points · 351 comments"
       },
       {
         "url": "https://twitter.com/game00dev/status/2129709935953076495",
@@ -58,7 +100,7 @@
         "description": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).\n\nWe are literally the product. Insane. $ANT 🤯",
         "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&amp;name=large",
         "source": "twitter.com",
-        "stats": "444 points · 118 comments"
+        "stats": "592 points · 163 comments"
       },
       {
         "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
@@ -66,15 +108,15 @@
         "description": "Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.",
         "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&amp;h=630&amp;crop=faces&amp;fit=crop&amp;fm=jpg",
         "source": "newrepublic.com",
-        "stats": "671 points · 368 comments"
+        "stats": "757 points · 424 comments"
       },
       {
-        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-        "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-        "description": "🚨 OpenAI&#x27;s CFO reveals the &quot;$3B ad run rate&quot; they fed the WSJ was literally annualized off ONE DAY…\n\nCyber Monday 💀",
-        "image": "https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&amp;name=large",
-        "source": "twitter.com",
-        "stats": "349 points · 198 comments"
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "title": "NSA weighing restrictions on AI-powered cryptography work",
+        "description": "475 points · 498 comments",
+        "image": "",
+        "source": "reuters.com",
+        "stats": ""
       },
       {
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -82,7 +124,7 @@
         "description": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
         "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
         "source": "hatchery.build",
-        "stats": "633 points · 187 comments"
+        "stats": "701 points · 206 comments"
       }
     ],
     "2026-12-05": [
@@ -92,57 +134,17 @@
         "description": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
         "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
         "source": "anthropic.com",
-        "stats": "1233 points · 827 comments"
-      },
-      {
-        "url": "https://echo.ls/dots-cwc/",
-        "title": "My OpenAI Dot made a discovery without me asking",
-        "description": "813 points · 431 comments",
-        "image": "",
-        "source": "echo.ls",
-        "stats": ""
-      },
-      {
-        "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-        "title": "Anthropic is not living up to its ideals",
-        "description": "I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comm…",
-        "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
-        "source": "lesswrong.com",
-        "stats": "402 points · 287 comments"
-      },
-      {
-        "url": "https://mistral.ai/products/vibe/",
-        "title": "Mistral Vibe: The coding agent for chonky codebases",
-        "description": "Vibe (formerly Le Chat) is Mistral",
-        "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
-        "source": "mistral.ai",
-        "stats": "486 points · 160 comments"
-      },
-      {
-        "url": "https://oleksgorpynich.com/blog/claude-drone",
-        "title": "I gave Claude a $100 drone and some instructions",
-        "description": "Can Claude develop an &quot;Aerial Intelligence&quot; with the right harness?",
-        "image": "",
-        "source": "oleksgorpynich.com",
-        "stats": "320 points · 119 comments"
+        "stats": "1250 points · 832 comments"
       }
     ],
     "2026-12-04": [
-      {
-        "url": "https://an.dywa.ng/ecc.html",
-        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "description": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ &#8617; https://words.filippo.io/nsa-advisory/ &#8617; https://blog.google/security/keeping-https-connections-safe-in-chrome/ &#8617; https://cirg.org/statements/1/ &#8617; https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 &#8617;",
-        "image": "",
-        "source": "an.dywa.ng",
-        "stats": "998 points · 677 comments"
-      },
       {
         "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
         "title": "Intellectual Debt After Generative AI",
         "description": "Who bears the cost when people and institutions stop cultivating real expertise?",
         "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
         "source": "noemamag.com",
-        "stats": "724 points · 487 comments"
+        "stats": "736 points · 497 comments"
       },
       {
         "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
@@ -150,15 +152,7 @@
         "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
         "image": "",
         "source": "youtube.com",
-        "stats": "242 points · 88 comments"
-      },
-      {
-        "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-        "title": "OpenAI trails internal targets in year-end push to increase revenue",
-        "description": "63 points · 69 comments",
-        "image": "",
-        "source": "wsj.com",
-        "stats": ""
+        "stats": "264 points · 89 comments"
       }
     ],
     "2026-12-03": [
@@ -219,16 +213,6 @@
         "image": "https://quantumzeitgeist.com/wp-content/uploads/years-data-fuels-nasas-prithvi-ai-1200x630.jpg",
         "source": "quantumzeitgeist.com",
         "stats": "26 points · 2 comments"
-      }
-    ],
-    "2026-12-01": [
-      {
-        "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-        "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-        "description": "Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues",
-        "image": "",
-        "source": "lkml.iu.edu",
-        "stats": "242 points · 190 comments"
       }
     ]
   }
