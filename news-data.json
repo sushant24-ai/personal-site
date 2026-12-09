@@ -1,53 +1,95 @@
 {
-  "lastUpdated": "2026-12-08T12:57:26.619Z",
+  "lastUpdated": "2026-12-09T14:29:41.533Z",
   "days": {
+    "2026-12-09": [
+      {
+        "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+        "title": "AI made me quit my developer career",
+        "description": "After 13 years, I&rsquo;m quitting my job as a front-end developer. Not because of the company or the people. Because of AI, and what it did to my head and&hellip;",
+        "image": "",
+        "source": "isellsoap.net",
+        "stats": "95 points · 111 comments"
+      },
+      {
+        "url": "https://www.anthropic.com/legal/aup",
+        "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+        "description": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
+        "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+        "source": "anthropic.com",
+        "stats": "54 points · 3 comments"
+      },
+      {
+        "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+        "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+        "description": "35 points · 9 comments",
+        "image": "",
+        "source": "washingtonpost.com",
+        "stats": ""
+      },
+      {
+        "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+        "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+        "description": "15 points · 1 comments",
+        "image": "",
+        "source": "theguardian.com",
+        "stats": ""
+      },
+      {
+        "url": "https://www.bbc.com/news/articles/cq33gp6jex61o",
+        "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+        "description": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+        "image": "https://ichef.bbci.co.uk/news/1024/branded_news/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
+        "source": "bbc.com",
+        "stats": "11 points · 12 comments"
+      }
+    ],
     "2026-12-08": [
       {
-        "url": "https://carol-lyh.github.io/Jeveration/",
-        "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-        "description": "A frozen vision-language model returns a whole image as one decision in a single forward pass, 122x faster than Janus-Pro-7B.",
-        "image": "https://carol-lyh.github.io/Jeveration/assets/social-card.jpg",
-        "source": "carol-lyh.github.io",
-        "stats": "77 points · 12 comments"
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "description": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
+        "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+        "source": "lesswrong.com",
+        "stats": "964 points · 615 comments"
+      },
+      {
+        "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+        "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+        "description": "Researcher Kevin Bass linked 19 senators at a Jensen Huang hearing to $1.2 million in Anthropic-related political contributions.",
+        "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
+        "source": "ibtimes.co.uk",
+        "stats": "572 points · 308 comments"
+      },
+      {
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "title": "State of AI, 2026",
+        "description": "A study of 3.1 quadrillion tokens",
+        "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
+        "source": "openrouter.ai",
+        "stats": "531 points · 178 comments"
+      },
+      {
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "description": "415 points · 165 comments",
+        "image": "",
+        "source": "web.eecs.umich.edu",
+        "stats": ""
       },
       {
         "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-        "title": "Local LLM Development is here?",
-        "description": "Benchmarking and reasoning about the release of Qwen4 and running local AI instead of frontier.",
-        "image": "https://blog.klabbet.com/wp-content/uploads/2021/11/logo-grue.png?w=200",
+        "title": "Local LLM development is here?",
+        "description": "428 points · 373 comments",
+        "image": "",
         "source": "blog.klabbet.com",
-        "stats": "46 points · 48 comments"
-      },
-      {
-        "url": "https://ai-circular-economy.com/",
-        "title": "AI circular financing, mapped: is there an AI bubble?",
-        "description": "The world",
-        "image": "https://ai-circular-economy.com/og.png",
-        "source": "ai-circular-economy.com",
-        "stats": "55 points · 78 comments"
-      },
-      {
-        "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
-        "title": "Asked coding agents to record the problems while working, they recorded nothing",
-        "description": "Learn how AI testing differs from software testing and how golden sets, RAG and agent evaluation, and monitoring help build reliable production AI systems.",
-        "image": "https://deepsense.ai/wp-content/smush-webp/2026/10/Harness-cover.png.webp",
-        "source": "deepsense.ai",
-        "stats": "22 points · 6 comments"
-      },
-      {
-        "url": "https://aistudio.google.com/docs/pricing",
-        "title": "Google doubles API prices for Gemini coding models",
-        "description": "The fastest path from prompt to production with Gemini",
-        "image": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png",
-        "source": "aistudio.google.com",
-        "stats": "12 points · 0 comments"
+        "stats": ""
       }
     ],
     "2026-12-07": [
       {
         "url": "https://news.ycombinator.com/item?id=50796504",
         "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-        "description": "397 points · 360 comments",
+        "description": "491 points · 443 comments",
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
@@ -55,7 +97,7 @@
       {
         "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
         "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-        "description": "253 points · 100 comments",
+        "description": "263 points · 106 comments",
         "image": "http://vitalik.ca/images/icon.png",
         "source": "vitalik.eth.limo",
         "stats": ""
@@ -63,26 +105,26 @@
       {
         "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
         "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-        "description": "Chancellor Kamar Samuels says the nation&#039;s largest district is seeking alternative search engines after Google refuses to remove AI features from school devices.",
-        "image": "https://www.thecityreporter.nyc/wp-content/uploads/2026/01/012326_snow_prep_presser-3.jpg",
+        "description": "118 points · 80 comments",
+        "image": "",
         "source": "thecityreporter.nyc",
-        "stats": "117 points · 77 comments"
+        "stats": ""
       },
       {
-        "url": "https://www.cnas.org/publications/reports/sovereign-agents",
-        "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-        "description": "The Pathway to Irreversible Loss of Control",
-        "image": "https://s3.us-east-1.amazonaws.com/files.cnas.org/_1200x630_crop_center-center_82_none/GettyImages-2244624767_web.jpg?mtime=1793388452",
-        "source": "cnas.org",
-        "stats": "154 points · 129 comments"
+        "url": "https://getfrostbyte.dev/?via=hn",
+        "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+        "description": "The project tracker for software built with agents. Turn ideas, bugs and user requests into planned releases for you and Claude Code, Codex or Cursor.",
+        "image": "https://getfrostbyte.dev/images/marketing/promo-project-tracker.jpg",
+        "source": "getfrostbyte.dev",
+        "stats": "56 points · 36 comments"
       },
       {
-        "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-        "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-        "description": "Maxwell optimised DeepSeek-V4.1-Flash serving for NVIDIA B200s. On AgentX it is the fastest known B200 serving, ahead of every comparable published GB300 setup.",
-        "image": "https://www.doubleai.com/api/media/file/gb300-on-b200-share.jpg",
-        "source": "doubleai.com",
-        "stats": "109 points · 38 comments"
+        "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+        "title": "Nvidia's \"secret agreement\" with Beijing, hidden from the US until last week",
+        "description": "The story begins in 2020, when Nvidia was trying to buy an Israeli firm that made technology that CEO Jensen Huang believed was highly valuable to his company.",
+        "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/07/25b5fafd-c215-42d8-960e-2fb34f7866ae/thumbnail/1200x630/27c2cfb5e3aaea64f6203dac7c6db322/gettyimages-2308180085.jpg",
+        "source": "cbsnews.com",
+        "stats": "50 points · 7 comments"
       }
     ],
     "2026-12-06": [
@@ -92,31 +134,7 @@
         "description": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets.",
         "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
         "source": "gist.github.com",
-        "stats": "1119 points · 351 comments"
-      },
-      {
-        "url": "https://twitter.com/game00dev/status/2129709935953076495",
-        "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-        "description": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted).\n\nWe are literally the product. Insane. $ANT 🤯",
-        "image": "https://pbs.twimg.com/media/HY4_5paakAAVvlp?format=webp&amp;name=large",
-        "source": "twitter.com",
-        "stats": "592 points · 163 comments"
-      },
-      {
-        "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-        "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-        "description": "Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.",
-        "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&amp;h=630&amp;crop=faces&amp;fit=crop&amp;fm=jpg",
-        "source": "newrepublic.com",
-        "stats": "757 points · 424 comments"
-      },
-      {
-        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-        "title": "NSA weighing restrictions on AI-powered cryptography work",
-        "description": "475 points · 498 comments",
-        "image": "",
-        "source": "reuters.com",
-        "stats": ""
+        "stats": "1143 points · 364 comments"
       },
       {
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
@@ -124,7 +142,15 @@
         "description": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
         "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
         "source": "hatchery.build",
-        "stats": "701 points · 206 comments"
+        "stats": "708 points · 209 comments"
+      },
+      {
+        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+        "description": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.\n\nHeads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
+        "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreidue5dx2uycvua7aq6vblypoda4k4p357dyn5uzxmxxmyltcfnvia",
+        "source": "bsky.app",
+        "stats": "154 points · 76 comments"
       }
     ],
     "2026-12-05": [
@@ -132,9 +158,9 @@
         "url": "https://www.anthropic.com/news/joint-statement-cryptography",
         "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "description": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-        "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+        "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
         "source": "anthropic.com",
-        "stats": "1250 points · 832 comments"
+        "stats": "1260 points · 834 comments"
       }
     ],
     "2026-12-04": [
@@ -144,15 +170,7 @@
         "description": "Who bears the cost when people and institutions stop cultivating real expertise?",
         "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
         "source": "noemamag.com",
-        "stats": "736 points · 497 comments"
-      },
-      {
-        "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
-        "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
-        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
-        "image": "",
-        "source": "youtube.com",
-        "stats": "264 points · 89 comments"
+        "stats": "742 points · 499 comments"
       }
     ],
     "2026-12-03": [
@@ -195,24 +213,6 @@
         "image": "https://opengraph.githubassets.com/aaa6cf8ef7dea7b5e9cec23e28cb28497fc4048f50a07bc2abb1ed54fc31c294/NebuSec/ArtexPot",
         "source": "github.com",
         "stats": "149 points · 50 comments"
-      }
-    ],
-    "2026-12-02": [
-      {
-        "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
-        "title": "For random numbers on the GPU, encrypt a counter",
-        "description": "Save on memory traffic. Save save save!",
-        "image": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter.jpg",
-        "source": "klauria.tech",
-        "stats": "42 points · 27 comments"
-      },
-      {
-        "url": "https://quantumzeitgeist.com/nasa-prithvi-ai-years-data/",
-        "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
-        "description": "NASA deployed Prithvi, a geospatial AI foundation model, to the International Space Station.",
-        "image": "https://quantumzeitgeist.com/wp-content/uploads/years-data-fuels-nasas-prithvi-ai-1200x630.jpg",
-        "source": "quantumzeitgeist.com",
-        "stats": "26 points · 2 comments"
       }
     ]
   }
