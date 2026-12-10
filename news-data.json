@@ -1,46 +1,88 @@
 {
-  "lastUpdated": "2026-12-09T14:29:41.533Z",
+  "lastUpdated": "2026-12-10T16:35:10.451Z",
   "days": {
+    "2026-12-10": [
+      {
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+        "description": "396 points · 307 comments",
+        "image": "",
+        "source": "sarajacobs.house.gov",
+        "stats": ""
+      },
+      {
+        "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+        "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+        "description": "I had six bricked Google WiFi pucks. Claude was sure five of them needed a $30 SPI programmer and an older coreboot that nobody publishes. I was poking around the open case looking for any other angle when I noticed a silver screw with a conductive washer next to the H1 chip. Pulled it. Told Claude. Turned out that was basically the whole game.",
+        "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
+        "source": "ollyconn.com",
+        "stats": "138 points · 52 comments"
+      },
+      {
+        "url": "https://whyileftgoogle.ai/",
+        "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+        "description": "An open resignation letter from\nGoogle due to concerns about AI safety",
+        "image": "",
+        "source": "whyileftgoogle.ai",
+        "stats": "67 points · 103 comments"
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+        "description": "Nvidia&#039;s official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+        "source": "techcrunch.com",
+        "stats": "152 points · 75 comments"
+      },
+      {
+        "url": "https://github.com/apple-aiml-research/ml-simplefold",
+        "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+        "description": "Contribute to apple-aiml-research/ml-simplefold development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/ae556d607c36cf4c0c4e3e921dea6900aac04da0a5150207fcc5c12bb78064f8/apple-aiml-research/ml-simplefold",
+        "source": "github.com",
+        "stats": "63 points · 0 comments"
+      }
+    ],
     "2026-12-09": [
       {
-        "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
-        "title": "AI made me quit my developer career",
-        "description": "After 13 years, I&rsquo;m quitting my job as a front-end developer. Not because of the company or the people. Because of AI, and what it did to my head and&hellip;",
+        "url": "https://news.ycombinator.com/item?id=50822944",
+        "title": "Why are we taking AI executives seriously?",
+        "description": "823 points · 760 comments",
         "image": "",
-        "source": "isellsoap.net",
-        "stats": "95 points · 111 comments"
-      },
-      {
-        "url": "https://www.anthropic.com/legal/aup",
-        "title": "Our policy now prohibits using Claude to research ways to break cryptography",
-        "description": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-        "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-        "source": "anthropic.com",
-        "stats": "54 points · 3 comments"
-      },
-      {
-        "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
-        "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
-        "description": "35 points · 9 comments",
-        "image": "",
-        "source": "washingtonpost.com",
+        "source": "news.ycombinator.com",
         "stats": ""
       },
       {
-        "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-        "title": "Anthropic bans using Claude chatbot to crack encryption systems",
-        "description": "15 points · 1 comments",
-        "image": "",
-        "source": "theguardian.com",
-        "stats": ""
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "description": "Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level.",
+        "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
+        "source": "aisi.gov.uk",
+        "stats": "442 points · 148 comments"
       },
       {
-        "url": "https://www.bbc.com/news/articles/cq33gp6jex61o",
-        "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-        "description": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-        "image": "https://ichef.bbci.co.uk/news/1024/branded_news/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg",
+        "url": "https://weightspacelabs.ai/theta/",
+        "title": "Theta – A foundation model trained on neural network weights directly",
+        "description": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
+        "image": "",
+        "source": "weightspacelabs.ai",
+        "stats": "586 points · 189 comments"
+      },
+      {
+        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+        "title": "Anthropic tries to block Claude from being used to crack security systems",
+        "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+        "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
         "source": "bbc.com",
-        "stats": "11 points · 12 comments"
+        "stats": "233 points · 202 comments"
+      },
+      {
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+        "title": "How much water and electricity does AI use?",
+        "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+        "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&amp;h=900&amp;fit=fill",
+        "source": "openai.com",
+        "stats": "251 points · 270 comments"
       }
     ],
     "2026-12-08": [
@@ -50,7 +92,7 @@
         "description": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
         "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
         "source": "lesswrong.com",
-        "stats": "964 points · 615 comments"
+        "stats": "1100 points · 673 comments"
       },
       {
         "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
@@ -58,7 +100,7 @@
         "description": "Researcher Kevin Bass linked 19 senators at a Jensen Huang hearing to $1.2 million in Anthropic-related political contributions.",
         "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
         "source": "ibtimes.co.uk",
-        "stats": "572 points · 308 comments"
+        "stats": "591 points · 353 comments"
       },
       {
         "url": "https://openrouter.ai/state-of-ai/2026",
@@ -66,91 +108,43 @@
         "description": "A study of 3.1 quadrillion tokens",
         "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
         "source": "openrouter.ai",
-        "stats": "531 points · 178 comments"
+        "stats": "624 points · 198 comments"
+      },
+      {
+        "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+        "title": "I am curious about the anti-AI motivations",
+        "description": "I am also genuinely curious about the anti-AI motivations.\n\nPeople that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don&#x27;t think the majority of the anti-AI movement directly stems from that. It s…",
+        "image": "https://pbs.twimg.com/profile_images/1560764938083352577/B1X3m4NN_400x400.jpg",
+        "source": "twitter.com",
+        "stats": "516 points · 1331 comments"
       },
       {
         "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
         "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-        "description": "415 points · 165 comments",
+        "description": "504 points · 207 comments",
         "image": "",
         "source": "web.eecs.umich.edu",
-        "stats": ""
-      },
-      {
-        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-        "title": "Local LLM development is here?",
-        "description": "428 points · 373 comments",
-        "image": "",
-        "source": "blog.klabbet.com",
         "stats": ""
       }
     ],
     "2026-12-07": [
       {
-        "url": "https://news.ycombinator.com/item?id=50796504",
-        "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-        "description": "491 points · 443 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
-      },
-      {
-        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-        "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-        "description": "263 points · 106 comments",
-        "image": "http://vitalik.ca/images/icon.png",
-        "source": "vitalik.eth.limo",
-        "stats": ""
-      },
-      {
-        "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-        "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-        "description": "118 points · 80 comments",
-        "image": "",
-        "source": "thecityreporter.nyc",
-        "stats": ""
-      },
-      {
-        "url": "https://getfrostbyte.dev/?via=hn",
-        "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-        "description": "The project tracker for software built with agents. Turn ideas, bugs and user requests into planned releases for you and Claude Code, Codex or Cursor.",
-        "image": "https://getfrostbyte.dev/images/marketing/promo-project-tracker.jpg",
-        "source": "getfrostbyte.dev",
-        "stats": "56 points · 36 comments"
-      },
-      {
-        "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
-        "title": "Nvidia's \"secret agreement\" with Beijing, hidden from the US until last week",
-        "description": "The story begins in 2020, when Nvidia was trying to buy an Israeli firm that made technology that CEO Jensen Huang believed was highly valuable to his company.",
-        "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/07/25b5fafd-c215-42d8-960e-2fb34f7866ae/thumbnail/1200x630/27c2cfb5e3aaea64f6203dac7c6db322/gettyimages-2308180085.jpg",
-        "source": "cbsnews.com",
-        "stats": "50 points · 7 comments"
+        "url": "https://github.com/nats-io/nats.net",
+        "title": "C# NATS: C# AI and distributed computing",
+        "description": "Async .NET client for NATS: pub/sub, request/reply, JetStream, KV, Object Store, Services - nats-io/nats.net",
+        "image": "https://opengraph.githubassets.com/00e0d9c4d159ad859e470b3d385515ace1be0eb0cce370918b024740862083b9/nats-io/nats.net",
+        "source": "github.com",
+        "stats": "29 points · 8 comments"
       }
     ],
     "2026-12-06": [
-      {
-        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "title": "LLM UI smells and how to avoid them",
-        "description": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets.",
-        "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
-        "source": "gist.github.com",
-        "stats": "1143 points · 364 comments"
-      },
       {
         "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
         "title": "The bitter lesson for agent memory",
         "description": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
         "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
         "source": "hatchery.build",
-        "stats": "708 points · 209 comments"
-      },
-      {
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-        "description": "OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o.\n\nHeads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).",
-        "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreidue5dx2uycvua7aq6vblypoda4k4p357dyn5uzxmxxmyltcfnvia",
-        "source": "bsky.app",
-        "stats": "154 points · 76 comments"
+        "stats": "715 points · 211 comments"
       }
     ],
     "2026-12-05": [
@@ -171,48 +165,6 @@
         "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
         "source": "noemamag.com",
         "stats": "742 points · 499 comments"
-      }
-    ],
-    "2026-12-03": [
-      {
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-        "description": "Contribute to MiniMax-AI/MiniMax-M4 development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/ddf19a767bbed3d13bb37a97a7c4ff86fb3edad2104d49dc0c52ef6a97b56919/MiniMax-AI/MiniMax-M4",
-        "source": "github.com",
-        "stats": "564 points · 203 comments"
-      },
-      {
-        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-        "description": "The full 748-billion-parameter model at its release precision, served by the Axel Engine on one machine with a single 24 GB RTX 4090 and one CPU socket. We filmed the run and published the receipt.",
-        "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
-        "source": "axel-labs.com",
-        "stats": "404 points · 105 comments"
-      },
-      {
-        "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-        "title": "Redmond WA Police secretly implemented AI mass surveillance",
-        "description": "Secretive implementation of the AXON FUSUS real time surveillance center.",
-        "image": "",
-        "source": "eastsidewatch.com",
-        "stats": "263 points · 241 comments"
-      },
-      {
-        "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-        "title": "Agent harnesses need their eBPF",
-        "description": "We introduce ext, a safe, extensible, self-improving agent harness inspired by eBPF: agents write policies for their own execution, and a verifier proves each one satisfies the specified rules before it loads.",
-        "image": "",
-        "source": "ut-infraai.github.io",
-        "stats": "297 points · 94 comments"
-      },
-      {
-        "url": "https://github.com/NebuSec/ArtexPot",
-        "title": "Honeypots that hack the hacking agent back",
-        "description": "Honeypots that hack the hacking agent back. Contribute to NebuSec/ArtexPot development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/aaa6cf8ef7dea7b5e9cec23e28cb28497fc4048f50a07bc2abb1ed54fc31c294/NebuSec/ArtexPot",
-        "source": "github.com",
-        "stats": "149 points · 50 comments"
       }
     ]
   }
