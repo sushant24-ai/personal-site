@@ -1,64 +1,98 @@
 {
-  "lastUpdated": "2026-12-10T16:35:10.451Z",
+  "lastUpdated": "2026-12-11T17:50:36.481Z",
   "days": {
+    "2026-12-11": [
+      {
+        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+        "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+        "description": "1403 points · 645 comments",
+        "image": "",
+        "source": "impidev.substack.com",
+        "stats": ""
+      },
+      {
+        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+        "title": "Is your son an open source AI hacker?",
+        "description": "A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era.",
+        "image": "https://trustmebrocertificateauthority.com/doc/cs/security/is-your-son-an-open-source-ai-hacker-reginald.png",
+        "source": "trustmebrocertificateauthority.com",
+        "stats": "946 points · 163 comments"
+      },
+      {
+        "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+        "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+        "description": "Just came off a call. The situation is serious.\n\nThere are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models.\n\nThey likely do this for three main reasons:\n\n1) More and more users are adopting powerful open-weight models…",
+        "image": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
+        "source": "twitter.com",
+        "stats": "876 points · 449 comments"
+      },
+      {
+        "url": "https://openface.co/",
+        "title": "OpenFace – A permanent archive for open-source AI models",
+        "description": "Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility.",
+        "image": "https://openface.co/og-card.png?v=3",
+        "source": "openface.co",
+        "stats": "539 points · 117 comments"
+      },
+      {
+        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+        "description": "Anthropic caught Claude making up a language to hide its reasoning; thankfully @IOLing_official has been preparing for this for decades!\n\nI was a IOL medalist way back when (&amp; way too prolific US olympiad author). Let&#x27;s decode Gaberil linguistically:",
+        "image": "https://pbs.twimg.com/media/HZJlLWtbYAEtoDs?format=webp&amp;name=large",
+        "source": "twitter.com",
+        "stats": "458 points · 261 comments"
+      }
+    ],
     "2026-12-10": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "title": "Gemini Transcribe 1",
+        "description": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+        "source": "blog.google",
+        "stats": "570 points · 290 comments"
+      },
+      {
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+        "title": "DeepSeek weighs $250B IPO, filing by February",
+        "description": "361 points · 405 comments",
+        "image": "",
+        "source": "reuters.com",
+        "stats": ""
+      },
+      {
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+        "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+        "description": "348 points · 10 comments",
+        "image": "",
+        "source": "reuters.com",
+        "stats": ""
+      },
       {
         "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
         "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-        "description": "396 points · 307 comments",
+        "description": "442 points · 347 comments",
         "image": "",
         "source": "sarajacobs.house.gov",
         "stats": ""
       },
       {
-        "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-        "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-        "description": "I had six bricked Google WiFi pucks. Claude was sure five of them needed a $30 SPI programmer and an older coreboot that nobody publishes. I was poking around the open case looking for any other angle when I noticed a silver screw with a conductive washer next to the H1 chip. Pulled it. Told Claude. Turned out that was basically the whole game.",
-        "image": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
-        "source": "ollyconn.com",
-        "stats": "138 points · 52 comments"
-      },
-      {
-        "url": "https://whyileftgoogle.ai/",
-        "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
-        "description": "An open resignation letter from\nGoogle due to concerns about AI safety",
-        "image": "",
-        "source": "whyileftgoogle.ai",
-        "stats": "67 points · 103 comments"
-      },
-      {
-        "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-        "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
-        "description": "Nvidia&#039;s official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-        "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
-        "source": "techcrunch.com",
-        "stats": "152 points · 75 comments"
-      },
-      {
-        "url": "https://github.com/apple-aiml-research/ml-simplefold",
-        "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
-        "description": "Contribute to apple-aiml-research/ml-simplefold development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/ae556d607c36cf4c0c4e3e921dea6900aac04da0a5150207fcc5c12bb78064f8/apple-aiml-research/ml-simplefold",
-        "source": "github.com",
-        "stats": "63 points · 0 comments"
+        "url": "https://twitter.com/superalesha/status/2130956967006908910",
+        "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+        "description": "WAKE THE FUCK UP: the US House is moving TWO BIPARTISAN BILLS right now to CRUSH open-weight AI on both fronts, with up to $10M/DAY fines on US weights plus $10,000 USER FINES for downloading Qwen or DeepSeek off Hugging Face without ID!\n\nWhen I suggested 25 days ago to back up open-weight models l…",
+        "image": "https://pbs.twimg.com/media/HZKuEC9XQAAeXCF?format=webp&amp;name=large",
+        "source": "twitter.com",
+        "stats": "212 points · 193 comments"
       }
     ],
     "2026-12-09": [
-      {
-        "url": "https://news.ycombinator.com/item?id=50822944",
-        "title": "Why are we taking AI executives seriously?",
-        "description": "823 points · 760 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
-      },
       {
         "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
         "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
         "description": "Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level.",
         "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
         "source": "aisi.gov.uk",
-        "stats": "442 points · 148 comments"
+        "stats": "457 points · 157 comments"
       },
       {
         "url": "https://weightspacelabs.ai/theta/",
@@ -66,7 +100,7 @@
         "description": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
         "image": "",
         "source": "weightspacelabs.ai",
-        "stats": "586 points · 189 comments"
+        "stats": "603 points · 202 comments"
       },
       {
         "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
@@ -74,7 +108,7 @@
         "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
         "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
         "source": "bbc.com",
-        "stats": "233 points · 202 comments"
+        "stats": "235 points · 204 comments"
       },
       {
         "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
@@ -82,7 +116,15 @@
         "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
         "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&amp;h=900&amp;fit=fill",
         "source": "openai.com",
-        "stats": "251 points · 270 comments"
+        "stats": "260 points · 280 comments"
+      },
+      {
+        "url": "https://claude.com/resources/articles/explore-artifacts",
+        "title": "Anthropic announces Explore, a Claude artifacts app store",
+        "description": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
+        "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
+        "source": "claude.com",
+        "stats": "161 points · 123 comments"
       }
     ],
     "2026-12-08": [
@@ -92,39 +134,7 @@
         "description": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
         "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
         "source": "lesswrong.com",
-        "stats": "1100 points · 673 comments"
-      },
-      {
-        "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-        "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-        "description": "Researcher Kevin Bass linked 19 senators at a Jensen Huang hearing to $1.2 million in Anthropic-related political contributions.",
-        "image": "https://d.ibtimes.co.uk/en/full/1849146/jensen-huang-senate-hearing-nvidia-china-chip-exports.png",
-        "source": "ibtimes.co.uk",
-        "stats": "591 points · 353 comments"
-      },
-      {
-        "url": "https://openrouter.ai/state-of-ai/2026",
-        "title": "State of AI, 2026",
-        "description": "A study of 3.1 quadrillion tokens",
-        "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2",
-        "source": "openrouter.ai",
-        "stats": "624 points · 198 comments"
-      },
-      {
-        "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-        "title": "I am curious about the anti-AI motivations",
-        "description": "I am also genuinely curious about the anti-AI motivations.\n\nPeople that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don&#x27;t think the majority of the anti-AI movement directly stems from that. It s…",
-        "image": "https://pbs.twimg.com/profile_images/1560764938083352577/B1X3m4NN_400x400.jpg",
-        "source": "twitter.com",
-        "stats": "516 points · 1331 comments"
-      },
-      {
-        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-        "description": "504 points · 207 comments",
-        "image": "",
-        "source": "web.eecs.umich.edu",
-        "stats": ""
+        "stats": "1109 points · 678 comments"
       }
     ],
     "2026-12-07": [
@@ -132,9 +142,9 @@
         "url": "https://github.com/nats-io/nats.net",
         "title": "C# NATS: C# AI and distributed computing",
         "description": "Async .NET client for NATS: pub/sub, request/reply, JetStream, KV, Object Store, Services - nats-io/nats.net",
-        "image": "https://opengraph.githubassets.com/00e0d9c4d159ad859e470b3d385515ace1be0eb0cce370918b024740862083b9/nats-io/nats.net",
+        "image": "https://opengraph.githubassets.com/0c94e79204baaa3a2e1e186f89acf18f460f31a6128b0802f1d695dd6ef4a13d/nats-io/nats.net",
         "source": "github.com",
-        "stats": "29 points · 8 comments"
+        "stats": "65 points · 21 comments"
       }
     ],
     "2026-12-06": [
@@ -144,7 +154,7 @@
         "description": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
         "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
         "source": "hatchery.build",
-        "stats": "715 points · 211 comments"
+        "stats": "717 points · 212 comments"
       }
     ],
     "2026-12-05": [
@@ -155,16 +165,6 @@
         "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
         "source": "anthropic.com",
         "stats": "1260 points · 834 comments"
-      }
-    ],
-    "2026-12-04": [
-      {
-        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-        "title": "Intellectual Debt After Generative AI",
-        "description": "Who bears the cost when people and institutions stop cultivating real expertise?",
-        "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
-        "source": "noemamag.com",
-        "stats": "742 points · 499 comments"
       }
     ]
   }
