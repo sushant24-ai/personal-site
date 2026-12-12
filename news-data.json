@@ -1,11 +1,61 @@
 {
-  "lastUpdated": "2026-12-11T17:50:36.481Z",
+  "lastUpdated": "2026-12-12T16:41:48.287Z",
   "days": {
+    "2026-12-12": [
+      {
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "description": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.",
+        "image": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
+        "source": "danshapiro.com",
+        "stats": "479 points · 137 comments"
+      },
+      {
+        "url": "https://eraofai.org/",
+        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "description": "An open timeline of how artificial intelligence developed since 1700 and what it changed, field by field. Every event cites its sources.",
+        "image": "https://eraofai.org/og.png",
+        "source": "eraofai.org",
+        "stats": "88 points · 31 comments"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50864361",
+        "title": "One-shot fifteen minute game creation as an AI benchmark",
+        "description": "30 points · 16 comments",
+        "image": "",
+        "source": "news.ycombinator.com",
+        "stats": ""
+      },
+      {
+        "url": "https://rdui.app",
+        "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+        "description": "21 points · 3 comments",
+        "image": "",
+        "source": "rdui.app",
+        "stats": ""
+      },
+      {
+        "url": "https://www.signalandnoise.email/projects/geb-astra/",
+        "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
+        "description": "Head-to-head frontier model benchmark: GPT-6.3 Astra&#x27;s unedited 6m 22s code-rendered Gödel, Escher, Bach video essay and 6-experiment interactive field guide built from a single minimal prompt.",
+        "image": "https://www.signalandnoise.email/projects/geb-astra/media/poster-16x9.jpg",
+        "source": "signalandnoise.email",
+        "stats": "10 points · 8 comments"
+      }
+    ],
     "2026-12-11": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "title": "GPT-6.3 Astra",
+        "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+        "source": "openai.com",
+        "stats": "1625 points · 901 comments"
+      },
       {
         "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
         "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-        "description": "1403 points · 645 comments",
+        "description": "2038 points · 983 comments",
         "image": "",
         "source": "impidev.substack.com",
         "stats": ""
@@ -16,15 +66,7 @@
         "description": "A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era.",
         "image": "https://trustmebrocertificateauthority.com/doc/cs/security/is-your-son-an-open-source-ai-hacker-reginald.png",
         "source": "trustmebrocertificateauthority.com",
-        "stats": "946 points · 163 comments"
-      },
-      {
-        "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-        "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-        "description": "Just came off a call. The situation is serious.\n\nThere are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models.\n\nThey likely do this for three main reasons:\n\n1) More and more users are adopting powerful open-weight models…",
-        "image": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
-        "source": "twitter.com",
-        "stats": "876 points · 449 comments"
+        "stats": "1130 points · 197 comments"
       },
       {
         "url": "https://openface.co/",
@@ -32,15 +74,15 @@
         "description": "Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility.",
         "image": "https://openface.co/og-card.png?v=3",
         "source": "openface.co",
-        "stats": "539 points · 117 comments"
+        "stats": "968 points · 184 comments"
       },
       {
-        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-        "description": "Anthropic caught Claude making up a language to hide its reasoning; thankfully @IOLing_official has been preparing for this for decades!\n\nI was a IOL medalist way back when (&amp; way too prolific US olympiad author). Let&#x27;s decode Gaberil linguistically:",
-        "image": "https://pbs.twimg.com/media/HZJlLWtbYAEtoDs?format=webp&amp;name=large",
-        "source": "twitter.com",
-        "stats": "458 points · 261 comments"
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "description": "OpenAI&#x27;s GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index",
+        "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&amp;auto=format",
+        "source": "artificialanalysis.ai",
+        "stats": "466 points · 215 comments"
       }
     ],
     "2026-12-10": [
@@ -50,12 +92,12 @@
         "description": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
         "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
         "source": "blog.google",
-        "stats": "570 points · 290 comments"
+        "stats": "584 points · 295 comments"
       },
       {
         "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
         "title": "DeepSeek weighs $250B IPO, filing by February",
-        "description": "361 points · 405 comments",
+        "description": "473 points · 442 comments",
         "image": "",
         "source": "reuters.com",
         "stats": ""
@@ -63,17 +105,9 @@
       {
         "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
         "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
-        "description": "348 points · 10 comments",
+        "description": "349 points · 10 comments",
         "image": "",
         "source": "reuters.com",
-        "stats": ""
-      },
-      {
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-        "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-        "description": "442 points · 347 comments",
-        "image": "",
-        "source": "sarajacobs.house.gov",
         "stats": ""
       },
       {
@@ -82,59 +116,35 @@
         "description": "WAKE THE FUCK UP: the US House is moving TWO BIPARTISAN BILLS right now to CRUSH open-weight AI on both fronts, with up to $10M/DAY fines on US weights plus $10,000 USER FINES for downloading Qwen or DeepSeek off Hugging Face without ID!\n\nWhen I suggested 25 days ago to back up open-weight models l…",
         "image": "https://pbs.twimg.com/media/HZKuEC9XQAAeXCF?format=webp&amp;name=large",
         "source": "twitter.com",
-        "stats": "212 points · 193 comments"
+        "stats": "216 points · 197 comments"
+      },
+      {
+        "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+        "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+        "description": "ZAYA1.5-8B-Diffusion is a self-speculative diffusion language model with 8.8B total and 1.3B active parameters. ",
+        "image": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?rect=4,0,2392,1256&amp;w=1200&amp;h=630&amp;fm=jpg&amp;q=85&amp;fit=crop",
+        "source": "zyphra.com",
+        "stats": "172 points · 24 comments"
       }
     ],
     "2026-12-09": [
       {
-        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-        "description": "Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level.",
-        "image": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17dd47ae5c36d5fee83763_Copy%20of%20Metacard%20(36).png",
-        "source": "aisi.gov.uk",
-        "stats": "457 points · 157 comments"
-      },
-      {
-        "url": "https://weightspacelabs.ai/theta/",
-        "title": "Theta – A foundation model trained on neural network weights directly",
-        "description": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
-        "image": "",
-        "source": "weightspacelabs.ai",
-        "stats": "603 points · 202 comments"
-      },
-      {
-        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-        "title": "Anthropic tries to block Claude from being used to crack security systems",
-        "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-        "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
-        "source": "bbc.com",
-        "stats": "235 points · 204 comments"
-      },
-      {
-        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-        "title": "How much water and electricity does AI use?",
-        "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-        "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&amp;h=900&amp;fit=fill",
-        "source": "openai.com",
-        "stats": "260 points · 280 comments"
-      },
-      {
-        "url": "https://claude.com/resources/articles/explore-artifacts",
-        "title": "Anthropic announces Explore, a Claude artifacts app store",
-        "description": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
-        "image": "https://claude.com/resources/articles/explore-artifacts/opengraph-image/og",
-        "source": "claude.com",
-        "stats": "161 points · 123 comments"
+        "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+        "title": "Tensordyne is making AI more efficient using logarithms",
+        "description": "But is compute efficiency the thing that matters?",
+        "image": "https://substackcdn.com/image/fetch/$s_!r6TR!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b7700cd-34f2-49b9-80de-a90c94da7dc1_1045x570.png",
+        "source": "zach.be",
+        "stats": "93 points · 18 comments"
       }
     ],
     "2026-12-08": [
       {
-        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-        "description": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
-        "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
-        "source": "lesswrong.com",
-        "stats": "1109 points · 678 comments"
+        "url": "https://github.com/arnaudsm/Relecture",
+        "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
+        "description": "Multilingual proofreader in Rust. Contribute to arnaudsm/Relecture development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/66fe77660d6668170c3863c998790e571928cde49f9e8764c5a1ee75e44d53a0/arnaudsm/Relecture",
+        "source": "github.com",
+        "stats": "23 points · 6 comments"
       }
     ],
     "2026-12-07": [
@@ -155,16 +165,6 @@
         "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
         "source": "hatchery.build",
         "stats": "717 points · 212 comments"
-      }
-    ],
-    "2026-12-05": [
-      {
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "description": "Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.",
-        "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg",
-        "source": "anthropic.com",
-        "stats": "1260 points · 834 comments"
       }
     ]
   }
