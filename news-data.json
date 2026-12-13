@@ -1,6 +1,48 @@
 {
-  "lastUpdated": "2026-12-12T16:41:48.287Z",
+  "lastUpdated": "2026-12-13T15:43:54.813Z",
   "days": {
+    "2026-12-13": [
+      {
+        "url": "https://news.ycombinator.com/item?id=50876719",
+        "title": "Has anyone written a complex software system with Claude?",
+        "description": "14 points · 14 comments",
+        "image": "",
+        "source": "news.ycombinator.com",
+        "stats": ""
+      },
+      {
+        "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
+        "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
+        "description": "A hands-on account of setting up a fully offline AI stack, based on Kevin Stratvert&#39;s walkthrough, with real observations on where it works ...",
+        "image": "",
+        "source": "historiawelcomesyou.blogspot.com",
+        "stats": "11 points · 13 comments"
+      },
+      {
+        "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
+        "title": "What AI has taken from my students",
+        "description": "“They hadn’t set out to cheat,&quot; writes Christopher Makler, an advanced lecturer in economics. &quot;They just felt that what they could do on their own, without AI, was not good enough.”",
+        "image": "https://stanforddaily.com/wp-content/uploads/2019/05/Ralph_Landau_bldg_at_Stanford_University.jpg",
+        "source": "stanforddaily.com",
+        "stats": "21 points · 2 comments"
+      },
+      {
+        "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+        "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+        "description": "Collectively, the two companies’ AI-generated proofs could rewrite our theory of numbers and how they work",
+        "image": "https://static.scientificamerican.com/dam/asset/6f1ec1b5-f62a-47dc-885a-7e63e791fffb/Circle-math.jpeg?m=1797120607.969&w=1200",
+        "source": "scientificamerican.com",
+        "stats": "12 points · 5 comments"
+      },
+      {
+        "url": "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them",
+        "title": "AI capabilities in theoretical physics outpace attempts to measure them",
+        "description": "Out of a recent set of expert-level problems designed to challenge AI systems, frontier models could crack all but one. Now the theoretical-physics community is trying to settle on standards for handling more major AI results.",
+        "image": "https://aip.brightspotcdn.com/dims4/default/16faa20/2147483647/strip/true/crop/1200x675+0+59/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk1-prod-aip.s3.us-east-2.amazonaws.com%2Fbrightspot%2F70%2F9b%2F2a1a34634369b1afd0c2f40278b6%2Fpt-00294-rf-results-combined.png",
+        "source": "physicstoday.aip.org",
+        "stats": "6 points · 3 comments"
+      }
+    ],
     "2026-12-12": [
       {
         "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
@@ -8,39 +50,39 @@
         "description": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.",
         "image": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
         "source": "danshapiro.com",
-        "stats": "479 points · 137 comments"
+        "stats": "745 points · 206 comments"
       },
       {
-        "url": "https://eraofai.org/",
-        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-        "description": "An open timeline of how artificial intelligence developed since 1700 and what it changed, field by field. Every event cites its sources.",
-        "image": "https://eraofai.org/og.png",
-        "source": "eraofai.org",
-        "stats": "88 points · 31 comments"
-      },
-      {
-        "url": "https://news.ycombinator.com/item?id=50864361",
-        "title": "One-shot fifteen minute game creation as an AI benchmark",
-        "description": "30 points · 16 comments",
+        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "title": "OpenAI reportedly sees major revenue slowdown",
+        "description": "194 points · 160 comments",
         "image": "",
-        "source": "news.ycombinator.com",
+        "source": "wsj.com",
         "stats": ""
       },
       {
-        "url": "https://rdui.app",
-        "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
-        "description": "21 points · 3 comments",
-        "image": "",
-        "source": "rdui.app",
-        "stats": ""
+        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+        "description": "Contribute to openai/math development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/f46ccdb0b96ad624bfd36515f15508f7dcba9c29ba67405eaa3b755cfef17c47/openai/math",
+        "source": "github.com",
+        "stats": "120 points · 82 comments"
       },
       {
-        "url": "https://www.signalandnoise.email/projects/geb-astra/",
-        "title": "Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds",
-        "description": "Head-to-head frontier model benchmark: GPT-6.3 Astra&#x27;s unedited 6m 22s code-rendered Gödel, Escher, Bach video essay and 6-experiment interactive field guide built from a single minimal prompt.",
-        "image": "https://www.signalandnoise.email/projects/geb-astra/media/poster-16x9.jpg",
-        "source": "signalandnoise.email",
-        "stats": "10 points · 8 comments"
+        "url": "https://claude.com/pricing",
+        "title": "Claude Ultra Plan now only 10x Pro",
+        "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
+        "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&amp;h=1260&amp;fit=crop",
+        "source": "claude.com",
+        "stats": "68 points · 72 comments"
+      },
+      {
+        "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+        "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+        "description": "These properties often comprise several buildings and accessory dwelling units (ADUs), providing accommodation for extended family members",
+        "image": "https://cdn-images.the-express.com/img/dynamic/10/1200x630/643003.jpg",
+        "source": "the-express.com",
+        "stats": "69 points · 54 comments"
       }
     ],
     "2026-12-11": [
@@ -50,15 +92,7 @@
         "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
         "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
         "source": "openai.com",
-        "stats": "1625 points · 901 comments"
-      },
-      {
-        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-        "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-        "description": "2038 points · 983 comments",
-        "image": "",
-        "source": "impidev.substack.com",
-        "stats": ""
+        "stats": "1735 points · 986 comments"
       },
       {
         "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
@@ -66,7 +100,7 @@
         "description": "A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era.",
         "image": "https://trustmebrocertificateauthority.com/doc/cs/security/is-your-son-an-open-source-ai-hacker-reginald.png",
         "source": "trustmebrocertificateauthority.com",
-        "stats": "1130 points · 197 comments"
+        "stats": "1156 points · 201 comments"
       },
       {
         "url": "https://openface.co/",
@@ -74,7 +108,7 @@
         "description": "Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility.",
         "image": "https://openface.co/og-card.png?v=3",
         "source": "openface.co",
-        "stats": "968 points · 184 comments"
+        "stats": "995 points · 183 comments"
       },
       {
         "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
@@ -82,49 +116,33 @@
         "description": "OpenAI&#x27;s GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index",
         "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&amp;auto=format",
         "source": "artificialanalysis.ai",
-        "stats": "466 points · 215 comments"
+        "stats": "514 points · 239 comments"
+      },
+      {
+        "url": "https://twitter.com/jcenters/status/2131159012800626885",
+        "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+        "description": "Claude suspected I was removing DRM from my Kindle books (which I own), so it peeked into my Downloads folder (without my permission) and then shut itself down.",
+        "image": "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg",
+        "source": "twitter.com",
+        "stats": "521 points · 359 comments"
       }
     ],
     "2026-12-10": [
       {
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-        "title": "Gemini Transcribe 1",
-        "description": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
-        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
-        "source": "blog.google",
-        "stats": "584 points · 295 comments"
-      },
-      {
         "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
         "title": "DeepSeek weighs $250B IPO, filing by February",
-        "description": "473 points · 442 comments",
+        "description": "481 points · 448 comments",
         "image": "",
         "source": "reuters.com",
         "stats": ""
       },
       {
-        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-        "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
-        "description": "349 points · 10 comments",
-        "image": "",
-        "source": "reuters.com",
-        "stats": ""
-      },
-      {
-        "url": "https://twitter.com/superalesha/status/2130956967006908910",
-        "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-        "description": "WAKE THE FUCK UP: the US House is moving TWO BIPARTISAN BILLS right now to CRUSH open-weight AI on both fronts, with up to $10M/DAY fines on US weights plus $10,000 USER FINES for downloading Qwen or DeepSeek off Hugging Face without ID!\n\nWhen I suggested 25 days ago to back up open-weight models l…",
-        "image": "https://pbs.twimg.com/media/HZKuEC9XQAAeXCF?format=webp&amp;name=large",
-        "source": "twitter.com",
-        "stats": "216 points · 197 comments"
-      },
-      {
-        "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-        "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-        "description": "ZAYA1.5-8B-Diffusion is a self-speculative diffusion language model with 8.8B total and 1.3B active parameters. ",
-        "image": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?rect=4,0,2392,1256&amp;w=1200&amp;h=630&amp;fm=jpg&amp;q=85&amp;fit=crop",
-        "source": "zyphra.com",
-        "stats": "172 points · 24 comments"
+        "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+        "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+        "description": "Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account through a link, without anyone being handed the password. We are a Y Combinator company (F25) with a $15M seed round led by Nexus Venture Partners, and we work in person in San Francisco. Our founder was a technical lead in elite cyber units of the CIA, and holds a Ph.D. in computer science from UC Berkeley. Our founding engineer founded Keypo prior to its acquisition by Multifactor in early 2026.\n\nThe problem. Signing in is the hardest step on the web to automate. Every site does it differently, sites change without notice, and many treat any automated browser as an attack. We run an AI agent that signs a real person in to their own account, in a real browser, on any website. It has to be fast, it has to work the same way every time, and it has to know for certain whether it succeeded. You will own that agent and the browsers it runs on.\n\nYour first 90 days\n\n  - First 30 days: you run the sign-in agent in production, fix what breaks on live sites, and learn its benchmark.\n  - By 60 days: you lead its next version: faster sign-ins, and known paths replayed as plain code instead of fresh model calls.\n  - By 90 days: you own how our browsers stay trusted by the sites they visit, and the infrastructure they run on.\n\nMust have\n\n  - Five or more years building production software, with strong TypeScript or Python.\n  - Agents: you have built and shipped AI agents that act for a user, with agent loops, tool use, and evals, in production.\n  - Browsers: you have automated real browsers against real, changing websites at scale, with Playwright, Puppeteer, or the Chrome DevTools Protocol.\n  - Stealth: you have kept automation working in production on sites that fight it, such as large-scale scraping, ticketing, or retail. You know how bot detection works, and how to keep a real person&#39;s automated browser from being mistaken for a bot: consistent fingerprints, residential and ISP proxies, and CAPTCHA handling.\n  - You understand the web underneath: HTTP, TLS, cookies, and how real browsers behave.\n  - You use coding agents every day, and you check their work like an owner.\n\nStrong plus\n\n  - You build agent evals and benchmarks that show how well an agent really performs.\n  - You have built or run a stealth browser stack: a patched Chromium, TLS fingerprints, or a vendor&#39;s product kept current.\n  - You have made an agent repeatable: recording and replaying runs, and replacing model calls with plain code once a path is known.\n  - You run browsers as infrastructure: containers and fleets, measured for speed and for cost per run.\n  - You have owned a product end to end: React, a TypeScript API, and Postgres, shipped to real users.\n  - You build test infrastructure that holds up: end-to-end tests against the real stack and live sites.\n  - Security judgment for a product that holds passwords and live sessions, and sign-in protocols: OAuth, OpenID Connect, SAML, and passkeys.\n\nOur stack. TypeScript, Playwright and the Chrome DevTools Protocol, browsers in containers on Cloudflare, Postgres, and large language models behind an AI gateway.\n\nWho thrives here. You take ownership without being asked, and you do your best work on a small team with little support around you. You work closely with everyone here, you bring energy to the room, and you like building from zero to one. Many people who thrive here have been founders or founding engineers, have worked at early-stage startups, or have shipped their own projects end to end.\n\nHow we work. We build mostly through coding agents, and we care about proof: tests run against the real stack and live sites, and a passing test that proves nothing counts as a bug.\n\nPay and benefits\n\n  - $160,000 to $230,000 base salary, 0.25% to 0.5% equity, and an annual bonus.\n  - Health, dental, vision, and life insurance.\n  - Unlimited PTO, and a 401(k) with a match.\n  - Wellbeing, commuter, and professional development perks.\n\nThe terms\n\n  - Full time, in person at our San Francisco office. There is no hybrid or remote option. We help with relocation.\n  - You must be authorized to work in the US today. We cannot sponsor a new visa.\n  - Start within 30 days of an offer.\n",
+        "image": "https://bookface-images.s3.amazonaws.com/logos/f73883564c36cfedebd2d2a4dd645e59dcb12450.png?1758313721",
+        "source": "ycombinator.com",
+        "stats": "1 points · 0 comments"
       }
     ],
     "2026-12-09": [
@@ -134,7 +152,7 @@
         "description": "But is compute efficiency the thing that matters?",
         "image": "https://substackcdn.com/image/fetch/$s_!r6TR!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b7700cd-34f2-49b9-80de-a90c94da7dc1_1045x570.png",
         "source": "zach.be",
-        "stats": "93 points · 18 comments"
+        "stats": "99 points · 20 comments"
       }
     ],
     "2026-12-08": [
@@ -155,16 +173,6 @@
         "image": "https://opengraph.githubassets.com/0c94e79204baaa3a2e1e186f89acf18f460f31a6128b0802f1d695dd6ef4a13d/nats-io/nats.net",
         "source": "github.com",
         "stats": "65 points · 21 comments"
-      }
-    ],
-    "2026-12-06": [
-      {
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-        "title": "The bitter lesson for agent memory",
-        "description": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
-        "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
-        "source": "hatchery.build",
-        "stats": "717 points · 212 comments"
       }
     ]
   }
