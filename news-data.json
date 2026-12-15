@@ -1,6 +1,48 @@
 {
-  "lastUpdated": "2026-12-14T17:01:24.231Z",
+  "lastUpdated": "2026-12-15T21:23:31.311Z",
   "days": {
+    "2026-12-15": [
+      {
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "description": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
+        "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+        "source": "simonwillison.net",
+        "stats": "885 points · 414 comments"
+      },
+      {
+        "url": "https://go.dev/blog/llm-era",
+        "title": "Go Contributions in the LLM Era",
+        "description": "Expectations of and policy for LLM-generated contributions to Go.",
+        "image": "https://go.dev/doc/gopher/runningsquare.jpg",
+        "source": "go.dev",
+        "stats": "230 points · 57 comments"
+      },
+      {
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "description": "A rant about software engineering, plus some details about Go dead-code elimination",
+        "image": "",
+        "source": "jo3-l.dev",
+        "stats": "122 points · 54 comments"
+      },
+      {
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+        "description": "Review the latest updates and release notes for ChatGPT.",
+        "image": "https://help.openai.com/og-image.png",
+        "source": "help.openai.com",
+        "stats": "119 points · 82 comments"
+      },
+      {
+        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+        "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+        "description": "145 points · 135 comments",
+        "image": "",
+        "source": "math.mit.edu",
+        "stats": ""
+      }
+    ],
     "2026-12-14": [
       {
         "url": "https://api-docs.deepseek.com/zh-cn/updates/",
@@ -8,7 +50,23 @@
         "description": "时间: 2026-12-14",
         "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
         "source": "api-docs.deepseek.com",
-        "stats": "1098 points · 521 comments"
+        "stats": "2312 points · 984 comments"
+      },
+      {
+        "url": "https://gemini.google/overview/agent/",
+        "title": "Gemini Agent",
+        "description": "Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly.",
+        "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
+        "source": "gemini.google",
+        "stats": "615 points · 307 comments"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50890747",
+        "title": "Ask HN: How do you deal with AI anxiety?",
+        "description": "666 points · 745 comments",
+        "image": "",
+        "source": "news.ycombinator.com",
+        "stats": ""
       },
       {
         "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
@@ -16,69 +74,29 @@
         "description": "A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, and it",
         "image": "https://cdn.kidscreen.com/wp/wp-content/uploads/2026/05/vitaly-gariev-ZFEs1Xhbhl4-unsplash1.jpg",
         "source": "kidscreen.com",
-        "stats": "556 points · 723 comments"
+        "stats": "581 points · 814 comments"
       },
       {
-        "url": "https://news.ycombinator.com/item?id=50890747",
-        "title": "Ask HN: How do you deal with AI anxiety?",
-        "description": "202 points · 253 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
-      },
-      {
-        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-        "title": "DeepSeek-v4.1-Flash-1214 weights are out",
-        "description": "Image-Text-to-Text model with 763B parameters. Download, explore files and run it on Hugging Face.",
-        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
-        "source": "huggingface.co",
-        "stats": "68 points · 14 comments"
-      },
-      {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-        "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. $0.018 per million input tokens, $0.45 per million output tokens.",
-        "image": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
-        "source": "openrouter.ai",
-        "stats": "39 points · 16 comments"
+        "url": "https://twitter.com/paulg/status/2132515722815316160",
+        "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+        "description": "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.",
+        "image": "https://pbs.twimg.com/profile_images/1824002576/pg-railsconf_400x400.jpg",
+        "source": "twitter.com",
+        "stats": "319 points · 533 comments"
       }
     ],
     "2026-12-13": [
-      {
-        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-        "title": "AI is writing the equivalent of the public internet every 15 days",
-        "description": "We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.",
-        "image": "https://www.sid.ai/share.png",
-        "source": "sid.ai",
-        "stats": "430 points · 283 comments"
-      },
-      {
-        "url": "https://www.air.security/blog-posts/ai-hulud",
-        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-        "description": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task. All of them trigger the same loader, which executes malware. 385 repositories across about 50 hijacked accounts are affected so far, and the worm is still spreading.",
-        "image": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1c6095f058bdc426ffef60_2026-12-11_1609_cage-against-machine-open-door_A-v1%20(1)_compressed.png",
-        "source": "air.security",
-        "stats": "104 points · 72 comments"
-      },
       {
         "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
         "title": "Kaiser nurses set to strike over AI",
         "description": "(FOX40.COM) — Thousands of nurses across California are set to go on strike later this month over Kaiser Permanente&#8217;s AI policies they call unsafe and untested. VIDEO: Thousands of UNAC/UHCP-…",
         "image": "https://fox40.com/wp-content/uploads/sites/13/2025/10/GettyImages-2236560486.jpg?w=1280",
         "source": "fox40.com",
-        "stats": "49 points · 31 comments"
-      },
-      {
-        "url": "https://news.ycombinator.com/item?id=50876719",
-        "title": "Ask HN: Has anyone written a complex software system with Claude?",
-        "description": "45 points · 83 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
+        "stats": "51 points · 31 comments"
       },
       {
         "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-        "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+        "title": "Bild AI (YC W25) Is Hiring Founding Product Engineers",
         "description": "Founding Product Engineer",
         "image": "https://app.ashbyhq.com/api/images/org-theme-logo/435bca2f-31b4-401a-8f43-1d2f1f2f95f4/8ce49a52-60c8-41a1-9140-92b9fdf9e614/c67014ba-e124-404e-893b-7f049bc5e253.png",
         "source": "jobs.ashbyhq.com",
@@ -87,62 +105,22 @@
     ],
     "2026-12-12": [
       {
-        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-        "description": "680 points · 228 comments",
-        "image": "",
-        "source": "mlq.ai",
-        "stats": ""
-      },
-      {
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-        "title": "Search smuggling: AI rigs its research to prove its point",
-        "description": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.",
-        "image": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
-        "source": "danshapiro.com",
-        "stats": "779 points · 217 comments"
-      },
-      {
-        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-        "title": "OpenAI reportedly sees major revenue slowdown",
-        "description": "213 points · 174 comments",
-        "image": "",
-        "source": "wsj.com",
-        "stats": ""
-      },
-      {
-        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-        "description": "Contribute to openai/math development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/8291810ce21207ea50c9bd9a0139b2f7dde9f2c1d17d9ea5d237eb3377a59352/openai/math",
-        "source": "github.com",
-        "stats": "124 points · 89 comments"
-      },
-      {
-        "url": "https://claude.com/pricing",
-        "title": "Claude Ultra Plan now only 10x Pro",
-        "description": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
-        "image": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&amp;h=1260&amp;fit=crop",
-        "source": "claude.com",
-        "stats": "69 points · 73 comments"
+        "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
+        "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
+        "description": "Dipping my toes into the AI text-detection controversy, I describe how Pangram works and make another pitch for open-source AI.",
+        "image": "https://substackcdn.com/image/fetch/$s_!_IHd!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50f79247-1172-4d17-8342-6f2a5e29836e_840x599.jpeg",
+        "source": "argmin.net",
+        "stats": "30 points · 12 comments"
       }
     ],
     "2026-12-11": [
       {
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "title": "GPT-6.3 Astra",
-        "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-        "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
-        "source": "openai.com",
-        "stats": "1767 points · 1001 comments"
-      },
-      {
-        "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-        "title": "Is your son an open source AI hacker?",
-        "description": "A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era.",
-        "image": "https://trustmebrocertificateauthority.com/doc/cs/security/is-your-son-an-open-source-ai-hacker-reginald.png",
-        "source": "trustmebrocertificateauthority.com",
-        "stats": "1162 points · 203 comments"
+        "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
+        "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
+        "description": "69 points · 6 comments",
+        "image": "",
+        "source": "medium.com",
+        "stats": ""
       }
     ],
     "2026-12-10": [
@@ -171,16 +149,6 @@
         "image": "https://substackcdn.com/image/fetch/$s_!r6TR!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b7700cd-34f2-49b9-80de-a90c94da7dc1_1045x570.png",
         "source": "zach.be",
         "stats": "99 points · 20 comments"
-      }
-    ],
-    "2026-12-08": [
-      {
-        "url": "https://github.com/arnaudsm/Relecture",
-        "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
-        "description": "Multilingual proofreader in Rust. Contribute to arnaudsm/Relecture development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/66fe77660d6668170c3863c998790e571928cde49f9e8764c5a1ee75e44d53a0/arnaudsm/Relecture",
-        "source": "github.com",
-        "stats": "23 points · 6 comments"
       }
     ]
   }
