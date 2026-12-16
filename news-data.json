@@ -1,6 +1,48 @@
 {
-  "lastUpdated": "2026-12-15T21:23:31.311Z",
+  "lastUpdated": "2026-12-16T13:17:49.164Z",
   "days": {
+    "2026-12-16": [
+      {
+        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+        "description": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.",
+        "image": "https://radaibench.org/og-card.png",
+        "source": "radaibench.org",
+        "stats": "330 points · 184 comments"
+      },
+      {
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "title": "AI attack tools are making margin calls on tech debt",
+        "description": "298 points · 201 comments",
+        "image": "",
+        "source": "krebsonsecurity.com",
+        "stats": ""
+      },
+      {
+        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+        "title": "Way faster lossless compression with LLMs",
+        "description": "156 points · 76 comments",
+        "image": "",
+        "source": "blog.voyageai.com",
+        "stats": ""
+      },
+      {
+        "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+        "description": "DeepSeek V4.1 Flash 1214 gains 12 points on the Artificial Analysis Coding Agent Index to 49, level with Kimi K3.1 Pro as the top open weights model\n\nResults are for max effort in DeepSeek Harness (DSH). DSH compacts long conversations, so no attempt hit the 1M token context limit.\n\nDeepSeek self-r…",
+        "image": "https://pbs.twimg.com/media/HZn2lC8aAAA00Cj?format=webp&amp;name=large",
+        "source": "twitter.com",
+        "stats": "76 points · 28 comments"
+      },
+      {
+        "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+        "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+        "description": "Filling the gaps in our knowledge of the cosmos — from the origins of the universe to the mysterious dark energy pulling it apart — requires not just technological know-how and data but creativity and…",
+        "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
+        "source": "simonsfoundation.org",
+        "stats": "79 points · 93 comments"
+      }
+    ],
     "2026-12-15": [
       {
         "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
@@ -8,7 +50,15 @@
         "description": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
         "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
         "source": "simonwillison.net",
-        "stats": "885 points · 414 comments"
+        "stats": "924 points · 440 comments"
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "title": "Gemini Decision 2",
+        "description": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+        "source": "blog.google",
+        "stats": "484 points · 141 comments"
       },
       {
         "url": "https://go.dev/blog/llm-era",
@@ -16,7 +66,15 @@
         "description": "Expectations of and policy for LLM-generated contributions to Go.",
         "image": "https://go.dev/doc/gopher/runningsquare.jpg",
         "source": "go.dev",
-        "stats": "230 points · 57 comments"
+        "stats": "462 points · 167 comments"
+      },
+      {
+        "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+        "title": "AI was cheap until we couldn't work without it",
+        "description": "Four years ago, ChatGPT launched for free. In December 2026, OpenAI introduced an AI assistant that can cost up to $20 a minute to run at its fastest setting",
+        "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
+        "source": "thepricer.org",
+        "stats": "303 points · 338 comments"
       },
       {
         "url": "https://jo3-l.dev/posts/chonky-sdk/",
@@ -24,23 +82,7 @@
         "description": "A rant about software engineering, plus some details about Go dead-code elimination",
         "image": "",
         "source": "jo3-l.dev",
-        "stats": "122 points · 54 comments"
-      },
-      {
-        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "title": "ChatGPT: Chat, Work and Codex now share usage limits",
-        "description": "Review the latest updates and release notes for ChatGPT.",
-        "image": "https://help.openai.com/og-image.png",
-        "source": "help.openai.com",
-        "stats": "119 points · 82 comments"
-      },
-      {
-        "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-        "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-        "description": "145 points · 135 comments",
-        "image": "",
-        "source": "math.mit.edu",
-        "stats": ""
+        "stats": "232 points · 121 comments"
       }
     ],
     "2026-12-14": [
@@ -50,7 +92,7 @@
         "description": "时间: 2026-12-14",
         "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
         "source": "api-docs.deepseek.com",
-        "stats": "2312 points · 984 comments"
+        "stats": "2346 points · 1000 comments"
       },
       {
         "url": "https://gemini.google/overview/agent/",
@@ -58,23 +100,15 @@
         "description": "Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly.",
         "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
         "source": "gemini.google",
-        "stats": "615 points · 307 comments"
+        "stats": "628 points · 320 comments"
       },
       {
         "url": "https://news.ycombinator.com/item?id=50890747",
         "title": "Ask HN: How do you deal with AI anxiety?",
-        "description": "666 points · 745 comments",
+        "description": "672 points · 756 comments",
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
-      },
-      {
-        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-        "title": "Young viewers are losing interest in AI-made content",
-        "description": "A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, and it",
-        "image": "https://cdn.kidscreen.com/wp/wp-content/uploads/2026/05/vitaly-gariev-ZFEs1Xhbhl4-unsplash1.jpg",
-        "source": "kidscreen.com",
-        "stats": "581 points · 814 comments"
       },
       {
         "url": "https://twitter.com/paulg/status/2132515722815316160",
@@ -82,7 +116,15 @@
         "description": "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.",
         "image": "https://pbs.twimg.com/profile_images/1824002576/pg-railsconf_400x400.jpg",
         "source": "twitter.com",
-        "stats": "319 points · 533 comments"
+        "stats": "330 points · 561 comments"
+      },
+      {
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+        "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. $0.034 per million input tokens, $0.48 per million output tokens.",
+        "image": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
+        "source": "openrouter.ai",
+        "stats": "187 points · 79 comments"
       }
     ],
     "2026-12-13": [
@@ -110,14 +152,14 @@
         "description": "Dipping my toes into the AI text-detection controversy, I describe how Pangram works and make another pitch for open-source AI.",
         "image": "https://substackcdn.com/image/fetch/$s_!_IHd!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50f79247-1172-4d17-8342-6f2a5e29836e_840x599.jpeg",
         "source": "argmin.net",
-        "stats": "30 points · 12 comments"
+        "stats": "73 points · 54 comments"
       }
     ],
     "2026-12-11": [
       {
         "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
         "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
-        "description": "69 points · 6 comments",
+        "description": "72 points · 6 comments",
         "image": "",
         "source": "medium.com",
         "stats": ""
@@ -139,16 +181,6 @@
         "image": "https://bookface-images.s3.amazonaws.com/logos/f73883564c36cfedebd2d2a4dd645e59dcb12450.png?1758313721",
         "source": "ycombinator.com",
         "stats": "1 points · 0 comments"
-      }
-    ],
-    "2026-12-09": [
-      {
-        "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
-        "title": "Tensordyne is making AI more efficient using logarithms",
-        "description": "But is compute efficiency the thing that matters?",
-        "image": "https://substackcdn.com/image/fetch/$s_!r6TR!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b7700cd-34f2-49b9-80de-a90c94da7dc1_1045x570.png",
-        "source": "zach.be",
-        "stats": "99 points · 20 comments"
       }
     ]
   }
