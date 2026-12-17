@@ -1,64 +1,106 @@
 {
-  "lastUpdated": "2026-12-16T13:17:49.164Z",
+  "lastUpdated": "2026-12-17T08:12:19.221Z",
   "days": {
+    "2026-12-17": [
+      {
+        "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+        "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+        "description": "252 points · 224 comments",
+        "image": "",
+        "source": "proofsandprompts.com",
+        "stats": ""
+      },
+      {
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+        "description": "35 points · 14 comments",
+        "image": "",
+        "source": "sarajacobs.house.gov",
+        "stats": ""
+      },
+      {
+        "url": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
+        "title": "Ireland 'extremely exposed' to risks of AI bubble – ESRI",
+        "description": "Ireland is &quot;extremely exposed&quot; to the risks of an AI bubble, the Economic and Social Research Institute has warned.",
+        "image": "https://www.rte.ie/images/0022d5d6-1600.jpg",
+        "source": "rte.ie",
+        "stats": "7 points · 2 comments"
+      },
+      {
+        "url": "https://www.reuters.com/technology/meta-bringing-ai-token-budgets-january-rein-costs-information-reports-2026-12-16/",
+        "title": "Meta bringing AI token budgets in January to rein in costs",
+        "description": "4 points · 0 comments",
+        "image": "",
+        "source": "reuters.com",
+        "stats": ""
+      },
+      {
+        "url": "https://github.com/unitycatalog/unitycatalog",
+        "title": "Unity Catalog: Open, Multimodal Catalog for Data, AI and Context",
+        "description": "Open, Multi-modal Catalog for Data &amp; AI. Contribute to unitycatalog/unitycatalog development by creating an account on GitHub.",
+        "image": "https://repository-images.githubusercontent.com/814708478/79151359-cc10-4864-944c-50cc0fd65543",
+        "source": "github.com",
+        "stats": "3 points · 0 comments"
+      }
+    ],
     "2026-12-16": [
       {
-        "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-        "description": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.",
-        "image": "https://radaibench.org/og-card.png",
-        "source": "radaibench.org",
-        "stats": "330 points · 184 comments"
-      },
-      {
-        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-        "title": "AI attack tools are making margin calls on tech debt",
-        "description": "298 points · 201 comments",
+        "url": "https://news.ycombinator.com/item?id=50927814",
+        "title": "I don't want your goddamn Claude output",
+        "description": "1472 points · 663 comments",
         "image": "",
-        "source": "krebsonsecurity.com",
+        "source": "news.ycombinator.com",
         "stats": ""
       },
       {
-        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-        "title": "Way faster lossless compression with LLMs",
-        "description": "156 points · 76 comments",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "title": "Gemini Titanium",
+        "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+        "source": "blog.google",
+        "stats": "697 points · 314 comments"
+      },
+      {
+        "url": "https://github.com/saadkamal/opensky",
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkam...",
+        "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
+        "source": "github.com",
+        "stats": "501 points · 122 comments"
+      },
+      {
+        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+        "description": "594 points · 229 comments",
         "image": "",
-        "source": "blog.voyageai.com",
+        "source": "reuters.com",
         "stats": ""
       },
       {
-        "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-        "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-        "description": "DeepSeek V4.1 Flash 1214 gains 12 points on the Artificial Analysis Coding Agent Index to 49, level with Kimi K3.1 Pro as the top open weights model\n\nResults are for max effort in DeepSeek Harness (DSH). DSH compacts long conversations, so no attempt hit the 1M token context limit.\n\nDeepSeek self-r…",
-        "image": "https://pbs.twimg.com/media/HZn2lC8aAAA00Cj?format=webp&amp;name=large",
-        "source": "twitter.com",
-        "stats": "76 points · 28 comments"
-      },
-      {
-        "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-        "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-        "description": "Filling the gaps in our knowledge of the cosmos — from the origins of the universe to the mysterious dark energy pulling it apart — requires not just technological know-how and data but creativity and…",
-        "image": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
-        "source": "simonsfoundation.org",
-        "stats": "79 points · 93 comments"
+        "url": "https://www.allstate.com/serviceupdate",
+        "title": "Allstate has been attacked almost continuously by AI tools",
+        "description": "492 points · 359 comments",
+        "image": "",
+        "source": "allstate.com",
+        "stats": ""
       }
     ],
     "2026-12-15": [
-      {
-        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-        "description": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
-        "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
-        "source": "simonwillison.net",
-        "stats": "924 points · 440 comments"
-      },
       {
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
         "title": "Gemini Decision 2",
         "description": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
         "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
         "source": "blog.google",
-        "stats": "484 points · 141 comments"
+        "stats": "607 points · 182 comments"
+      },
+      {
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "description": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
+        "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+        "source": "simonwillison.net",
+        "stats": "944 points · 454 comments"
       },
       {
         "url": "https://go.dev/blog/llm-era",
@@ -66,7 +108,7 @@
         "description": "Expectations of and policy for LLM-generated contributions to Go.",
         "image": "https://go.dev/doc/gopher/runningsquare.jpg",
         "source": "go.dev",
-        "stats": "462 points · 167 comments"
+        "stats": "521 points · 199 comments"
       },
       {
         "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
@@ -74,7 +116,7 @@
         "description": "Four years ago, ChatGPT launched for free. In December 2026, OpenAI introduced an AI assistant that can cost up to $20 a minute to run at its fastest setting",
         "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
         "source": "thepricer.org",
-        "stats": "303 points · 338 comments"
+        "stats": "394 points · 445 comments"
       },
       {
         "url": "https://jo3-l.dev/posts/chonky-sdk/",
@@ -82,7 +124,7 @@
         "description": "A rant about software engineering, plus some details about Go dead-code elimination",
         "image": "",
         "source": "jo3-l.dev",
-        "stats": "232 points · 121 comments"
+        "stats": "247 points · 128 comments"
       }
     ],
     "2026-12-14": [
@@ -92,39 +134,23 @@
         "description": "时间: 2026-12-14",
         "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
         "source": "api-docs.deepseek.com",
-        "stats": "2346 points · 1000 comments"
+        "stats": "2360 points · 1010 comments"
       },
       {
-        "url": "https://gemini.google/overview/agent/",
-        "title": "Gemini Agent",
-        "description": "Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly.",
-        "image": "https://lh3.googleusercontent.com/1E500rkSh8Gqkz2l12tkrKkMgsDmbQot0h3afeiRukXNficphb2zEE8o6J3dSKkiDGOOCcQ8WtRYzEYudgiYK9FkoQeYg_SP92-C=e365-pa-nu-w1200-rj",
-        "source": "gemini.google",
-        "stats": "628 points · 320 comments"
+        "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+        "title": "LLM Memory Calculator",
+        "description": "Estimate LLM weight and KV-cache memory, calculate generation speed in tokens per second, and find the highest-scoring models within your GPU memory budget.",
+        "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
+        "source": "sebastianraschka.com",
+        "stats": "161 points · 30 comments"
       },
       {
-        "url": "https://news.ycombinator.com/item?id=50890747",
-        "title": "Ask HN: How do you deal with AI anxiety?",
-        "description": "672 points · 756 comments",
+        "url": "https://news.ycombinator.com/item?id=50891739",
+        "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+        "description": "83 points · 45 comments",
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
-      },
-      {
-        "url": "https://twitter.com/paulg/status/2132515722815316160",
-        "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-        "description": "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is about to change.",
-        "image": "https://pbs.twimg.com/profile_images/1824002576/pg-railsconf_400x400.jpg",
-        "source": "twitter.com",
-        "stats": "330 points · 561 comments"
-      },
-      {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-        "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. $0.034 per million input tokens, $0.48 per million output tokens.",
-        "image": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
-        "source": "openrouter.ai",
-        "stats": "187 points · 79 comments"
       }
     ],
     "2026-12-13": [
@@ -152,7 +178,7 @@
         "description": "Dipping my toes into the AI text-detection controversy, I describe how Pangram works and make another pitch for open-source AI.",
         "image": "https://substackcdn.com/image/fetch/$s_!_IHd!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50f79247-1172-4d17-8342-6f2a5e29836e_840x599.jpeg",
         "source": "argmin.net",
-        "stats": "73 points · 54 comments"
+        "stats": "75 points · 58 comments"
       }
     ],
     "2026-12-11": [
@@ -163,24 +189,6 @@
         "image": "",
         "source": "medium.com",
         "stats": ""
-      }
-    ],
-    "2026-12-10": [
-      {
-        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
-        "title": "DeepSeek weighs $250B IPO, filing by February",
-        "description": "481 points · 448 comments",
-        "image": "",
-        "source": "reuters.com",
-        "stats": ""
-      },
-      {
-        "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
-        "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
-        "description": "Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account through a link, without anyone being handed the password. We are a Y Combinator company (F25) with a $15M seed round led by Nexus Venture Partners, and we work in person in San Francisco. Our founder was a technical lead in elite cyber units of the CIA, and holds a Ph.D. in computer science from UC Berkeley. Our founding engineer founded Keypo prior to its acquisition by Multifactor in early 2026.\n\nThe problem. Signing in is the hardest step on the web to automate. Every site does it differently, sites change without notice, and many treat any automated browser as an attack. We run an AI agent that signs a real person in to their own account, in a real browser, on any website. It has to be fast, it has to work the same way every time, and it has to know for certain whether it succeeded. You will own that agent and the browsers it runs on.\n\nYour first 90 days\n\n  - First 30 days: you run the sign-in agent in production, fix what breaks on live sites, and learn its benchmark.\n  - By 60 days: you lead its next version: faster sign-ins, and known paths replayed as plain code instead of fresh model calls.\n  - By 90 days: you own how our browsers stay trusted by the sites they visit, and the infrastructure they run on.\n\nMust have\n\n  - Five or more years building production software, with strong TypeScript or Python.\n  - Agents: you have built and shipped AI agents that act for a user, with agent loops, tool use, and evals, in production.\n  - Browsers: you have automated real browsers against real, changing websites at scale, with Playwright, Puppeteer, or the Chrome DevTools Protocol.\n  - Stealth: you have kept automation working in production on sites that fight it, such as large-scale scraping, ticketing, or retail. You know how bot detection works, and how to keep a real person&#39;s automated browser from being mistaken for a bot: consistent fingerprints, residential and ISP proxies, and CAPTCHA handling.\n  - You understand the web underneath: HTTP, TLS, cookies, and how real browsers behave.\n  - You use coding agents every day, and you check their work like an owner.\n\nStrong plus\n\n  - You build agent evals and benchmarks that show how well an agent really performs.\n  - You have built or run a stealth browser stack: a patched Chromium, TLS fingerprints, or a vendor&#39;s product kept current.\n  - You have made an agent repeatable: recording and replaying runs, and replacing model calls with plain code once a path is known.\n  - You run browsers as infrastructure: containers and fleets, measured for speed and for cost per run.\n  - You have owned a product end to end: React, a TypeScript API, and Postgres, shipped to real users.\n  - You build test infrastructure that holds up: end-to-end tests against the real stack and live sites.\n  - Security judgment for a product that holds passwords and live sessions, and sign-in protocols: OAuth, OpenID Connect, SAML, and passkeys.\n\nOur stack. TypeScript, Playwright and the Chrome DevTools Protocol, browsers in containers on Cloudflare, Postgres, and large language models behind an AI gateway.\n\nWho thrives here. You take ownership without being asked, and you do your best work on a small team with little support around you. You work closely with everyone here, you bring energy to the room, and you like building from zero to one. Many people who thrive here have been founders or founding engineers, have worked at early-stage startups, or have shipped their own projects end to end.\n\nHow we work. We build mostly through coding agents, and we care about proof: tests run against the real stack and live sites, and a passing test that proves nothing counts as a bug.\n\nPay and benefits\n\n  - $160,000 to $230,000 base salary, 0.25% to 0.5% equity, and an annual bonus.\n  - Health, dental, vision, and life insurance.\n  - Unlimited PTO, and a 401(k) with a match.\n  - Wellbeing, commuter, and professional development perks.\n\nThe terms\n\n  - Full time, in person at our San Francisco office. There is no hybrid or remote option. We help with relocation.\n  - You must be authorized to work in the US today. We cannot sponsor a new visa.\n  - Start within 30 days of an offer.\n",
-        "image": "https://bookface-images.s3.amazonaws.com/logos/f73883564c36cfedebd2d2a4dd645e59dcb12450.png?1758313721",
-        "source": "ycombinator.com",
-        "stats": "1 points · 0 comments"
       }
     ]
   }
