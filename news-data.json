@@ -1,53 +1,95 @@
 {
-  "lastUpdated": "2026-12-17T08:12:19.221Z",
+  "lastUpdated": "2026-12-18T07:53:39.805Z",
   "days": {
+    "2026-12-18": [
+      {
+        "url": "https://github.com/web-casa/divemakeup",
+        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp;amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Oll...",
+        "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
+        "source": "github.com",
+        "stats": "55 points · 25 comments"
+      },
+      {
+        "url": "https://twitter.com/esrtweet/status/2133715280073244967",
+        "title": "Eric Raymond on Using AI in Open Source Projects",
+        "description": "I have a message for all the open-source projects who are refusing to allow use of AI for development and debugging.\n\nAnd for just this once, I&#x27;m going to speak fully wielding whatever authority I may have as the father of open source - the guy who wrote down the theory, chose the brand, and then t…",
+        "image": "https://pbs.twimg.com/profile_images/925069606/ecsllogo2_400x400.png",
+        "source": "twitter.com",
+        "stats": "11 points · 6 comments"
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.29513",
+        "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+        "description": "Recursive self-improvement asks a system to improve the very system that improves it. Today&#39;s language models improve themselves through data, training recipes or scaffolds. Whenever their weights change, gradient descent writes the update, not the model. We let the model write its own weights. In SELFWRITE, each generation the current model studies its own reasoning on fresh training problems, inspects its own weights and activations in a persistent Python session, and writes a program that constructs a low-rank weight edit for itself from white-box primitives (singular directions, activation contrasts between its right and wrong answers, rank-one projections, tensor computations), with no training or gradient tool. Every candidate is graded once on a hidden gate set against the current model; the best strictly improving edit is merged into the weights, and the edited model writes the next edit. On Qwen3.8-27B and math problems from DAPO-Math, five generations of SELFWRITE raise gate accuracy from 73.95% to 76.45% and accuracy on a held-out test split that the loop never sees from 76.30% to 77.75% (avg@4) and from 82.60% to 84.80% (pass@4), without a single gradient step. A language model can author useful changes to its own weights without gradients, and the edited model keeps writing useful edits.",
+        "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "source": "arxiv.org",
+        "stats": "12 points · 0 comments"
+      },
+      {
+        "url": "https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870",
+        "title": "Why Is Anthropic Hiding This Werner Herzog Interview from Us?",
+        "description": "6 points · 2 comments",
+        "image": "",
+        "source": "gizmodo.com",
+        "stats": ""
+      },
+      {
+        "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
+        "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+        "description": "Habits developed for managing human work can also improve the output of a chatbot.",
+        "image": "https://images.theconversation.com/files/777159/original/file-20261209-62-dmzhf7.jpg?ixlib=rb-4.1.1&amp;rect=0%2C585%2C7008%2C3504&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop",
+        "source": "theconversation.com",
+        "stats": "5 points · 3 comments"
+      }
+    ],
     "2026-12-17": [
+      {
+        "url": "https://mistral.ai/news/mistral-5/",
+        "title": "Mistral 5 Nano and Flash",
+        "description": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+        "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
+        "source": "mistral.ai",
+        "stats": "1265 points · 332 comments"
+      },
+      {
+        "url": "https://www.anthropic.com/conjectures",
+        "title": "Claude Conjectures",
+        "description": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
+        "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+        "source": "anthropic.com",
+        "stats": "565 points · 333 comments"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=50933107",
+        "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+        "description": "734 points · 336 comments",
+        "image": "",
+        "source": "news.ycombinator.com",
+        "stats": ""
+      },
+      {
+        "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+        "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+        "description": "Google suspended our whole GCP project on a suspected Gemini terms violation.",
+        "image": "https://canarics.com/og-preview.jpg",
+        "source": "canarics.com",
+        "stats": "433 points · 190 comments"
+      },
       {
         "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
         "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-        "description": "252 points · 224 comments",
+        "description": "320 points · 343 comments",
         "image": "",
         "source": "proofsandprompts.com",
         "stats": ""
-      },
-      {
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-        "description": "35 points · 14 comments",
-        "image": "",
-        "source": "sarajacobs.house.gov",
-        "stats": ""
-      },
-      {
-        "url": "https://www.rte.ie/news/business/2026/1217/1603158-esri-economy-ai-bubble/",
-        "title": "Ireland 'extremely exposed' to risks of AI bubble – ESRI",
-        "description": "Ireland is &quot;extremely exposed&quot; to the risks of an AI bubble, the Economic and Social Research Institute has warned.",
-        "image": "https://www.rte.ie/images/0022d5d6-1600.jpg",
-        "source": "rte.ie",
-        "stats": "7 points · 2 comments"
-      },
-      {
-        "url": "https://www.reuters.com/technology/meta-bringing-ai-token-budgets-january-rein-costs-information-reports-2026-12-16/",
-        "title": "Meta bringing AI token budgets in January to rein in costs",
-        "description": "4 points · 0 comments",
-        "image": "",
-        "source": "reuters.com",
-        "stats": ""
-      },
-      {
-        "url": "https://github.com/unitycatalog/unitycatalog",
-        "title": "Unity Catalog: Open, Multimodal Catalog for Data, AI and Context",
-        "description": "Open, Multi-modal Catalog for Data &amp; AI. Contribute to unitycatalog/unitycatalog development by creating an account on GitHub.",
-        "image": "https://repository-images.githubusercontent.com/814708478/79151359-cc10-4864-944c-50cc0fd65543",
-        "source": "github.com",
-        "stats": "3 points · 0 comments"
       }
     ],
     "2026-12-16": [
       {
         "url": "https://news.ycombinator.com/item?id=50927814",
-        "title": "I don't want your goddamn Claude output",
-        "description": "1472 points · 663 comments",
+        "title": "I don't want your Claude output",
+        "description": "1828 points · 808 comments",
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
@@ -58,30 +100,30 @@
         "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
         "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
         "source": "blog.google",
-        "stats": "697 points · 314 comments"
+        "stats": "739 points · 340 comments"
       },
       {
         "url": "https://github.com/saadkamal/opensky",
         "title": "Opensky – Open-source alternative to OpenAI Skydive",
         "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkam...",
-        "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
+        "image": "https://repository-images.githubusercontent.com/1496974666/73d97837-78f7-4812-9005-3281a970087e",
         "source": "github.com",
-        "stats": "501 points · 122 comments"
+        "stats": "598 points · 155 comments"
+      },
+      {
+        "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+        "title": "AI undermines decades of research on effective problem solving",
+        "description": "Problem-solving research from biology, art, &amp; industrial design contradicts our current AI trajectory",
+        "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
+        "source": "fast.ai",
+        "stats": "620 points · 262 comments"
       },
       {
         "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
         "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-        "description": "594 points · 229 comments",
+        "description": "620 points · 262 comments",
         "image": "",
         "source": "reuters.com",
-        "stats": ""
-      },
-      {
-        "url": "https://www.allstate.com/serviceupdate",
-        "title": "Allstate has been attacked almost continuously by AI tools",
-        "description": "492 points · 359 comments",
-        "image": "",
-        "source": "allstate.com",
         "stats": ""
       }
     ],
@@ -92,23 +134,7 @@
         "description": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
         "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
         "source": "blog.google",
-        "stats": "607 points · 182 comments"
-      },
-      {
-        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-        "description": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
-        "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
-        "source": "simonwillison.net",
-        "stats": "944 points · 454 comments"
-      },
-      {
-        "url": "https://go.dev/blog/llm-era",
-        "title": "Go Contributions in the LLM Era",
-        "description": "Expectations of and policy for LLM-generated contributions to Go.",
-        "image": "https://go.dev/doc/gopher/runningsquare.jpg",
-        "source": "go.dev",
-        "stats": "521 points · 199 comments"
+        "stats": "615 points · 184 comments"
       },
       {
         "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
@@ -116,7 +142,7 @@
         "description": "Four years ago, ChatGPT launched for free. In December 2026, OpenAI introduced an AI assistant that can cost up to $20 a minute to run at its fastest setting",
         "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
         "source": "thepricer.org",
-        "stats": "394 points · 445 comments"
+        "stats": "405 points · 461 comments"
       },
       {
         "url": "https://jo3-l.dev/posts/chonky-sdk/",
@@ -124,7 +150,7 @@
         "description": "A rant about software engineering, plus some details about Go dead-code elimination",
         "image": "",
         "source": "jo3-l.dev",
-        "stats": "247 points · 128 comments"
+        "stats": "250 points · 128 comments"
       }
     ],
     "2026-12-14": [
@@ -179,16 +205,6 @@
         "image": "https://substackcdn.com/image/fetch/$s_!_IHd!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50f79247-1172-4d17-8342-6f2a5e29836e_840x599.jpeg",
         "source": "argmin.net",
         "stats": "75 points · 58 comments"
-      }
-    ],
-    "2026-12-11": [
-      {
-        "url": "https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69",
-        "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
-        "description": "72 points · 6 comments",
-        "image": "",
-        "source": "medium.com",
-        "stats": ""
       }
     ]
   }
