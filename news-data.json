@@ -1,46 +1,88 @@
 {
-  "lastUpdated": "2026-12-18T07:53:39.805Z",
+  "lastUpdated": "2026-12-19T07:36:38.195Z",
   "days": {
-    "2026-12-18": [
+    "2026-12-19": [
       {
-        "url": "https://github.com/web-casa/divemakeup",
-        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-        "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp;amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Oll...",
-        "image": "https://repository-images.githubusercontent.com/1500150563/21c6120e-1a23-463b-9e92-79cdfab78f07",
-        "source": "github.com",
-        "stats": "55 points · 25 comments"
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "title": "Expanding our safeguards on AI research",
+        "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+        "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop",
+        "source": "anthropic.com",
+        "stats": "445 points · 427 comments"
       },
       {
-        "url": "https://twitter.com/esrtweet/status/2133715280073244967",
-        "title": "Eric Raymond on Using AI in Open Source Projects",
-        "description": "I have a message for all the open-source projects who are refusing to allow use of AI for development and debugging.\n\nAnd for just this once, I&#x27;m going to speak fully wielding whatever authority I may have as the father of open source - the guy who wrote down the theory, chose the brand, and then t…",
-        "image": "https://pbs.twimg.com/profile_images/925069606/ecsllogo2_400x400.png",
-        "source": "twitter.com",
-        "stats": "11 points · 6 comments"
-      },
-      {
-        "url": "https://arxiv.org/abs/2611.29513",
-        "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
-        "description": "Recursive self-improvement asks a system to improve the very system that improves it. Today&#39;s language models improve themselves through data, training recipes or scaffolds. Whenever their weights change, gradient descent writes the update, not the model. We let the model write its own weights. In SELFWRITE, each generation the current model studies its own reasoning on fresh training problems, inspects its own weights and activations in a persistent Python session, and writes a program that constructs a low-rank weight edit for itself from white-box primitives (singular directions, activation contrasts between its right and wrong answers, rank-one projections, tensor computations), with no training or gradient tool. Every candidate is graded once on a hidden gate set against the current model; the best strictly improving edit is merged into the weights, and the edited model writes the next edit. On Qwen3.8-27B and math problems from DAPO-Math, five generations of SELFWRITE raise gate accuracy from 73.95% to 76.45% and accuracy on a held-out test split that the loop never sees from 76.30% to 77.75% (avg@4) and from 82.60% to 84.80% (pass@4), without a single gradient step. A language model can author useful changes to its own weights without gradients, and the edited model keeps writing useful edits.",
-        "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-        "source": "arxiv.org",
-        "stats": "12 points · 0 comments"
-      },
-      {
-        "url": "https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870",
-        "title": "Why Is Anthropic Hiding This Werner Herzog Interview from Us?",
-        "description": "6 points · 2 comments",
+        "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+        "title": "Anthropic Expands Blocks on LLM Research",
+        "description": "17 points · 3 comments",
         "image": "",
-        "source": "gizmodo.com",
+        "source": "twitter.com",
         "stats": ""
       },
       {
-        "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
-        "title": "In an experiment, an AI model produced 52 citations. Only two were real",
-        "description": "Habits developed for managing human work can also improve the output of a chatbot.",
-        "image": "https://images.theconversation.com/files/777159/original/file-20261209-62-dmzhf7.jpg?ixlib=rb-4.1.1&amp;rect=0%2C585%2C7008%2C3504&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop",
-        "source": "theconversation.com",
-        "stats": "5 points · 3 comments"
+        "url": "https://twitter.com/Altimor/status/2133986817586438280",
+        "title": "The saaspocalypse continues. Had an agent migrate us off Datadog towards SigNoz",
+        "description": "11 points · 1 comments",
+        "image": "",
+        "source": "twitter.com",
+        "stats": ""
+      },
+      {
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+        "description": "4 points · 1 comments",
+        "image": "",
+        "source": "theguardian.com",
+        "stats": ""
+      },
+      {
+        "url": "https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-for-weeks",
+        "title": "A swarm of daily horrors: This AI wristband listened to my private conversations",
+        "description": "AI-powered &#x27;always-listening&#x27; devices are appearing on people&#x27;s wrists. If they spread, it will shake our concept of privacy to its core. They could even reshape human relationships.",
+        "image": "https://ychef.files.bbci.co.uk/624x351/p0ptw8p0.jpg",
+        "source": "bbc.com",
+        "stats": "3 points · 0 comments"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "title": "Gemini Helium",
+        "description": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+        "source": "blog.google",
+        "stats": "665 points · 551 comments"
+      },
+      {
+        "url": "https://github.com/anthropics/rattle",
+        "title": "Anthropic's Rattle Language",
+        "description": "Contribute to anthropics/rattle development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/04e17d9ab86ae5a75865d44b9ff17c33d1e310a25c115d0ab24f698e6367c332/anthropics/rattle",
+        "source": "github.com",
+        "stats": "635 points · 372 comments"
+      },
+      {
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "description": "Rattle&#39;s parser is formally verified against its grammar. That grammar rejects three kinds of programs it was probably meant to accept.",
+        "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
+        "source": "modulovalue.com",
+        "stats": "432 points · 102 comments"
+      },
+      {
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "title": "GPT‑Live‑1.2 with full-duplex video",
+        "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill",
+        "source": "openai.com",
+        "stats": "431 points · 197 comments"
+      },
+      {
+        "url": "https://hamel.dev/blog/posts/benchmarks/",
+        "title": "Lies, damned lies, and AI benchmarks",
+        "description": "Don’t use somebody else’s score to choose a model.",
+        "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
+        "source": "hamel.dev",
+        "stats": "520 points · 186 comments"
       }
     ],
     "2026-12-17": [
@@ -50,7 +92,7 @@
         "description": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
         "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
         "source": "mistral.ai",
-        "stats": "1265 points · 332 comments"
+        "stats": "1651 points · 391 comments"
       },
       {
         "url": "https://www.anthropic.com/conjectures",
@@ -58,12 +100,12 @@
         "description": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
         "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
         "source": "anthropic.com",
-        "stats": "565 points · 333 comments"
+        "stats": "668 points · 403 comments"
       },
       {
         "url": "https://news.ycombinator.com/item?id=50933107",
         "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-        "description": "734 points · 336 comments",
+        "description": "750 points · 350 comments",
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
@@ -74,57 +116,33 @@
         "description": "Google suspended our whole GCP project on a suspected Gemini terms violation.",
         "image": "https://canarics.com/og-preview.jpg",
         "source": "canarics.com",
-        "stats": "433 points · 190 comments"
+        "stats": "457 points · 199 comments"
       },
       {
-        "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-        "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-        "description": "320 points · 343 comments",
+        "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+        "title": "Mistral 5 Flash and Nano",
+        "description": "309 points · 9 comments",
         "image": "",
-        "source": "proofsandprompts.com",
+        "source": "huggingnews.com",
         "stats": ""
       }
     ],
     "2026-12-16": [
-      {
-        "url": "https://news.ycombinator.com/item?id=50927814",
-        "title": "I don't want your Claude output",
-        "description": "1828 points · 808 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
-      },
-      {
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-        "title": "Gemini Titanium",
-        "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
-        "source": "blog.google",
-        "stats": "739 points · 340 comments"
-      },
-      {
-        "url": "https://github.com/saadkamal/opensky",
-        "title": "Opensky – Open-source alternative to OpenAI Skydive",
-        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkam...",
-        "image": "https://repository-images.githubusercontent.com/1496974666/73d97837-78f7-4812-9005-3281a970087e",
-        "source": "github.com",
-        "stats": "598 points · 155 comments"
-      },
       {
         "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
         "title": "AI undermines decades of research on effective problem solving",
         "description": "Problem-solving research from biology, art, &amp; industrial design contradicts our current AI trajectory",
         "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
         "source": "fast.ai",
-        "stats": "620 points · 262 comments"
+        "stats": "629 points · 272 comments"
       },
       {
-        "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-        "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-        "description": "620 points · 262 comments",
-        "image": "",
-        "source": "reuters.com",
-        "stats": ""
+        "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+        "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+        "description": "Follow a learned tile code across 24 transformer layers, explore the rank limit of short codes, and compare 10.29× whole-model compression on FineWeb-Edu.",
+        "image": "https://galatheus-labs.github.io/dawg/paper/social-card.png",
+        "source": "galatheus-labs.github.io",
+        "stats": "39 points · 6 comments"
       }
     ],
     "2026-12-15": [
@@ -195,16 +213,6 @@
         "image": "https://app.ashbyhq.com/api/images/org-theme-logo/435bca2f-31b4-401a-8f43-1d2f1f2f95f4/8ce49a52-60c8-41a1-9140-92b9fdf9e614/c67014ba-e124-404e-893b-7f049bc5e253.png",
         "source": "jobs.ashbyhq.com",
         "stats": "1 points · 0 comments"
-      }
-    ],
-    "2026-12-12": [
-      {
-        "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
-        "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
-        "description": "Dipping my toes into the AI text-detection controversy, I describe how Pangram works and make another pitch for open-source AI.",
-        "image": "https://substackcdn.com/image/fetch/$s_!_IHd!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F50f79247-1172-4d17-8342-6f2a5e29836e_840x599.jpeg",
-        "source": "argmin.net",
-        "stats": "75 points · 58 comments"
       }
     ]
   }
