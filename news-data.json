@@ -1,46 +1,88 @@
 {
-  "lastUpdated": "2026-12-19T07:36:38.195Z",
+  "lastUpdated": "2026-12-20T07:45:57.972Z",
   "days": {
+    "2026-12-20": [
+      {
+        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+        "description": "Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.",
+        "image": "https://compute.cheap/og.png?v=2",
+        "source": "compute.cheap",
+        "stats": "295 points · 122 comments"
+      },
+      {
+        "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+        "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+        "description": "Contribute to openai/math development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/5d8d7131e028423ef28eb694ae988e5c9e0b7f3a33758186d2ad1936fbc780b7/openai/math",
+        "source": "github.com",
+        "stats": "83 points · 1 comments"
+      },
+      {
+        "url": "https://twitter.com/coldniko/status/2134318279757865235",
+        "title": "Claude Sabotaged Latest Strata Release",
+        "description": "17 points · 5 comments",
+        "image": "",
+        "source": "twitter.com",
+        "stats": ""
+      },
+      {
+        "url": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
+        "title": "What If Friday Night Was Anthropic's Move 37?",
+        "description": "A document shared with MDShare.",
+        "image": "",
+        "source": "mdshare.online",
+        "stats": "12 points · 7 comments"
+      },
+      {
+        "url": "https://math.mit.edu/~drew/openai-bsd/",
+        "title": "Lean exports of OpenAI's proofs of weak BSD and related results",
+        "description": "5 points · 0 comments",
+        "image": "",
+        "source": "math.mit.edu",
+        "stats": ""
+      }
+    ],
     "2026-12-19": [
+      {
+        "url": "https://twitter.com/mark_k/status/2134189805395120497",
+        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "description": "2319 points · 784 comments",
+        "image": "",
+        "source": "twitter.com",
+        "stats": ""
+      },
+      {
+        "url": "https://github.com/the-shop/mitnc",
+        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc",
+        "image": "https://opengraph.githubassets.com/2b9e921cab98164aa7b5d3397898a5fa6e60ff46aee2a77aa410dba90d28faac/the-shop/mitnc",
+        "source": "github.com",
+        "stats": "1855 points · 439 comments"
+      },
+      {
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "title": "Don't pay Claude API rates",
+        "description": "697 points · 321 comments",
+        "image": "",
+        "source": "lukasschwab.me",
+        "stats": ""
+      },
       {
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
         "title": "Expanding our safeguards on AI research",
         "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
         "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop",
         "source": "anthropic.com",
-        "stats": "445 points · 427 comments"
+        "stats": "776 points · 793 comments"
       },
       {
-        "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-        "title": "Anthropic Expands Blocks on LLM Research",
-        "description": "17 points · 3 comments",
-        "image": "",
-        "source": "twitter.com",
-        "stats": ""
-      },
-      {
-        "url": "https://twitter.com/Altimor/status/2133986817586438280",
-        "title": "The saaspocalypse continues. Had an agent migrate us off Datadog towards SigNoz",
-        "description": "11 points · 1 comments",
-        "image": "",
-        "source": "twitter.com",
-        "stats": ""
-      },
-      {
-        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-        "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
-        "description": "4 points · 1 comments",
-        "image": "",
-        "source": "theguardian.com",
-        "stats": ""
-      },
-      {
-        "url": "https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-for-weeks",
-        "title": "A swarm of daily horrors: This AI wristband listened to my private conversations",
-        "description": "AI-powered &#x27;always-listening&#x27; devices are appearing on people&#x27;s wrists. If they spread, it will shake our concept of privacy to its core. They could even reshape human relationships.",
-        "image": "https://ychef.files.bbci.co.uk/624x351/p0ptw8p0.jpg",
-        "source": "bbc.com",
-        "stats": "3 points · 0 comments"
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI&#039;s hack on Hugging Face.",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+        "source": "npr.org",
+        "stats": "330 points · 211 comments"
       }
     ],
     "2026-12-18": [
@@ -50,15 +92,15 @@
         "description": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
         "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
         "source": "blog.google",
-        "stats": "665 points · 551 comments"
+        "stats": "817 points · 666 comments"
       },
       {
         "url": "https://github.com/anthropics/rattle",
         "title": "Anthropic's Rattle Language",
         "description": "Contribute to anthropics/rattle development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/04e17d9ab86ae5a75865d44b9ff17c33d1e310a25c115d0ab24f698e6367c332/anthropics/rattle",
+        "image": "https://opengraph.githubassets.com/bce07790a64799a7fe8d587dc4275fc268943757fe7cd54b6a2be5bb1492a431/anthropics/rattle",
         "source": "github.com",
-        "stats": "635 points · 372 comments"
+        "stats": "800 points · 448 comments"
       },
       {
         "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
@@ -66,7 +108,7 @@
         "description": "Rattle&#39;s parser is formally verified against its grammar. That grammar rejects three kinds of programs it was probably meant to accept.",
         "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
         "source": "modulovalue.com",
-        "stats": "432 points · 102 comments"
+        "stats": "570 points · 148 comments"
       },
       {
         "url": "https://openai.com/index/introducing-gpt-live-1-2/",
@@ -74,7 +116,7 @@
         "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
         "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill",
         "source": "openai.com",
-        "stats": "431 points · 197 comments"
+        "stats": "476 points · 210 comments"
       },
       {
         "url": "https://hamel.dev/blog/posts/benchmarks/",
@@ -82,7 +124,7 @@
         "description": "Don’t use somebody else’s score to choose a model.",
         "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
         "source": "hamel.dev",
-        "stats": "520 points · 186 comments"
+        "stats": "545 points · 191 comments"
       }
     ],
     "2026-12-17": [
@@ -92,57 +134,17 @@
         "description": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
         "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
         "source": "mistral.ai",
-        "stats": "1651 points · 391 comments"
-      },
-      {
-        "url": "https://www.anthropic.com/conjectures",
-        "title": "Claude Conjectures",
-        "description": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
-        "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
-        "source": "anthropic.com",
-        "stats": "668 points · 403 comments"
-      },
-      {
-        "url": "https://news.ycombinator.com/item?id=50933107",
-        "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-        "description": "750 points · 350 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
-      },
-      {
-        "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-        "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-        "description": "Google suspended our whole GCP project on a suspected Gemini terms violation.",
-        "image": "https://canarics.com/og-preview.jpg",
-        "source": "canarics.com",
-        "stats": "457 points · 199 comments"
-      },
-      {
-        "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-        "title": "Mistral 5 Flash and Nano",
-        "description": "309 points · 9 comments",
-        "image": "",
-        "source": "huggingnews.com",
-        "stats": ""
+        "stats": "1684 points · 393 comments"
       }
     ],
     "2026-12-16": [
-      {
-        "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-        "title": "AI undermines decades of research on effective problem solving",
-        "description": "Problem-solving research from biology, art, &amp; industrial design contradicts our current AI trajectory",
-        "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
-        "source": "fast.ai",
-        "stats": "629 points · 272 comments"
-      },
       {
         "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
         "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
         "description": "Follow a learned tile code across 24 transformer layers, explore the rank limit of short codes, and compare 10.29× whole-model compression on FineWeb-Edu.",
         "image": "https://galatheus-labs.github.io/dawg/paper/social-card.png",
         "source": "galatheus-labs.github.io",
-        "stats": "39 points · 6 comments"
+        "stats": "50 points · 7 comments"
       }
     ],
     "2026-12-15": [
@@ -195,24 +197,6 @@
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
-      }
-    ],
-    "2026-12-13": [
-      {
-        "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
-        "title": "Kaiser nurses set to strike over AI",
-        "description": "(FOX40.COM) — Thousands of nurses across California are set to go on strike later this month over Kaiser Permanente&#8217;s AI policies they call unsafe and untested. VIDEO: Thousands of UNAC/UHCP-…",
-        "image": "https://fox40.com/wp-content/uploads/sites/13/2025/10/GettyImages-2236560486.jpg?w=1280",
-        "source": "fox40.com",
-        "stats": "51 points · 31 comments"
-      },
-      {
-        "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-        "title": "Bild AI (YC W25) Is Hiring Founding Product Engineers",
-        "description": "Founding Product Engineer",
-        "image": "https://app.ashbyhq.com/api/images/org-theme-logo/435bca2f-31b4-401a-8f43-1d2f1f2f95f4/8ce49a52-60c8-41a1-9140-92b9fdf9e614/c67014ba-e124-404e-893b-7f049bc5e253.png",
-        "source": "jobs.ashbyhq.com",
-        "stats": "1 points · 0 comments"
       }
     ]
   }
