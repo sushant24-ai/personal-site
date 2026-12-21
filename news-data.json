@@ -1,45 +1,87 @@
 {
-  "lastUpdated": "2026-12-20T07:45:57.972Z",
+  "lastUpdated": "2026-12-21T08:36:05.075Z",
   "days": {
+    "2026-12-21": [
+      {
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "description": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+        "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&amp;w=1920&amp;h=1080",
+        "source": "cnbc.com",
+        "stats": "514 points · 103 comments"
+      },
+      {
+        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+        "description": "Anthropic&#x2019;s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography ",
+        "image": "",
+        "source": "danclark.org",
+        "stats": "553 points · 203 comments"
+      },
+      {
+        "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+        "title": "Anthropic's developer backlash has officially broken a GitHub record",
+        "description": "481 points · 210 comments",
+        "image": "",
+        "source": "twitter.com",
+        "stats": ""
+      },
+      {
+        "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+        "title": "Anthropic designed Rattle to prevent ML research",
+        "description": "259 points · 88 comments",
+        "image": "",
+        "source": "twitter.com",
+        "stats": ""
+      },
+      {
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+        "description": "The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well.",
+        "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
+        "source": "ey.com",
+        "stats": "253 points · 125 comments"
+      }
+    ],
     "2026-12-20": [
+      {
+        "url": "https://verne.sh/goodbye-anthropic/",
+        "title": "Goodbye, Anthropic",
+        "description": "Since March of 2024 I&#x27;ve spent $5,945.90 and hundreds of hours with Claude. Today I&#x27;m canceling all of my subscriptions, exporting my data, and deleting the app.",
+        "image": "https://verne.sh/goodbye-anthropic/og.png",
+        "source": "verne.sh",
+        "stats": "1251 points · 603 comments"
+      },
+      {
+        "url": "https://github.com/LEXUGE/robotic",
+        "title": "Block Anthropic traffic from your websites",
+        "description": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub.",
+        "image": "https://opengraph.githubassets.com/8a3cbd5dc24342ecea3fdef7d001efa8786ba4bb3897ed78c441086148d300a9/LEXUGE/robotic",
+        "source": "github.com",
+        "stats": "1540 points · 619 comments"
+      },
+      {
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "description": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+        "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+        "source": "paul.koeck.dev",
+        "stats": "733 points · 185 comments"
+      },
       {
         "url": "https://compute.cheap/models/deepseek-v4-1-flash",
         "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
         "description": "Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.",
         "image": "https://compute.cheap/og.png?v=2",
         "source": "compute.cheap",
-        "stats": "295 points · 122 comments"
+        "stats": "470 points · 231 comments"
       },
       {
-        "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-        "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-        "description": "Contribute to openai/math development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/5d8d7131e028423ef28eb694ae988e5c9e0b7f3a33758186d2ad1936fbc780b7/openai/math",
-        "source": "github.com",
-        "stats": "83 points · 1 comments"
-      },
-      {
-        "url": "https://twitter.com/coldniko/status/2134318279757865235",
-        "title": "Claude Sabotaged Latest Strata Release",
-        "description": "17 points · 5 comments",
+        "url": "https://news.ycombinator.com/item?id=50977135",
+        "title": "Ask HN: Future of AI?",
+        "description": "174 points · 379 comments",
         "image": "",
-        "source": "twitter.com",
-        "stats": ""
-      },
-      {
-        "url": "https://www.mdshare.online/s/9yhwjV1M1Ie1WGbYl_ZIy",
-        "title": "What If Friday Night Was Anthropic's Move 37?",
-        "description": "A document shared with MDShare.",
-        "image": "",
-        "source": "mdshare.online",
-        "stats": "12 points · 7 comments"
-      },
-      {
-        "url": "https://math.mit.edu/~drew/openai-bsd/",
-        "title": "Lean exports of OpenAI's proofs of weak BSD and related results",
-        "description": "5 points · 0 comments",
-        "image": "",
-        "source": "math.mit.edu",
+        "source": "news.ycombinator.com",
         "stats": ""
       }
     ],
@@ -47,7 +89,7 @@
       {
         "url": "https://twitter.com/mark_k/status/2134189805395120497",
         "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-        "description": "2319 points · 784 comments",
+        "description": "2893 points · 944 comments",
         "image": "",
         "source": "twitter.com",
         "stats": ""
@@ -56,14 +98,14 @@
         "url": "https://github.com/the-shop/mitnc",
         "title": "MIT + NO CLAUDE License (MITNC-1.0)",
         "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc",
-        "image": "https://opengraph.githubassets.com/2b9e921cab98164aa7b5d3397898a5fa6e60ff46aee2a77aa410dba90d28faac/the-shop/mitnc",
+        "image": "https://opengraph.githubassets.com/a2bea6f5200f08fd37249c74153318107f4c4cb12530d68c86075b0fe57bc002/the-shop/mitnc",
         "source": "github.com",
-        "stats": "1855 points · 439 comments"
+        "stats": "2114 points · 512 comments"
       },
       {
         "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
         "title": "Don't pay Claude API rates",
-        "description": "697 points · 321 comments",
+        "description": "972 points · 438 comments",
         "image": "",
         "source": "lukasschwab.me",
         "stats": ""
@@ -74,7 +116,7 @@
         "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
         "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop",
         "source": "anthropic.com",
-        "stats": "776 points · 793 comments"
+        "stats": "814 points · 823 comments"
       },
       {
         "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
@@ -82,7 +124,7 @@
         "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI&#039;s hack on Hugging Face.",
         "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
         "source": "npr.org",
-        "stats": "330 points · 211 comments"
+        "stats": "349 points · 222 comments"
       }
     ],
     "2026-12-18": [
@@ -92,15 +134,15 @@
         "description": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
         "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
         "source": "blog.google",
-        "stats": "817 points · 666 comments"
+        "stats": "826 points · 671 comments"
       },
       {
         "url": "https://github.com/anthropics/rattle",
         "title": "Anthropic's Rattle Language",
         "description": "Contribute to anthropics/rattle development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/bce07790a64799a7fe8d587dc4275fc268943757fe7cd54b6a2be5bb1492a431/anthropics/rattle",
+        "image": "https://opengraph.githubassets.com/45669c7184b716a24f19ba813bff374fc6548a523c3b338584142173927b6866/anthropics/rattle",
         "source": "github.com",
-        "stats": "800 points · 448 comments"
+        "stats": "811 points · 466 comments"
       },
       {
         "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
@@ -108,23 +150,15 @@
         "description": "Rattle&#39;s parser is formally verified against its grammar. That grammar rejects three kinds of programs it was probably meant to accept.",
         "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
         "source": "modulovalue.com",
-        "stats": "570 points · 148 comments"
+        "stats": "581 points · 155 comments"
       },
       {
-        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-        "title": "GPT‑Live‑1.2 with full-duplex video",
-        "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill",
-        "source": "openai.com",
-        "stats": "476 points · 210 comments"
-      },
-      {
-        "url": "https://hamel.dev/blog/posts/benchmarks/",
-        "title": "Lies, damned lies, and AI benchmarks",
-        "description": "Don’t use somebody else’s score to choose a model.",
-        "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
-        "source": "hamel.dev",
-        "stats": "545 points · 191 comments"
+        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+        "title": "Mistral 5 Architecture Notes",
+        "description": "Mistral 5 Flash and Nano use sparse MQA, Gated DeltaProduct, and shortcut latent MoE. I compared Nano’s speed and memory use with Qwen4 on my DGX Spark.",
+        "image": "https://sebastianraschka.com/llm-architecture-gallery/images/architectures/mistral-5-flash-preview-422b-a24b.webp",
+        "source": "sebastianraschka.com",
+        "stats": "441 points · 52 comments"
       }
     ],
     "2026-12-17": [
@@ -134,7 +168,7 @@
         "description": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
         "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
         "source": "mistral.ai",
-        "stats": "1684 points · 393 comments"
+        "stats": "1691 points · 398 comments"
       }
     ],
     "2026-12-16": [
@@ -171,32 +205,6 @@
         "image": "",
         "source": "jo3-l.dev",
         "stats": "250 points · 128 comments"
-      }
-    ],
-    "2026-12-14": [
-      {
-        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-        "title": "DeepSeek-v4.1-Flash-1214",
-        "description": "时间: 2026-12-14",
-        "image": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
-        "source": "api-docs.deepseek.com",
-        "stats": "2360 points · 1010 comments"
-      },
-      {
-        "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-        "title": "LLM Memory Calculator",
-        "description": "Estimate LLM weight and KV-cache memory, calculate generation speed in tokens per second, and find the highest-scoring models within your GPU memory budget.",
-        "image": "https://sebastianraschka.com/llm-architecture-gallery/images/hero/memory-calculator.webp",
-        "source": "sebastianraschka.com",
-        "stats": "161 points · 30 comments"
-      },
-      {
-        "url": "https://news.ycombinator.com/item?id=50891739",
-        "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-        "description": "83 points · 45 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
       }
     ]
   }
