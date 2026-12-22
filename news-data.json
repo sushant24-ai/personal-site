@@ -1,46 +1,88 @@
 {
-  "lastUpdated": "2026-12-21T08:36:05.075Z",
+  "lastUpdated": "2026-12-22T08:38:00.387Z",
   "days": {
+    "2026-12-22": [
+      {
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "description": "Writing, software, photography, and resume.",
+        "image": "",
+        "source": "mutable.cc",
+        "stats": "573 points · 217 comments"
+      },
+      {
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "description": "Not cool Claude, I",
+        "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
+        "source": "comentr.com",
+        "stats": "387 points · 112 comments"
+      },
+      {
+        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+        "description": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …",
+        "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+        "source": "simonwillison.net",
+        "stats": "395 points · 65 comments"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51000903",
+        "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+        "description": "350 points · 56 comments",
+        "image": "",
+        "source": "news.ycombinator.com",
+        "stats": ""
+      },
+      {
+        "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+        "title": "Sitting Congress members have ties to Anthropic",
+        "description": "How Anthropic&#x27;s network shows up in Congress: the public record, told in 5 slides.",
+        "image": "",
+        "source": "kevinnbass.github.io",
+        "stats": "242 points · 69 comments"
+      }
+    ],
     "2026-12-21": [
+      {
+        "url": "https://simmsreeve.com/blog/lucky/",
+        "title": "I hope Anthropic don’t bring an end to our luck",
+        "description": "I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.",
+        "image": "https://simmsreeve.com/og/lucky.png?v=e47b369d65",
+        "source": "simmsreeve.com",
+        "stats": "887 points · 460 comments"
+      },
+      {
+        "url": "https://commontraces.org/",
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "description": "Real sessions with coding agents like Claude Code and Codex, shared by the people who ran them. Everything is CC0 (public domain) and free to download and train on.",
+        "image": "https://commontraces.org/static/card.png?v=2514df2576",
+        "source": "commontraces.org",
+        "stats": "691 points · 246 comments"
+      },
+      {
+        "url": "https://openai.com/index/voyager/",
+        "title": "OpenAI Voyager",
+        "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+        "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+        "source": "openai.com",
+        "stats": "623 points · 408 comments"
+      },
       {
         "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
         "title": "Anthropic to block Claude from being used to pretrain new AI models",
         "description": "Anthropic has also been closely associated with the AI safety movement since its founding.",
         "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&amp;w=1920&amp;h=1080",
         "source": "cnbc.com",
-        "stats": "514 points · 103 comments"
+        "stats": "565 points · 130 comments"
       },
       {
-        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-        "description": "Anthropic&#x2019;s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography ",
+        "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+        "title": "Claude sabotaged latest Strata release?",
+        "description": "403 points · 89 comments",
         "image": "",
-        "source": "danclark.org",
-        "stats": "553 points · 203 comments"
-      },
-      {
-        "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-        "title": "Anthropic's developer backlash has officially broken a GitHub record",
-        "description": "481 points · 210 comments",
-        "image": "",
-        "source": "twitter.com",
+        "source": "nitter.ip6arpa.uk",
         "stats": ""
-      },
-      {
-        "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-        "title": "Anthropic designed Rattle to prevent ML research",
-        "description": "259 points · 88 comments",
-        "image": "",
-        "source": "twitter.com",
-        "stats": ""
-      },
-      {
-        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-        "description": "The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well.",
-        "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
-        "source": "ey.com",
-        "stats": "253 points · 125 comments"
       }
     ],
     "2026-12-20": [
@@ -50,15 +92,15 @@
         "description": "Since March of 2024 I&#x27;ve spent $5,945.90 and hundreds of hours with Claude. Today I&#x27;m canceling all of my subscriptions, exporting my data, and deleting the app.",
         "image": "https://verne.sh/goodbye-anthropic/og.png",
         "source": "verne.sh",
-        "stats": "1251 points · 603 comments"
+        "stats": "1736 points · 903 comments"
       },
       {
         "url": "https://github.com/LEXUGE/robotic",
         "title": "Block Anthropic traffic from your websites",
         "description": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/8a3cbd5dc24342ecea3fdef7d001efa8786ba4bb3897ed78c441086148d300a9/LEXUGE/robotic",
+        "image": "https://opengraph.githubassets.com/ebdacd414937a49158e8879fb1f85d3233806a63d940b4e76c0eedf06c585964/LEXUGE/robotic",
         "source": "github.com",
-        "stats": "1540 points · 619 comments"
+        "stats": "1640 points · 653 comments"
       },
       {
         "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
@@ -66,99 +108,51 @@
         "description": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
         "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
         "source": "paul.koeck.dev",
-        "stats": "733 points · 185 comments"
-      },
-      {
-        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-        "description": "Uncensored (abliterated) DeepSeek V4.1 Flash: $0.0938 input / $0.375 output per million tokens. Real cost at typical traffic mix (95.2% cached input): $0.0094 per million tokens. Compared with selected providers of uncensored (abliterated) DeepSeek V4.1 Flash. Checked December 14, 2026.",
-        "image": "https://compute.cheap/og.png?v=2",
-        "source": "compute.cheap",
-        "stats": "470 points · 231 comments"
+        "stats": "847 points · 240 comments"
       },
       {
         "url": "https://news.ycombinator.com/item?id=50977135",
         "title": "Ask HN: Future of AI?",
-        "description": "174 points · 379 comments",
+        "description": "182 points · 421 comments",
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.34923",
+        "title": "Mixture-of-Loops Transformer",
+        "description": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse across depths and loops. Under loop residual, MoLT-R retains the residual stream and reads local KV across loops for expressivity. Under loop KV, MoLT-KV instead restarts from embeddings and reads current-loop local KV with preceding-loop memory KV at earlier positions for efficiency. MoLT-KV eliminates same-position cross-loop dependence and, paired with loop forcing for parallel training, unlocks single-traversal Mixture-of-Loops (MoL) decoding beyond the training loop horizon. To balance efficiency and quality, we introduce U-shaped MoLT (U-MoLT), which separates memory construction from prediction readout and skips unused decoder traversals without changing predictions. In 400B-token pretraining, U-MoLT outperforms OLMo3 across 700M/1.5B dense and 3B MoE models, achieving 1.7x validation cross-entropy (CE) token efficiency at 700M while improving 3B MoE 10-domain perplexity by 0.75 and 10-task accuracy by 2.1 percentage points. In 100B-token continued pretraining of Qwen3.5-0.8B-Base, our U-MoLT adaptation lowers CE on all 11 domains over the matched baseline with 1.4x mean token efficiency. At inference, U-MoLT with MoL-Hybrid-2 matches non-looped OLMo3 latency at 996.6 vs. 1,000.6 ms on S-size (~113M) models. Code is available at https://github.com/hustvl/MoLT",
+        "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+        "source": "arxiv.org",
+        "stats": "168 points · 10 comments"
       }
     ],
     "2026-12-19": [
       {
-        "url": "https://twitter.com/mark_k/status/2134189805395120497",
-        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-        "description": "2893 points · 944 comments",
-        "image": "",
-        "source": "twitter.com",
-        "stats": ""
-      },
-      {
         "url": "https://github.com/the-shop/mitnc",
         "title": "MIT + NO CLAUDE License (MITNC-1.0)",
         "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc",
-        "image": "https://opengraph.githubassets.com/a2bea6f5200f08fd37249c74153318107f4c4cb12530d68c86075b0fe57bc002/the-shop/mitnc",
+        "image": "https://opengraph.githubassets.com/d1d3cabd76097d7044bebfa69909ccc05f57b505b631a513a537122137d7c01b/the-shop/mitnc",
         "source": "github.com",
-        "stats": "2114 points · 512 comments"
+        "stats": "2151 points · 533 comments"
       },
       {
-        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-        "title": "Don't pay Claude API rates",
-        "description": "972 points · 438 comments",
-        "image": "",
-        "source": "lukasschwab.me",
-        "stats": ""
-      },
-      {
-        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "title": "Expanding our safeguards on AI research",
-        "description": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-        "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&amp;w=1200&amp;h=630&amp;fit=crop",
-        "source": "anthropic.com",
-        "stats": "814 points · 823 comments"
-      },
-      {
-        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-        "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI&#039;s hack on Hugging Face.",
-        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
-        "source": "npr.org",
-        "stats": "349 points · 222 comments"
+        "url": "https://goodrag.design/",
+        "title": "Good Rag: Typography details and meticulous typesetting",
+        "description": "Good Rag fixes uneven paragraph rags automatically, adjusting tracking, word spacing and line breaks on websites, in InDesign and in PDFs. Free and MIT licensed.",
+        "image": "https://goodrag.design/img/og.png?v=1",
+        "source": "goodrag.design",
+        "stats": "130 points · 36 comments"
       }
     ],
     "2026-12-18": [
-      {
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "title": "Gemini Helium",
-        "description": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
-        "source": "blog.google",
-        "stats": "826 points · 671 comments"
-      },
-      {
-        "url": "https://github.com/anthropics/rattle",
-        "title": "Anthropic's Rattle Language",
-        "description": "Contribute to anthropics/rattle development by creating an account on GitHub.",
-        "image": "https://opengraph.githubassets.com/45669c7184b716a24f19ba813bff374fc6548a523c3b338584142173927b6866/anthropics/rattle",
-        "source": "github.com",
-        "stats": "811 points · 466 comments"
-      },
-      {
-        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-        "title": "Three bugs in Anthropic's verified Rattle parser",
-        "description": "Rattle&#39;s parser is formally verified against its grammar. That grammar rejects three kinds of programs it was probably meant to accept.",
-        "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
-        "source": "modulovalue.com",
-        "stats": "581 points · 155 comments"
-      },
       {
         "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
         "title": "Mistral 5 Architecture Notes",
         "description": "Mistral 5 Flash and Nano use sparse MQA, Gated DeltaProduct, and shortcut latent MoE. I compared Nano’s speed and memory use with Qwen4 on my DGX Spark.",
         "image": "https://sebastianraschka.com/llm-architecture-gallery/images/architectures/mistral-5-flash-preview-422b-a24b.webp",
         "source": "sebastianraschka.com",
-        "stats": "441 points · 52 comments"
+        "stats": "594 points · 65 comments"
       }
     ],
     "2026-12-17": [
@@ -179,32 +173,6 @@
         "image": "https://galatheus-labs.github.io/dawg/paper/social-card.png",
         "source": "galatheus-labs.github.io",
         "stats": "50 points · 7 comments"
-      }
-    ],
-    "2026-12-15": [
-      {
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-        "title": "Gemini Decision 2",
-        "description": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
-        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
-        "source": "blog.google",
-        "stats": "615 points · 184 comments"
-      },
-      {
-        "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-        "title": "AI was cheap until we couldn't work without it",
-        "description": "Four years ago, ChatGPT launched for free. In December 2026, OpenAI introduced an AI assistant that can cost up to $20 a minute to run at its fastest setting",
-        "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
-        "source": "thepricer.org",
-        "stats": "405 points · 461 comments"
-      },
-      {
-        "url": "https://jo3-l.dev/posts/chonky-sdk/",
-        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-        "description": "A rant about software engineering, plus some details about Go dead-code elimination",
-        "image": "",
-        "source": "jo3-l.dev",
-        "stats": "250 points · 128 comments"
       }
     ]
   }
