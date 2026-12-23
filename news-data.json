@@ -1,46 +1,88 @@
 {
-  "lastUpdated": "2026-12-22T08:38:00.387Z",
+  "lastUpdated": "2026-12-23T08:31:16.632Z",
   "days": {
-    "2026-12-22": [
+    "2026-12-23": [
       {
-        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-        "description": "Writing, software, photography, and resume.",
+        "url": "https://news.ycombinator.com/item?id=51016411",
+        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "description": "461 points · 51 comments",
         "image": "",
-        "source": "mutable.cc",
-        "stats": "573 points · 217 comments"
+        "source": "news.ycombinator.com",
+        "stats": ""
       },
+      {
+        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+        "description": "METR researchers embedded at Anthropic assessed whether Anthropic&#39;s internal agents could get away with serious harm without being stopped by its monitoring and control systems.",
+        "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png",
+        "source": "metr.org",
+        "stats": "94 points · 53 comments"
+      },
+      {
+        "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+        "title": "JP Morgan AI Tracker report [pdf]",
+        "description": "29 points · 4 comments",
+        "image": "",
+        "source": "am.jpmorgan.com",
+        "stats": ""
+      },
+      {
+        "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+        "title": "Update: Google took down the blog post on AI search and traffic declines",
+        "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn&#039;t reflect its Search team&#039;s official guidance.",
+        "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
+        "source": "techcrunch.com",
+        "stats": "24 points · 2 comments"
+      },
+      {
+        "url": "https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "title": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs",
+        "description": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.",
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+        "source": "notebookcheck.net",
+        "stats": "13 points · 0 comments"
+      }
+    ],
+    "2026-12-22": [
       {
         "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
         "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
         "description": "Not cool Claude, I",
         "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
         "source": "comentr.com",
-        "stats": "387 points · 112 comments"
+        "stats": "1708 points · 515 comments"
       },
       {
-        "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-        "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-        "description": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …",
-        "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
-        "source": "simonwillison.net",
-        "stats": "395 points · 65 comments"
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "description": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+        "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+        "source": "mistral.ai",
+        "stats": "1474 points · 304 comments"
       },
       {
-        "url": "https://news.ycombinator.com/item?id=51000903",
-        "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-        "description": "350 points · 56 comments",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "description": "Writing, software, photography, and resume.",
+        "image": "",
+        "source": "mutable.cc",
+        "stats": "1203 points · 637 comments"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51002896",
+        "title": "Ask HN: Where did you move to from Claude Code",
+        "description": "1322 points · 529 comments",
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
       },
       {
-        "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-        "title": "Sitting Congress members have ties to Anthropic",
-        "description": "How Anthropic&#x27;s network shows up in Congress: the public record, told in 5 slides.",
+        "url": "https://news.ycombinator.com/item?id=51002983",
+        "title": "I'm canceling my Anthropic Max subscription",
+        "description": "1277 points · 351 comments",
         "image": "",
-        "source": "kevinnbass.github.io",
-        "stats": "242 points · 69 comments"
+        "source": "news.ycombinator.com",
+        "stats": ""
       }
     ],
     "2026-12-21": [
@@ -50,15 +92,15 @@
         "description": "I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.",
         "image": "https://simmsreeve.com/og/lucky.png?v=e47b369d65",
         "source": "simmsreeve.com",
-        "stats": "887 points · 460 comments"
+        "stats": "916 points · 479 comments"
       },
       {
         "url": "https://commontraces.org/",
         "title": "Upload your agent logs to accelerate open-source LLM research",
         "description": "Real sessions with coding agents like Claude Code and Codex, shared by the people who ran them. Everything is CC0 (public domain) and free to download and train on.",
-        "image": "https://commontraces.org/static/card.png?v=2514df2576",
+        "image": "https://commontraces.org/static/card.png?v=3bac05b832",
         "source": "commontraces.org",
-        "stats": "691 points · 246 comments"
+        "stats": "935 points · 267 comments"
       },
       {
         "url": "https://openai.com/index/voyager/",
@@ -66,23 +108,23 @@
         "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
         "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
         "source": "openai.com",
-        "stats": "623 points · 408 comments"
-      },
-      {
-        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-        "title": "Anthropic to block Claude from being used to pretrain new AI models",
-        "description": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-        "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&amp;w=1920&amp;h=1080",
-        "source": "cnbc.com",
-        "stats": "565 points · 130 comments"
+        "stats": "644 points · 423 comments"
       },
       {
         "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
         "title": "Claude sabotaged latest Strata release?",
-        "description": "403 points · 89 comments",
+        "description": "409 points · 92 comments",
         "image": "",
         "source": "nitter.ip6arpa.uk",
         "stats": ""
+      },
+      {
+        "url": "https://openai.com/index/gpt-ada-physics/",
+        "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+        "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+        "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&amp;h=900&amp;fit=fill",
+        "source": "openai.com",
+        "stats": "361 points · 170 comments"
       }
     ],
     "2026-12-20": [
@@ -163,16 +205,6 @@
         "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg",
         "source": "mistral.ai",
         "stats": "1691 points · 398 comments"
-      }
-    ],
-    "2026-12-16": [
-      {
-        "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
-        "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
-        "description": "Follow a learned tile code across 24 transformer layers, explore the rank limit of short codes, and compare 10.29× whole-model compression on FineWeb-Edu.",
-        "image": "https://galatheus-labs.github.io/dawg/paper/social-card.png",
-        "source": "galatheus-labs.github.io",
-        "stats": "50 points · 7 comments"
       }
     ]
   }
