@@ -1,45 +1,87 @@
 {
-  "lastUpdated": "2026-12-24T08:30:14.387Z",
+  "lastUpdated": "2026-12-25T08:45:49.453Z",
   "days": {
+    "2026-12-25": [
+      {
+        "url": "https://www.mattkeeter.com/blog/2026-12-24-recruiters/",
+        "title": "LLMs love explaining my own work to me",
+        "description": "A collection of cold emails from recruiters and highly agentic startup founders",
+        "image": "",
+        "source": "mattkeeter.com",
+        "stats": "9 points · 2 comments"
+      },
+      {
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+        "description": "An unredacted filing from Entrepreneur magazine’s lawsuit reveals Meta knew the risk it posed to websites.﻿",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+        "source": "theverge.com",
+        "stats": "7 points · 2 comments"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51046999",
+        "title": "How do you run your AI agents?",
+        "description": "6 points · 1 comments",
+        "image": "",
+        "source": "news.ycombinator.com",
+        "stats": ""
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=BBu9gDD5bsQ",
+        "title": "OpenAI CEO Sam Altman's $30M Doomsday Bunker [video]",
+        "description": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+        "image": "",
+        "source": "youtube.com",
+        "stats": "3 points · 4 comments"
+      },
+      {
+        "url": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175",
+        "title": "AI finds Chinese nuke test in space photo from 1968",
+        "description": "Analysts link a bright point in three Apollo 8 frames to China&#039;s December 1968 hydrogen bomb test. The case rests on film scans and old NASA mission records.",
+        "image": "https://cdn.fstoppers.com/styles/large_16_9/s3/lead/2026/12/apollo-8-frame-2650-nasa-lead.jpg.webp?itok=Chk0j638",
+        "source": "fstoppers.com",
+        "stats": "4 points · 0 comments"
+      }
+    ],
     "2026-12-24": [
       {
-        "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-        "title": "Did OpenAI just ban Codex from composing music through code?",
-        "description": "87 points · 37 comments",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "description": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.",
+        "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+        "source": "vectorwire.ai",
+        "stats": "1193 points · 720 comments"
+      },
+      {
+        "url": "https://github.com/openai/codex/issues/70477",
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "description": "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulat...",
+        "image": "https://opengraph.githubassets.com/27249ac805459143153fd7c06991ecab18afdcc6d83083dda674aa9c5274fb1c/openai/codex/issues/70477",
+        "source": "github.com",
+        "stats": "484 points · 210 comments"
+      },
+      {
+        "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+        "title": "OpenAI has banned composing music in Codex",
+        "description": "346 points · 215 comments",
         "image": "",
         "source": "reddit.com",
         "stats": ""
       },
       {
-        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-        "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-        "description": "Text Generation model with 4B parameters. Download, explore files and run it on Hugging Face.",
-        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF.png",
-        "source": "huggingface.co",
-        "stats": "93 points · 33 comments"
-      },
-      {
-        "url": "https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html",
-        "title": "OpenAI, Meta executives hire astrologers and witches to gain an edge in AI race",
-        "description": "17 points · 11 comments",
+        "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+        "title": "Did OpenAI just ban Codex from composing music through code?",
+        "description": "199 points · 74 comments",
         "image": "",
-        "source": "firstpost.com",
+        "source": "reddit.com",
         "stats": ""
       },
       {
-        "url": "https://martinfowler.com/fragments/2026-12-21.html",
-        "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
-        "description": "8 points · 1 comments",
+        "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+        "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+        "description": "105 points · 34 comments",
         "image": "",
-        "source": "martinfowler.com",
-        "stats": ""
-      },
-      {
-        "url": "https://twitter.com/choblin29/status/2135375741286338975",
-        "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
-        "description": "5 points · 0 comments",
-        "image": "",
-        "source": "twitter.com",
+        "source": "rockdesk.io",
         "stats": ""
       }
     ],
@@ -47,15 +89,23 @@
       {
         "url": "https://news.ycombinator.com/item?id=51019938",
         "title": "Tell HN: Claude is stopping my everything",
-        "description": "1602 points · 723 comments",
+        "description": "1636 points · 737 comments",
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
       },
       {
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "description": "“We’re in coalition-building mode,” one advocate said.",
+        "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format",
+        "source": "semafor.com",
+        "stats": "1486 points · 518 comments"
+      },
+      {
         "url": "https://news.ycombinator.com/item?id=51027707",
         "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-        "description": "528 points · 208 comments",
+        "description": "566 points · 231 comments",
         "image": "",
         "source": "news.ycombinator.com",
         "stats": ""
@@ -66,23 +116,15 @@
         "description": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.",
         "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
         "source": "notebookcheck.net",
-        "stats": "582 points · 186 comments"
+        "stats": "595 points · 188 comments"
       },
       {
-        "url": "https://news.ycombinator.com/item?id=51016411",
-        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-        "description": "821 points · 110 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
-      },
-      {
-        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-        "description": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.",
-        "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
-        "source": "adriankrebs.ch",
-        "stats": "427 points · 194 comments"
+        "url": "https://devin.ai/blog/neon-vs-opus",
+        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+        "description": "Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.",
+        "image": "https://devin.ai/images/blog/neon-vs-opus/cover.jpg",
+        "source": "devin.ai",
+        "stats": "545 points · 198 comments"
       }
     ],
     "2026-12-22": [
@@ -92,7 +134,7 @@
         "description": "Not cool Claude, I",
         "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
         "source": "comentr.com",
-        "stats": "1753 points · 522 comments"
+        "stats": "1763 points · 524 comments"
       },
       {
         "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
@@ -100,7 +142,15 @@
         "description": "Writing, software, photography, and resume.",
         "image": "",
         "source": "mutable.cc",
-        "stats": "1228 points · 655 comments"
+        "stats": "1238 points · 660 comments"
+      },
+      {
+        "url": "https://news.ycombinator.com/item?id=51002896",
+        "title": "Ask HN: Where did you move to from Claude Code",
+        "description": "1398 points · 558 comments",
+        "image": "",
+        "source": "news.ycombinator.com",
+        "stats": ""
       },
       {
         "url": "https://mistral.ai/news/mistral-discovery/",
@@ -108,23 +158,15 @@
         "description": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
         "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
         "source": "mistral.ai",
-        "stats": "1574 points · 330 comments"
+        "stats": "1584 points · 335 comments"
       },
       {
-        "url": "https://news.ycombinator.com/item?id=51002896",
-        "title": "Ask HN: Where did you move to from Claude Code",
-        "description": "1380 points · 550 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
-      },
-      {
-        "url": "https://news.ycombinator.com/item?id=51002983",
-        "title": "I'm canceling my Anthropic Max subscription",
-        "description": "1307 points · 359 comments",
-        "image": "",
-        "source": "news.ycombinator.com",
-        "stats": ""
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+        "title": "Google got Gemini back to the frontier",
+        "description": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+        "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
+        "source": "blog.google",
+        "stats": "489 points · 255 comments"
       }
     ],
     "2026-12-21": [
@@ -195,16 +237,6 @@
         "image": "https://goodrag.design/img/og.png?v=1",
         "source": "goodrag.design",
         "stats": "130 points · 36 comments"
-      }
-    ],
-    "2026-12-18": [
-      {
-        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-        "title": "Mistral 5 Architecture Notes",
-        "description": "Mistral 5 Flash and Nano use sparse MQA, Gated DeltaProduct, and shortcut latent MoE. I compared Nano’s speed and memory use with Qwen4 on my DGX Spark.",
-        "image": "https://sebastianraschka.com/llm-architecture-gallery/images/architectures/mistral-5-flash-preview-422b-a24b.webp",
-        "source": "sebastianraschka.com",
-        "stats": "594 points · 65 comments"
       }
     ]
   }
